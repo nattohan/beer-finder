@@ -4,6 +4,8 @@ Find nearby pubs and shops for any beer, check prices at the big retailers in on
 
 ## Download
 
+**iPhone (and any phone or computer):** open [nattohan.github.io/beer-finder](https://nattohan.github.io/beer-finder/) in Safari, tap **Share**, then **Add to Home Screen**. On Android Chrome, use ⋮ → **Add to Home screen** / **Install app**.
+
 **Android:** [Download BeerFinder.apk](https://github.com/nattohan/beer-finder/raw/main/downloads/BeerFinder.apk) (version 1.4). Open this page in Chrome while signed in to GitHub, tap the link, then tap **Open** when the download finishes and allow Chrome to install apps when asked.
 
 **Windows:** the EXE is too big for a GitHub file (110 MB), so get it from the Claude project.

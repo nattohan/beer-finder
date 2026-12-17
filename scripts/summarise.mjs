@@ -3,7 +3,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const OUT = 'www/data/summaries.json';
 const FIREBASE = { apiKey: 'AIzaSyAE_1MjOocBGdCHTUDhqvVaJedgbfZ-Gb8', projectId: 'beer-finder-8fa4f' };
 const LIMIT = +(process.env.MAX_ITEMS || 60);

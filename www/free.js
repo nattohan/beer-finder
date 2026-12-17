@@ -150,6 +150,23 @@ function placeLinks(p, beer, city) {
   }
   return out;
 }
+// One-tap searches of forums, deal sites and price surveys (opened in the browser; nothing is read automatically).
+function wider(beer, city, cc) {
+  const c = String(city).split(',')[0].trim(), q = encodeURIComponent, yr = '&tbs=qdr:y';
+  const numbeo = c.replace(/\s+/g,'-').replace(/^./, m => m.toUpperCase());
+  const L = [
+    ['Reddit discussions', `https://www.reddit.com/search/?q=${q(`"${beer}" price ${c}`)}`],
+    ['Forums and reviews (past year)', G(`"${beer}" (price OR pint OR "£" OR "€") ${c} (forum OR reddit OR review)`) + yr],
+    ['Pub reviews mentioning the price', G(`"${beer}" pint price ${c} pub review`) + yr],
+    ['Tripadvisor mentions', G(`site:tripadvisor.co.uk "${beer}" ${c}`)],
+    [`Typical beer prices in ${c} (Numbeo)`, `https://www.numbeo.com/cost-of-living/in/${numbeo}`],
+    ['Untappd check-ins and venues', `https://untappd.com/search?q=${q(beer)}`],
+    ['RateBeer', G(`site:ratebeer.com "${beer}"`)],
+  ];
+  if (cc === 'GB' || !cc) L.splice(2, 0, ['Deals on hotukdeals', `https://www.hotukdeals.com/search?q=${q(beer)}`]);
+  if (cc === 'SI') L.splice(2, 0, ['Slovenian forums (Med.Over.Net)', G(`site:med.over.net "${beer}" cena`)]);
+  return L;
+}
 function links(beer, cc) {
   const q = encodeURIComponent(beer);
   const uk = [['Trolley (compares UK supermarkets)',`https://www.trolley.co.uk/search/?q=${q}`],['Tesco',`https://www.tesco.com/groceries/en-GB/search?query=${q}`],["Sainsbury's",`https://www.sainsburys.co.uk/gol-ui/SearchResults/${q}`],['Asda',`https://groceries.asda.com/search/${q}`],['Morrisons',`https://groceries.morrisons.com/search?q=${q}`],['Waitrose',`https://www.waitrose.com/ecom/shop/search?searchTerm=${q}`],['Beer Hawk (buy online)',`https://www.beerhawk.co.uk/search?q=${q}`],['Amazon UK (buy online)',`https://www.amazon.co.uk/s?k=${q}`],['Ocado',`https://www.ocado.com/search?entry=${q}`]];
@@ -233,6 +250,10 @@ function render(out) {
   ${s.onAI ? `<div class="ai-cta"><div><b>Automatic price search</b><br><span class="meta">Claude searches the web for places that stock it and their prices (uses your API key).</span></div><button type="button" class="go" id="aiGo">Find prices with Claude</button></div>` : ''}
   <h3>Buy or check prices</h3>
   <div class="lk">${links(s.beer, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
+  <details class="wider"><summary>Search forums and other sources for prices</summary>
+   <p class="meta">These open searches of forums, deal sites, reviews and price surveys. Read what people paid, then log it below so everyone gets it.</p>
+   <div class="lk">${wider(s.beer, s.city, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
+  </details>
   <h3>${shared ? 'Prices from everyone' : 'Your price log'}</h3>${s.sharedErr ? `<p class="meta">${esc(s.sharedErr)}</p>` : ''}
   ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · ${esc(ago(e.at))}${e.mine ? ' · <b>you</b>' : ''}${e.pending ? ' · waiting to upload' : ''}</div></div><div class="pr">${esc(money(e.price,e.currency||cur))}<small>${esc(money(v,e.currency||cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div>${e.mine ? `<div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div>` : ''}</li>`}).join('')}</ol>` : ''}
   <form id="logf" class="logf">

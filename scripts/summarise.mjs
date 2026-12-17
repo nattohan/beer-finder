@@ -19,7 +19,7 @@ async function fromSharedLog(n) {
   if (!n) return [];
   try {
     const body = { structuredQuery: { from: [{ collectionId: 'prices' }], orderBy: [{ field: { fieldPath: 'at' }, direction: 'DESCENDING' }], limit: 400 } };
-    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${FIREBASE.projectId}/databases/(default)/documents:runQuery?key=${FIREBASE.apiKey}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const r = await fetch(`https://firestore.googleapis.com/v1/projects/${FIREBASE.projectId}/databases/(default)/documents:runQuery?key=${FIREBASE.apiKey}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30000) });
     const j = await r.json();
     const counts = new Map();
     for (const x of j) { const f = x.document?.fields; if (!f) continue;
@@ -31,9 +31,10 @@ async function fromSharedLog(n) {
 
 function prompt(beer, city) {
   return `Today is ${today}. Use Google Search to find what people currently pay for "${beer}" in or near ${city}, and where it is available.
+Search in English AND in the local language of ${city} (for example Slovenian in Slovenia: cena, pivo, trgovina, lokal; German in Germany: Preis, Bier), and include local-language shop listings and forums.
 Look at supermarket and off-licence listings, pub menus, forums (e.g. Reddit), deal sites, reviews and news. Prefer information from the last 12 months.
 Reply with ONLY one JSON object, no markdown fences:
-{"summary": "2-3 plain sentences: typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
+{"summary": "2-3 plain English sentences (translate anything you found in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
  "currency": "GBP or EUR",
  "shop": {"low": number|null, "high": number|null, "size": "e.g. 500 ml bottle, 4 x 330 ml"},
  "pub": {"low": number|null, "high": number|null, "size": "e.g. pint, 0.5 l"},
@@ -46,8 +47,8 @@ Use null where you found nothing. Up to 5 examples, only ones you actually found
 async function ask(beer, city) {
   const body = { contents: [{ role: 'user', parts: [{ text: prompt(beer, city) }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.2 } };
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
-    if (r.status === 429 || r.status >= 500) { console.log(`  ${r.status}, waiting before retry`); await sleep(30000 * attempt); continue; }
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body), signal: AbortSignal.timeout(120000) }).catch(e => ({ status: 599, err: e }));
+    if (r.status === 429 || r.status >= 500) { let msg = r.err ? r.err.message : ''; try { msg ||= (await r.json()).error?.message || ''; } catch {} console.log(`  ${r.status} ${msg.slice(0, 400)}, waiting before retry`); if (/limit: 0\b/.test(msg)) throw new Error('no free quota for this model/tool: ' + msg.slice(0, 300)); await sleep(30000 * attempt); continue; }
     const j = await r.json();
     if (!r.ok) throw new Error(j.error?.message || 'HTTP ' + r.status);
     const c = j.candidates?.[0];

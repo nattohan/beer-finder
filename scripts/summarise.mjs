@@ -64,9 +64,12 @@ async function gather(beer, city) {
   const qs = [[`${beer} price`, 'en'], [`"${beer}" pint price ${c}`, 'en'], [`"${beer}" ${c} pub OR bar OR menu`, 'en']];
   if (ct && ct.lang !== 'en') qs.push([`${beer} ${w.price}`, 'local'], [`${beer} ${c} ${w.bar} ${w.price}`, 'local']);
   const seen = new Set(), res = [];
+  // Keep only results that name the beer (search engines sometimes drift off-topic).
+  const key = norm(beer).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter(x => x.length > 2 && !['the','beer','lager','original','premium'].includes(x));
+  const about = x => { const h = norm(x.title + ' ' + x.text + ' ' + x.url); return key.slice(0, 2).some(k => h.includes(k)); };
   for (const [q, kind] of qs) {
     for (const f of [() => ddg(q, kind === 'local' ? DDG_REGION[cc] : (DDG_REGION[cc] || 'uk-en')), () => bing(q, cc)]) {
-      try { for (const x of await f()) { const k = x.url.replace(/[?#].*$/, ''); if (seen.has(k) || !x.text) continue; seen.add(k); res.push(x); } } catch (e) { console.log('  search:', e.message); }
+      try { for (const x of await f()) { const k = x.url.replace(/[?#].*$/, ''); if (seen.has(k) || !x.text || !about(x)) continue; seen.add(k); res.push(x); } } catch (e) { console.log('  search:', e.message); }
       await sleep(1500);
     }
   }
@@ -82,7 +85,7 @@ function prompt(beer, city, cc, results) {
   return `Today is ${today}. Below are web search results (some may be in ${ct ? 'the local language of ' + ct.n : 'other languages'}) about "${beer}" in or near ${city}.
 Using ONLY these results, work out what people currently pay for "${beer}" in shops and in pubs/bars in or near ${city}, and where it's available.
 Shop prices from national supermarket or online shop listings in ${ct ? ct.n : 'the same country'} count (chains usually price the same nationwide); say which shop.
-Ignore results about other beers or other countries. If the results show nothing useful, say so and use null values; never guess numbers.
+Ignore results about other beers, other variants (e.g. alcohol-free, dark or radler versions unless that is the beer asked about) or other countries. If the results show nothing useful, say so and use null values; never guess numbers.
 Reply with ONLY one JSON object, no markdown fences:
 {"summary": "2-3 plain English sentences (translate anything in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
  "currency": "${ct?.cur || 'GBP'} (or the currency actually shown)",

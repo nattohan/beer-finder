@@ -1,0 +1,7 @@
+{
+  "cities": {
+    "Nottingham, UK": ["Erdinger Weißbier", "Erdinger Dunkel", "Delirium Tremens", "Guinness Draught", "Peroni Nastro Azzurro", "Moretti", "Stella Artois", "Madri Excepcional", "Camden Hells Lager", "BrewDog Punk IPA", "Castle Rock Harvest Pale", "Doom Bar", "Pilsner Urquell", "Paulaner Hefe-Weißbier", "Leffe Blonde", "Duvel", "Asahi Super Dry", "Heineken", "Thatchers Gold", "Kozel Dark"],
+    "Ljubljana, Slovenia": ["Union Lager", "Zlatorog (Laško)", "Union Temno", "Erdinger Weißbier", "Delirium Tremens", "Guinness Draught", "Paulaner Hefe-Weißbier", "Heineken", "Pilsner Urquell", "Leffe Blonde"]
+  },
+  "extraFromSharedLog": 15
+}

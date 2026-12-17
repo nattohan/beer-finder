@@ -1,1 +1,75 @@
-{"updated":null,"items":{}}
+{
+ "updated": "2026-12-17T22:52:35.296Z",
+ "model": "gemini-3.5-flash-lite",
+ "items": {
+  "erdinger weissbier|nottingham": {
+   "beer": "Erdinger Weißbier",
+   "city": "Nottingham, UK",
+   "summary": "The provided search results contain no information about Erdinger Weißbier prices or availability in or near Nottingham, UK. Therefore, all pricing and location data are unavailable.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Evidence is thin as the search results contain no relevant data.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T22:51:56.321Z"
+  },
+  "erdinger dunkel|nottingham": {
+   "beer": "Erdinger Dunkel",
+   "city": "Nottingham, UK",
+   "summary": "The provided search results contain no information regarding Erdinger Dunkel prices, availability, shops, or pubs in or near Nottingham, UK. Evidence is completely absent.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T22:52:11.163Z"
+  },
+  "delirium tremens|nottingham": {
+   "beer": "Delirium Tremens",
+   "city": "Nottingham, UK",
+   "summary": "The search results contain no useful information regarding the price or availability of \"Delirium Tremens\" in or near Nottingham, UK. As a result, price and availability data are unavailable.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No availability data found in the search results.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T22:52:28.292Z"
+  }
+ }
+}

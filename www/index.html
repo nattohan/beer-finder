@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beer finder</title>
+<meta name="x-search" content="A beer finder: type a beer and a city, choose bars, shops or both, and it searches the web for the nearest places serving or selling it, ranked by cheapest price. Keeps a list of favourite beers and can check the best current deal on each. Golden beer-coloured header with a search form and result cards with price bars and map links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--gold:#f5b400;--gold2:light-dark(#ffd65a,#3a2a00);--bg:light-dark(#fffdf6,#14100a);--card:light-dark(#ffffff,#1f1910);--ink:light-dark(#1c1208,#f6efe2);--mute:light-dark(#6b5d48,#b9aa90);--line:light-dark(#eadfc8,#3a2f1f);--red:#d7263d;--head:#1c1208}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--gold);color:var(--head);padding:28px 16px 30px}
+.wrap{max-width:1240px;margin:0 auto}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.setb{background:transparent;color:var(--head);border-width:2px}
+dialog{border:0;border-radius:16px;padding:22px;max-width:520px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}dialog::backdrop{background:#0008}dialog h2{margin:0 0 8px}dialog p{font-size:15px}dialog .row{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}dialog input{border-color:var(--line)}
+h1{font:400 clamp(34px,6vw,52px)/1.05 "Alfa Slab One",Georgia,serif;margin:0 0 6px}
+header p{margin:0 0 20px;max-width:62ch;font-weight:500}
+form{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:end}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+input,select,button{font:inherit;font-size:16px}
+input,select{width:100%;height:48px;border:2px solid var(--head);border-radius:10px;padding:0 12px;background:#fff;color:#1c1208}
+button{min-height:44px;border-radius:10px;border:2px solid var(--head);cursor:pointer;font-weight:700;padding:0 16px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.go{height:48px;background:var(--head);color:var(--gold);padding:0 22px}
+.go:disabled{opacity:.6;cursor:wait}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.seg button{background:transparent;color:var(--head)}
+.seg button[aria-pressed=true]{background:var(--head);color:var(--gold)}
+.seg .lbl{font-size:13px;font-weight:700;margin-right:4px}
+.cities{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.cities button{background:#fff8;border-width:1px;min-height:36px;font-weight:600;font-size:14px;color:var(--head)}
+@media(max-width:820px){form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}form .b{grid-column:1/-1}.go{width:100%}.cities{margin-left:0}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+.favs{background:var(--gold2);padding:14px 16px;border-bottom:1px solid var(--line)}
+.favs .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.favs h2{font-size:15px;margin:0 8px 0 0}
+.chip{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:999px;overflow:hidden}
+.chip button{border:0;background:transparent;color:var(--ink);min-height:40px;padding:0 12px;font-weight:600}
+.chip button.x{padding:0 12px 0 4px;color:var(--mute);font-weight:400}
+.chip.sug{border-style:dashed}
+.chip.sug button{color:var(--mute)}
+.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.star{background:var(--card);color:var(--ink)}
+main{padding:24px 16px 48px}
+.status{color:var(--mute);min-height:1.5em;white-space:pre-wrap;max-height:9em;overflow:hidden}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;margin-bottom:16px}
+.top h2{font:400 clamp(24px,4vw,36px)/1.1 "Alfa Slab One",Georgia,serif;margin:0}
+.top .sum{color:var(--mute);margin:6px 0 0;max-width:75ch}
+.sort{display:flex;gap:6px}
+.sort button{background:var(--card);color:var(--ink);border-width:1px}
+.sort button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+li.r{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:6px 16px}
+li.r.best{border:2px solid var(--gold)}
+.nm{font-weight:700;font-size:17px}
+.meta{color:var(--mute);font-size:14px}
+.kind{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--gold2);margin-right:6px}
+.pr{text-align:right;font:400 26px/1 "Alfa Slab One",Georgia,serif}
+.pr small{display:block;font:500 13px/1.4 Inter,sans-serif;color:var(--mute);margin-top:4px}
+.bar{grid-column:1/-1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold)}
+.links{grid-column:1/-1;display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.conf{font-size:12px;font-weight:700}
+.conf.listed{color:#1d8a4a}.conf.reported{color:#b07800}.conf.estimate{color:var(--red)}
+.tip{margin-top:18px;padding:14px 16px;border-left:4px solid var(--gold);background:var(--card)}
+.empty{padding:28px 0;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:22px;max-width:80ch}
+.srcs{font-size:13px;color:var(--mute);margin-top:12px}
+.srcs a{margin-right:10px;overflow-wrap:anywhere}
+.deal{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.err{color:var(--red);font-weight:600}
+@media(max-width:560px){li.r{grid-template-columns:minmax(0,1fr)}.pr{text-align:left}.top{grid-template-columns:minmax(0,1fr)}}
+.ta{position:relative}
+#beerSug{position:absolute;z-index:20;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;color:#1c1208;border:2px solid var(--head);border-radius:12px;max-height:340px;overflow:auto;box-shadow:0 10px 24px #0004}
+#beerSug li{padding:8px 10px;border-radius:8px;cursor:pointer;line-height:1.3}
+#beerSug li[aria-selected=true],#beerSug li:hover{background:#ffe9a3}
+#beerSug small{display:block;color:#6b5d48;font-size:13px}
+#beerSug .any{color:#6b5d48;font-style:italic}
+.binfo{margin:6px 0 0;font-size:15px}
+.links a.buy{font-weight:700}
+h3{font:400 22px/1.2 "Alfa Slab One",Georgia,serif;margin:28px 0 10px}
+.lk{display:flex;flex-wrap:wrap;gap:8px}.lk a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;text-decoration:none;font-weight:600;background:var(--card)}
+.logf{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.2fr) auto;gap:10px;align-items:end;margin-top:12px;background:var(--gold2);padding:14px;border-radius:14px}
+.logf input,.logf select{border-color:var(--line)}
+@media(max-width:820px){.logf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.logf .b{grid-column:1/-1}.logf .go{width:100%}}
+.lnk{background:none;border:0;padding:0;min-height:32px;text-decoration:underline;color:inherit;font-weight:400;font-size:14px}
+.hit{font-size:12px;font-weight:700;background:#1d8a4a;color:#fff;padding:2px 8px;border-radius:999px;vertical-align:middle}
+li.pl{grid-template-columns:minmax(0,1fr) 90px}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="hd"><h1>Beer finder</h1><button type="button" id="locBtn" class="setb">Use my location</button></div>
+  <p>Pick from 199 popular beers (or type any) and a city. See nearby pubs and shops, check prices at the big retailers in one tap, and keep a log of the prices you find, ranked cheapest first.</p>
+  <form id="f">
+   <div class="ta"><label for="beer">Beer</label><input id="beer" placeholder="Search popular beers or type any" autocomplete="off" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="beerSug"><ul id="beerSug" role="listbox" hidden></ul></div>
+   <div><label for="city">City</label><input id="city" value="Nottingham, UK" required></div>
+   <div><label for="near">Near (optional)</label><input id="near" placeholder="Postcode or area, e.g. NG1 or Lace Market"></div>
+   <div class="b"><button class="go" id="go" type="submit">Search</button></div>
+  </form>
+  <div class="seg" role="group" aria-label="What to search">
+   <span class="lbl">Look for</span>
+   <button type="button" data-m="both" aria-pressed="true">Bars and shops</button>
+   <button type="button" data-m="bars" aria-pressed="false">Bars</button>
+   <button type="button" data-m="shops" aria-pressed="false">Shops</button>
+   <div class="cities" id="cities"></div>
+  </div>
+ </div>
+</header>
+<section class="favs"><div class="wrap" id="favs"><h2>Favourites</h2></div></section>
+<main><div class="wrap" id="out">
+ <div class="empty">Choose a favourite above or type any beer, then press Find best offers.</div>
+</div>
+<p class="note wrap">Free to use: no account, no AI, no API keys. Nearby places come from OpenStreetMap; prices come from the shop links and from what you log. Your favourites and price log stay on this device.</p>
+</main>
+<script src="beers.js"></script>
+<script src="free.js"></script>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const SUGGEST=['Erdinger Weißbier','Erdinger Dunkel','Delirium Tremens'];
+const PRESET=['Nottingham, UK','Ljubljana, Slovenia','London, UK'];
+let mode='both',favs=LS.get('bf-favs',[]),coords=null;
+function setMode(m){mode=m;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))}
+document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{setMode(b.dataset.m);if($('out').querySelector('h2'))search()}));
+function renderCities(){
+ const rec=LS.get('bf-cities',[]);const all=[...new Set([...PRESET,...rec])].slice(0,6);
+ $('cities').innerHTML=all.map(c=>`<button type="button" data-c="${esc(c)}">${esc(c.split(',')[0])}</button>`).join('');
+}
+$('cities').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){$('city').value=b.dataset.c;$('near').value='';coords=null}});
+$('near').addEventListener('input',()=>{coords=null});
+$('city').addEventListener('input',()=>{coords=null});
+function renderFavs(){
+ const cur=$('beer').value.trim();
+ const isFav=cur&&favs.some(f=>f.toLowerCase()===cur.toLowerCase());
+ const sug=SUGGEST.filter(s=>!favs.some(f=>f.toLowerCase()===s.toLowerCase()));
+ $('favs').innerHTML='<h2>Favourites</h2>'+
+  favs.map(f=>`<span class="chip"><button type="button" data-use="${esc(f)}">${esc(f)}</button><button type="button" class="x" data-del="${esc(f)}" aria-label="Remove ${esc(f)}">✕</button></span>`).join('')+
+  (favs.length<3?sug.map(s=>`<span class="chip sug"><button type="button" data-add="${esc(s)}">+ ${esc(s)}</button></span>`).join(''):'')+
+  (cur&&!isFav?`<button type="button" class="star" data-add="${esc(cur)}">☆ Save “${esc(cur)}”</button>`:'')+
+  (favs.length?`<button type="button" class="ghost" id="dealsBtn">My best deals</button>`:'');
+}
+$('beer').addEventListener('input',renderFavs);
+const nm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
+let sugIdx=-1,sugItems=[];
+function suggest(){
+ const q=nm($('beer').value.trim()),B=window.BEERS||[];
+ let list;
+ if(!q){list=[...favs.map(f=>B.find(b=>nm(b[0])===nm(f))||[f,'','',null,'']),...B.filter(b=>!favs.some(f=>nm(f)===nm(b[0]))).slice(0,6)]}
+ else{const words=q.split(/\s+/);
+  list=B.map(b=>{const n=nm(b[0]),h=n+' '+nm(b[1])+' '+nm(b[2])+' '+nm(b[4]);if(!words.every(w=>h.includes(w)))return null;
+   return [b,(n.startsWith(q)?0:n.includes(q)?1:2)-(favs.some(f=>nm(f)===n)?3:0)]}).filter(Boolean).sort((a,b)=>a[1]-b[1]).map(x=>x[0]).slice(0,10)}
+ sugItems=list;sugIdx=-1;
+ const typed=$('beer').value.trim();
+ $('beerSug').innerHTML=list.map((b,i)=>`<li role="option" id="sg${i}" data-i="${i}" aria-selected="false">${favs.some(f=>nm(f)===nm(b[0]))?'★ ':''}${esc(b[0])}${b[1]?`<small>${esc(b[1])} · ${esc(b[2])} · ${esc(b[3])}% · ${esc(b[4])}</small>`:''}</li>`).join('')+
+  (typed&&!list.some(b=>nm(b[0])===nm(typed))?`<li role="option" class="any" data-any="1" aria-selected="false">Search for “${esc(typed)}” anyway</li>`:'');
+ const show=$('beerSug').children.length>0;$('beerSug').hidden=!show;$('beer').setAttribute('aria-expanded',show);
+}
+function pick(v){$('beer').value=v;$('beerSug').hidden=true;$('beer').setAttribute('aria-expanded',false);renderFavs()}
+$('beer').addEventListener('input',suggest);
+$('beer').addEventListener('focus',suggest);
+$('beer').addEventListener('blur',()=>setTimeout(()=>{$('beerSug').hidden=true;$('beer').setAttribute('aria-expanded',false)},150));
+$('beerSug').addEventListener('mousedown',e=>e.preventDefault());
+$('beerSug').addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;if(li.dataset.any){pick($('beer').value.trim())}else pick(sugItems[+li.dataset.i][0]);search()});
+$('beer').addEventListener('keydown',e=>{
+ const lis=[...$('beerSug').children];if($('beerSug').hidden||!lis.length)return;
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sugIdx=(sugIdx+(e.key==='ArrowDown'?1:-1)+lis.length)%lis.length;lis.forEach((l,i)=>l.setAttribute('aria-selected',i===sugIdx));$('beer').setAttribute('aria-activedescendant',lis[sugIdx].id||'');lis[sugIdx].scrollIntoView({block:'nearest'})}
+ else if(e.key==='Enter'&&sugIdx>=0){e.preventDefault();lis[sugIdx].click()}
+ else if(e.key==='Escape'){$('beerSug').hidden=true}
+});
+
+$('favs').addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.use){$('beer').value=t.dataset.use;renderFavs();search()}
+ else if(t.dataset.add){if(!favs.some(f=>f.toLowerCase()===t.dataset.add.toLowerCase())){favs=[...favs,t.dataset.add];LS.set('bf-favs',favs)}renderFavs()}
+ else if(t.dataset.del){favs=favs.filter(f=>f!==t.dataset.del);LS.set('bf-favs',favs);renderFavs()}
+ else if(t.id==='dealsBtn'){window.Free.deals(favs,$('city').value.trim()||'Nottingham, UK',$('out'))}
+});
+$('out').addEventListener('click',e=>{const a=e.target.closest('[data-beer]');if(a){e.preventDefault();$('beer').value=a.dataset.beer;renderFavs();search()}});
+$('locBtn').addEventListener('click',()=>{
+ if(!navigator.geolocation){$('locBtn').textContent='Location unavailable';return}
+ $('locBtn').textContent='Finding you…';
+ navigator.geolocation.getCurrentPosition(p=>{coords={lat:p.coords.latitude,lon:p.coords.longitude};$('near').value='My location';$('locBtn').textContent='Use my location';if($('beer').value.trim())search()},
+  ()=>{$('locBtn').textContent='Location unavailable';setTimeout(()=>$('locBtn').textContent='Use my location',2500)},{enableHighAccuracy:false,timeout:15000,maximumAge:300000});
+});
+function search(){
+ const beer=$('beer').value.trim(),city=$('city').value.trim(),near=$('near').value.trim();
+ if(!beer||!city){$('beer').focus();return}
+ const rec=LS.get('bf-cities',[]);LS.set('bf-cities',[city,...rec.filter(c=>c!==city)].slice(0,4));renderCities();
+ LS.set('bf-last',{beer,city,near:coords?'':near,mode});
+ window.Free.run({beer,city,near:coords?'':near,coords,mode,out:$('out')});
+}
+$('f').addEventListener('submit',e=>{e.preventDefault();search()});
+renderCities();
+const last=LS.get('bf-last',null);
+if(last&&last.beer&&last.city){$('beer').value=last.beer;$('city').value=last.city;$('near').value=last.near||'';setMode(last.mode||'both')}
+renderFavs();
+}
+</script>
+
+</body>
+</html>

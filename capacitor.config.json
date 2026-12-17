@@ -1,0 +1,1 @@
+{ "appId": "uk.nathan.beerfinder", "appName": "Beer Finder", "webDir": "www", "android": { "allowMixedContent": false } }

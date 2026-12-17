@@ -1,0 +1,185 @@
+// Free mode: no API key needed. Nearby places come from OpenStreetMap,
+// price checks are links to shop searches, and prices you see are logged on this device.
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const SIZES = [['pint','Pint (568 ml)',568],['half','Half pint (284 ml)',284],['330','330 ml bottle/can',330],['440','440 ml can',440],['500','500 ml bottle/can',500],['750','750 ml bottle',750],['4x330','4 × 330 ml',1320],['4x440','4 × 440 ml',1760],['4x500','4 × 500 ml',2000],['6x330','6 × 330 ml',1980],['12x330','12 × 330 ml',3960]];
+const ml = id => (SIZES.find(s => s[0] === id) || [0,0,500])[2];
+const sizeLabel = id => (SIZES.find(s => s[0] === id) || [0,id])[1];
+const CUR = {GB:'GBP',SI:'EUR',IE:'EUR',DE:'EUR',BE:'EUR',NL:'EUR',FR:'EUR',AT:'EUR',IT:'EUR',ES:'EUR',HR:'EUR',US:'USD',CZ:'CZK',PL:'PLN',HU:'HUF'};
+const money = (v,c) => { try { return new Intl.NumberFormat('en-GB',{style:'currency',currency:c||'GBP'}).format(v) } catch { return (+v).toFixed(2) } };
+const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
+
+async function getJSON(url, opts={}, ms=25000) {
+  const ac = new AbortController(); const t = setTimeout(() => ac.abort(), ms);
+  try { const r = await fetch(url, {...opts, signal: ac.signal}); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }
+  finally { clearTimeout(t); }
+}
+
+// Place name -> {lat, lon, cc, label}
+async function geocode(q) {
+  try {
+    const j = await getJSON('https://photon.komoot.io/api/?limit=1&q=' + encodeURIComponent(q));
+    const f = j.features?.[0];
+    if (f) { const p = f.properties || {}; return {lat:f.geometry.coordinates[1], lon:f.geometry.coordinates[0], cc:(p.countrycode||'').toUpperCase(), label:[p.name,p.city,p.country].filter(Boolean).join(', ')}; }
+  } catch {}
+  const j = await getJSON('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=1&q=' + encodeURIComponent(q));
+  if (!j[0]) throw new Error(`Couldn't find “${q}” on the map.`);
+  return {lat:+j[0].lat, lon:+j[0].lon, cc:(j[0].address?.country_code||'').toUpperCase(), label:j[0].display_name};
+}
+
+function km(a,b,c,d){const R=6371,r=x=>x*Math.PI/180,x=r(c-a),y=r(d-b);const h=Math.sin(x/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+
+const MIRRORS = ['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+async function nearby(lat, lon, radius) {
+  const q = `[out:json][timeout:25];(nwr["amenity"~"^(pub|bar|biergarten)$"](around:${radius},${lat},${lon});nwr["shop"~"^(alcohol|beverages|wine|supermarket|convenience)$"](around:${radius},${lat},${lon}););out center tags 400;`;
+  let last;
+  for (const m of MIRRORS) {
+    try { const j = await getJSON(m, {method:'POST', body:'data='+encodeURIComponent(q), headers:{'Content-Type':'application/x-www-form-urlencoded'}}, 30000);
+      return (j.elements||[]).map(e => { const t=e.tags||{}, la=e.lat??e.center?.lat, lo=e.lon??e.center?.lon;
+        return {name:t.name||t.brand||'', kind:t.amenity?'bar':'shop', type:t.amenity||t.shop, brand:t.brand||'', tags:t,
+          addr:[[t['addr:housenumber'],t['addr:street']].filter(Boolean).join(' '),t['addr:postcode']].filter(Boolean).join(', '),
+          web:t.website||t['contact:website']||'', km:la!=null?km(lat,lon,la,lo):null}; }).filter(p => p.name && p.km != null).sort((a,b) => a.km-b.km);
+    } catch (e) { last = e; }
+  }
+  throw last || new Error('Map data is unavailable right now.');
+}
+
+// Does OpenStreetMap say this place serves the beer's brewery/brand?
+function beerInfo(beer) { const b = norm(beer); return (window.BEERS||[]).find(x => norm(x[0]) === b) || null; }
+function matches(p, beer) {
+  const info = beerInfo(beer);
+  const keys = [norm(beer).split(/\s+/).find(w => w.length > 3), info && norm(info[1]).replace(/\(.*\)/,'').split(/\s+/).find(w => w.length > 3)].filter(Boolean);
+  if (!keys.length) return false;
+  const hay = norm(['brewery','brewery:note','drink:beer','beer','brand','operator'].map(k => p.tags[k]).filter(Boolean).join(' '));
+  return keys.some(k => hay.includes(k));
+}
+
+const G = q => 'https://www.google.com/search?q=' + encodeURIComponent(q);
+const RETAILERS = [
+  [/tesco/, 'Tesco', b => `https://www.tesco.com/groceries/en-GB/search?query=${encodeURIComponent(b)}`],
+  [/sainsbury/, "Sainsbury's", b => `https://www.sainsburys.co.uk/gol-ui/SearchResults/${encodeURIComponent(b)}`],
+  [/asda/, 'Asda', b => `https://groceries.asda.com/search/${encodeURIComponent(b)}`],
+  [/morrisons/, 'Morrisons', b => `https://groceries.morrisons.com/search?q=${encodeURIComponent(b)}`],
+  [/waitrose/, 'Waitrose', b => `https://www.waitrose.com/ecom/shop/search?searchTerm=${encodeURIComponent(b)}`],
+  [/co-?op|cooperative/, 'Co-op', b => G(`site:coop.co.uk ${b}`)],
+  [/aldi/, 'Aldi', b => G(`site:aldi.co.uk ${b}`)],
+  [/lidl/, 'Lidl', b => G(`site:lidl.co.uk ${b}`)],
+  [/marks|m&s/, 'M&S', b => G(`site:marksandspencer.com ${b}`)],
+  [/iceland/, 'Iceland', b => G(`site:iceland.co.uk ${b}`)],
+  [/booths/, 'Booths', b => G(`site:booths.co.uk ${b}`)],
+  [/majestic/, 'Majestic', b => G(`site:majestic.co.uk ${b}`)],
+  [/bargain booze/, 'Bargain Booze', b => G(`site:bargainbooze.co.uk ${b}`)],
+  [/mercator/, 'Mercator', b => `https://mercatoronline.si/brskaj#search=${encodeURIComponent(b)}`],
+  [/hofer/, 'Hofer', b => G(`site:hofer.si ${b}`)],
+  [/\btus\b|tuš/, 'Tuš', b => G(`site:tus.si ${b}`)],
+  [/spar/, 'Spar', b => G(`spar ${b} price`)],
+];
+const safe = u => /^https?:\/\//i.test(u||'') ? (u.startsWith('http://') ? 'https://' + u.slice(7) : u) : (u && /^[\w.-]+\.[a-z]{2,}/i.test(u) ? 'https://' + u : '');
+function placeLinks(p, beer, city) {
+  const t = p.tags, out = [], who = norm([p.name, t.brand, t.operator].join(' '));
+  const web = safe(p.web), menu = safe(t['website:menu'] || t['menu:url'] || t['url:menu'] || t['contact:menu']);
+  if (p.kind === 'shop') {
+    const r = RETAILERS.find(([re]) => re.test(who));
+    if (r) out.push([`Find it at ${r[1]}`, r[2](beer), 'buy']);
+    if (web) out.push(['Shop website', web]);
+    if (!r) out.push(['Search this shop for it', G(`"${p.name}" ${city.split(',')[0]} ${beer}`)]);
+  } else {
+    if (menu) out.push(['Menu', menu, 'buy']);
+    if (web) out.push(['Website', web]);
+    if (/wetherspoon/.test(who)) out.push(['Wetherspoon menu', 'https://www.jdwetherspoon.com/pubs/', 'buy']);
+    out.push(['Untappd venue', `https://untappd.com/search?q=${encodeURIComponent(p.name)}&type=venues`]);
+    out.push([`Search menu for ${beer.split(' ')[0]}`, G(`"${p.name}" ${city.split(',')[0]} menu ${beer}`)]);
+  }
+  return out;
+}
+function links(beer, cc) {
+  const q = encodeURIComponent(beer);
+  const uk = [['Trolley (compares UK supermarkets)',`https://www.trolley.co.uk/search/?q=${q}`],['Tesco',`https://www.tesco.com/groceries/en-GB/search?query=${q}`],["Sainsbury's",`https://www.sainsburys.co.uk/gol-ui/SearchResults/${q}`],['Asda',`https://groceries.asda.com/search/${q}`],['Morrisons',`https://groceries.morrisons.com/search?q=${q}`],['Waitrose',`https://www.waitrose.com/ecom/shop/search?searchTerm=${q}`],['Beer Hawk (buy online)',`https://www.beerhawk.co.uk/search?q=${q}`],['Amazon UK (buy online)',`https://www.amazon.co.uk/s?k=${q}`],['Ocado',`https://www.ocado.com/search?entry=${q}`]];
+  const si = [['Mercator',`https://mercatoronline.si/brskaj#search=${q}`],['Google prices (SI)',`https://www.google.com/search?tbm=shop&gl=si&q=${q}`]];
+  const any = [['Untappd (beer page and where it’s drunk)',`https://untappd.com/search?q=${q}`],['Google Shopping',`https://www.google.com/search?tbm=shop&q=${q}`],['Pubs near me serving it (Google Maps)',`https://www.google.com/maps/search/${encodeURIComponent(beer+' pub')}`]];
+  return (cc === 'GB' ? uk : cc === 'SI' ? si : []).concat(any);
+}
+
+// ---- price log ----
+const getLog = () => LS.get('bf-log', []);
+function addLog(e) { const l = getLog(); l.push({...e, id: Date.now()+''+Math.random().toString(36).slice(2,6), at: Date.now()}); LS.set('bf-log', l); }
+function delLog(id) { LS.set('bf-log', getLog().filter(e => e.id !== id)); }
+const per500 = e => e.price / ml(e.size) * 500;
+function logFor(beer, city) {
+  const b = norm(beer), c = norm(String(city).split(',')[0]);
+  return getLog().filter(e => norm(e.beer) === b && (!c || norm(e.city).includes(c))).sort((x,y) => per500(x)-per500(y));
+}
+
+let state = null;
+async function run({beer, city, near, coords, mode, out, onAI}) {
+  out.innerHTML = `<p class="status">Looking up ${esc(near||city)}…</p>`;
+  let where;
+  try {
+    where = coords ? {...coords, cc: state?.where?.cc || '', label:'your location'} : await geocode(near ? `${near}, ${city}` : city);
+  } catch (e) { where = null; out.innerHTML = `<p class="status err">${esc(e.message)}</p>`; }
+  state = {beer, city, near, mode, where, places: null, err: null, onAI};
+  render(out);
+  if (!where) return;
+  try {
+    let pl = await nearby(where.lat, where.lon, 2000);
+    if (pl.length < 8) pl = await nearby(where.lat, where.lon, 5000);
+    state.places = pl;
+  } catch (e) { state.err = e.message; }
+  render(out);
+}
+
+function render(out) {
+  const s = state; if (!s) return;
+  const cur = CUR[s.where?.cc] || (/(uk|united kingdom|england)/i.test(s.city) ? 'GBP' : 'EUR');
+  const log = logFor(s.beer, s.city);
+  const shopMin = log.find(e => e.kind==='shop'), barMin = log.find(e => e.kind==='bar');
+  const est = log.length ? [shopMin && `cheapest in a shop ${money(shopMin.price,cur)} (${sizeLabel(shopMin.size)}) at ${shopMin.place}`, barMin && `cheapest in a bar ${money(barMin.price,cur)} (${sizeLabel(barMin.size)}) at ${barMin.place}`].filter(Boolean).join('; ') : '';
+  const want = k => s.mode === 'both' || (s.mode === 'bars' ? k === 'bar' : k === 'shop');
+  const places = (s.places||[]).filter(p => want(p.kind));
+  places.forEach(p => p.hit = matches(p, s.beer));
+  const shown = [...places.filter(p => p.hit), ...places.filter(p => !p.hit)].slice(0, 25);
+  const cityShort = esc(String(s.city).split(',')[0]);
+  out.innerHTML = `
+  <div class="top"><div><h2>${esc(s.beer)} in ${cityShort}</h2>
+   ${(i => i ? `<p class="binfo"><b>${esc(i[1])}</b> · ${esc(i[2])} · ${esc(i[3])}% ABV · ${esc(i[4])}</p>` : '')(beerInfo(s.beer))}
+   <p class="sum">${est ? `From your log: ${esc(est)}.` : 'No prices logged for this beer here yet. Check the links below, then log what you find.'}</p></div></div>
+  ${s.onAI ? `<div class="ai-cta"><div><b>Automatic price search</b><br><span class="meta">Claude searches the web for places that stock it and their prices (uses your API key).</span></div><button type="button" class="go" id="aiGo">Find prices with Claude</button></div>` : ''}
+  <h3>Buy or check prices</h3>
+  <div class="lk">${links(s.beer, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
+  <h3>Your price log</h3>
+  ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · logged ${esc(new Date(e.at).toLocaleDateString('en-GB'))}</div></div><div class="pr">${esc(money(e.price,cur))}<small>${esc(money(v,cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div><div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div></li>`}).join('')}</ol>` : ''}
+  <form id="logf" class="logf">
+   <div><label for="lgPlace">Place</label><input id="lgPlace" list="placeList" required placeholder="e.g. Tesco Express, The Malt Cross"><datalist id="placeList">${(s.places||[]).slice(0,60).map(p => `<option value="${esc(p.name)}">`).join('')}</datalist></div>
+   <div><label for="lgKind">Type</label><select id="lgKind"><option value="bar">Bar / pub</option><option value="shop">Shop</option></select></div>
+   <div><label for="lgPrice">Price (${esc(cur)})</label><input id="lgPrice" type="number" step="0.01" min="0" required inputmode="decimal"></div>
+   <div><label for="lgSize">Size</label><select id="lgSize">${SIZES.map(z => `<option value="${z[0]}">${esc(z[1])}</option>`).join('')}</select></div>
+   <div class="b"><button class="go" type="submit">Log price</button></div>
+  </form>
+  <h3>Nearby ${s.mode==='bars'?'pubs and bars':s.mode==='shops'?'shops':'pubs, bars and shops'}</h3>
+  ${!s.where ? '' : s.err ? `<p class="status err">${esc(s.err)}</p>` : !s.places ? '<p class="status">Loading nearby places from OpenStreetMap…</p>' : !shown.length ? '<p class="empty">Nothing found nearby.</p>' :
+   `<p class="meta">Distances from ${esc(s.near || s.where.label || s.city)}. Places marked “Listed as serving” have the brewery recorded on OpenStreetMap; for the rest, check before you go.</p>
+   <ol>${shown.map(p => `<li class="r pl"><div><div class="nm">${esc(p.name)} ${p.hit ? '<span class="hit">Listed as serving</span>' : ''}</div><div class="meta"><span class="kind">${p.kind==='shop'?'Shop':'Bar'}</span>${esc(p.type.replace('_',' '))}${p.addr ? ' · '+esc(p.addr) : ''}</div></div><div class="pr" style="font-size:20px">${p.km < 1 ? Math.round(p.km*1000)+' m' : p.km.toFixed(1)+' km'}</div>
+    <div class="links">${placeLinks(p, s.beer, s.city).map(([n,u,c]) => `<a class="${c||''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}<a href="${esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([p.name,p.addr,s.city].filter(Boolean).join(', ')))}" target="_blank" rel="noopener">Open in maps</a>${p.tags.phone ? `<a href="tel:${esc(p.tags.phone.replace(/[^+\d]/g,''))}">Call ${esc(p.tags.phone)}</a>` : ''}<button type="button" class="lnk" data-logplace="${esc(p.name)}" data-logkind="${p.kind}">Log a price here</button></div></li>`).join('')}</ol>
+   <p class="meta">Map data © OpenStreetMap contributors.</p>`}`;
+  const f = out.querySelector('#logf');
+  f.addEventListener('submit', e => { e.preventDefault(); const price = parseFloat(out.querySelector('#lgPrice').value);
+    if (!(price > 0)) return; addLog({beer:s.beer, city:s.city, place:out.querySelector('#lgPlace').value.trim(), kind:out.querySelector('#lgKind').value, price, size:out.querySelector('#lgSize').value}); render(out); });
+  out.querySelector('#aiGo')?.addEventListener('click', () => s.onAI());
+}
+document.addEventListener('click', e => {
+  const out = document.getElementById('out');
+  const d = e.target.closest('[data-dellog]'); if (d) { delLog(d.dataset.dellog); render(out); return; }
+  const l = e.target.closest('[data-logplace]'); if (l) { const p = out.querySelector('#lgPlace'); p.value = l.dataset.logplace; out.querySelector('#lgKind').value = l.dataset.logkind; p.scrollIntoView({behavior:'smooth', block:'center'}); out.querySelector('#lgPrice').focus({preventScroll:true}); }
+});
+
+// Best logged deal per favourite.
+function deals(favs, city, out) {
+  const rows = favs.map(b => { const l = logFor(b, city); return {b, shop: l.find(e => e.kind==='shop'), bar: l.find(e => e.kind==='bar')}; });
+  const cell = (e, lbl) => e ? `<div class="deal"><div><span class="kind">${lbl}</span><b>${esc(e.place)}</b> <span class="meta">${esc(sizeLabel(e.size))}</span></div><div class="pr" style="font-size:20px">${esc(money(e.price, CUR[state?.where?.cc]||'GBP'))}</div></div>` : `<div class="meta">${lbl}: nothing logged yet</div>`;
+  out.innerHTML = `<div class="top"><div><h2>Your best deals in ${esc(String(city).split(',')[0])}</h2><p class="sum">Cheapest prices you've logged for each favourite. Tap a beer to check more places.</p></div></div><ol>` +
+    rows.map(r => `<li class="r" style="grid-template-columns:minmax(0,1fr)"><div class="nm"><a href="#" data-beer="${esc(r.b)}">${esc(r.b)}</a></div>${cell(r.shop,'Shop')}${cell(r.bar,'Bar')}</li>`).join('') + '</ol>';
+}
+
+window.Free = { run, deals, beerInfo };
+}

@@ -1,10 +1,10 @@
 # Beer Finder
 
-Find nearby pubs and shops for any beer, check prices at the big retailers in one tap, and keep your own price log. Free to run: no account, no AI and no API keys.
+Find nearby pubs and shops for any beer, check prices at the big retailers in one tap, and keep your own price log. Free to run: no account and no AI.
 
 ## Download
 
-**Android:** [Download BeerFinder.apk](https://github.com/nattohan/beer-finder/raw/main/downloads/BeerFinder.apk) (version 1.3). Open this page in Chrome while signed in to GitHub, tap the link, then tap **Open** when the download finishes and allow Chrome to install apps when asked.
+**Android:** [Download BeerFinder.apk](https://github.com/nattohan/beer-finder/raw/main/downloads/BeerFinder.apk) (version 1.4). Open this page in Chrome while signed in to GitHub, tap the link, then tap **Open** when the download finishes and allow Chrome to install apps when asked.
 
 **Windows:** the EXE is too big for a GitHub file (110 MB), so get it from the Claude project.
 
@@ -15,7 +15,8 @@ Find nearby pubs and shops for any beer, check prices at the big retailers in on
 - "Listed as serving" when a place's map entry names the beer's brewery
 - Links to confirm stock: pub menu, website, Untappd venue, menu search; "Find it at Tesco" and other retailers for chain shops
 - Price links: Trolley, Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Ocado, Beer Hawk, Amazon UK, Untappd, Google Shopping; Mercator for Slovenia
-- Price log ranked by price per 500 ml, favourites, and "My best deals"
+- Shared price log: prices anyone logs are shared anonymously (Firebase Firestore), ranked by price per 500 ml; you can delete your own
+- Favourites and "My best deals"
 - Use my location (Android)
 
 ## Building
@@ -25,3 +26,7 @@ Find nearby pubs and shops for any beer, check prices at the big retailers in on
 - Windows: `cd desktop && npm install electron electron-builder && npm run build`
 
 Map data © OpenStreetMap contributors.
+
+## Shared prices
+
+Prices go to the Firebase project `beer-finder-8fa4f` (Firestore collection `prices`). Each install signs in anonymously. The Firestore rules only accept well-formed entries (price 0–500, known sizes, short names, current timestamp, the writer's own uid) and only let people delete their own entries. Config is in `www/config.js`.

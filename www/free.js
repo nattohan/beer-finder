@@ -160,8 +160,28 @@ function links(beer, cc) {
 
 // ---- price log ----
 const getLog = () => LS.get('bf-log', []);
-function addLog(e) { const l = getLog(); l.push({...e, id: Date.now()+''+Math.random().toString(36).slice(2,6), at: Date.now()}); LS.set('bf-log', l); }
+const SH = () => window.Shared && window.Shared.enabled();
+function addLog(e) { const x = {...e, id: Date.now()+''+Math.random().toString(36).slice(2,6), at: Date.now()}; const l = getLog(); l.push(x); LS.set('bf-log', l); return x; }
+function setLog(id, patch) { LS.set('bf-log', getLog().map(e => e.id === id ? {...e, ...patch} : e)); }
 function delLog(id) { LS.set('bf-log', getLog().filter(e => e.id !== id)); }
+// Send any entries that haven't reached the shared database yet.
+async function syncPending() {
+  if (!SH()) return 0; let n = 0;
+  for (const e of getLog().filter(e => !e.remote)) {
+    try { const name = await window.Shared.add(e); setLog(e.id, {remote: name}); window.Shared.forget(e.beer, e.city); n++; } catch { break; }
+  }
+  return n;
+}
+// Everyone's prices (shared) plus any of mine still waiting to upload.
+function combined(beer, city, shared) {
+  const mine = window.Shared?.myUid?.() || '';
+  const local = logFor(beer, city);
+  if (!SH() || !shared) return local.map(e => ({...e, mine: true}));
+  const rows = shared.map(r => ({...r, id: r.remote, mine: !!mine && r.uid === mine}));
+  const pending = local.filter(e => !e.remote).map(e => ({...e, mine: true, pending: true}));
+  return [...rows, ...pending].filter(e => e.price > 0).sort((x,y) => per500(x)-per500(y));
+}
+const ago = t => { const d = Math.floor((Date.now()-t)/86400e3); return d < 1 ? 'today' : d === 1 ? 'yesterday' : d < 60 ? d + ' days ago' : new Date(t).toLocaleDateString('en-GB'); };
 const per500 = e => e.price / ml(e.size) * 500;
 function logFor(beer, city) {
   const b = norm(beer), c = norm(String(city).split(',')[0]);
@@ -169,14 +189,21 @@ function logFor(beer, city) {
 }
 
 let state = null;
+async function loadShared(out) {
+  const s = state;
+  try { await syncPending(); s.shared = await window.Shared.list(s.beer, s.city); s.sharedErr = null; }
+  catch (e) { s.sharedErr = 'Shared prices are unavailable right now, so this shows prices from this phone.'; }
+  if (state === s) render(out);
+}
 async function run({beer, city, near, coords, mode, out, onAI}) {
   out.innerHTML = `<p class="status">Looking up ${esc(near||city)}…</p>`;
   let where;
   try {
     where = coords ? {...coords, cc: state?.where?.cc || '', label:'your location'} : await geocode(near ? `${near}, ${city}` : city);
   } catch (e) { where = null; out.innerHTML = `<p class="status err">${esc(e.message)}</p>`; }
-  state = {beer, city, near, mode, where, places: null, err: null, onAI};
+  state = {beer, city, near, mode, where, places: null, err: null, onAI, shared: null, sharedErr: null};
   render(out);
+  if (SH()) loadShared(out);
   if (!where) return;
   try {
     const st = m => { state.statusMsg = m; render(out); };
@@ -190,7 +217,8 @@ async function run({beer, city, near, coords, mode, out, onAI}) {
 function render(out) {
   const s = state; if (!s) return;
   const cur = CUR[s.where?.cc] || (/(uk|united kingdom|england)/i.test(s.city) ? 'GBP' : 'EUR');
-  const log = logFor(s.beer, s.city);
+  const log = combined(s.beer, s.city, s.shared);
+  const shared = SH() && s.shared && !s.sharedErr;
   const shopMin = log.find(e => e.kind==='shop'), barMin = log.find(e => e.kind==='bar');
   const est = log.length ? [shopMin && `cheapest in a shop ${money(shopMin.price,cur)} (${sizeLabel(shopMin.size)}) at ${shopMin.place}`, barMin && `cheapest in a bar ${money(barMin.price,cur)} (${sizeLabel(barMin.size)}) at ${barMin.place}`].filter(Boolean).join('; ') : '';
   const want = k => s.mode === 'both' || (s.mode === 'bars' ? k === 'bar' : k === 'shop');
@@ -201,12 +229,12 @@ function render(out) {
   out.innerHTML = `
   <div class="top"><div><h2>${esc(s.beer)} in ${cityShort}</h2>
    ${(i => i ? `<p class="binfo"><b>${esc(i[1])}</b> · ${esc(i[2])} · ${esc(i[3])}% ABV · ${esc(i[4])}</p>` : '')(beerInfo(s.beer))}
-   <p class="sum">${est ? `From your log: ${esc(est)}.` : 'No prices logged for this beer here yet. Check the links below, then log what you find.'}</p></div></div>
+   <p class="sum">${est ? `${shared ? `From ${log.length} price${log.length===1?'':'s'} logged by everyone` : 'From your log'}: ${esc(est)}.` : (SH() && !s.shared && !s.sharedErr ? 'Loading shared prices…' : 'No prices logged for this beer here yet. Check the links below, then log what you find.')}</p></div></div>
   ${s.onAI ? `<div class="ai-cta"><div><b>Automatic price search</b><br><span class="meta">Claude searches the web for places that stock it and their prices (uses your API key).</span></div><button type="button" class="go" id="aiGo">Find prices with Claude</button></div>` : ''}
   <h3>Buy or check prices</h3>
   <div class="lk">${links(s.beer, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
-  <h3>Your price log</h3>
-  ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · logged ${esc(new Date(e.at).toLocaleDateString('en-GB'))}</div></div><div class="pr">${esc(money(e.price,cur))}<small>${esc(money(v,cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div><div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div></li>`}).join('')}</ol>` : ''}
+  <h3>${shared ? 'Prices from everyone' : 'Your price log'}</h3>${s.sharedErr ? `<p class="meta">${esc(s.sharedErr)}</p>` : ''}
+  ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · ${esc(ago(e.at))}${e.mine ? ' · <b>you</b>' : ''}${e.pending ? ' · waiting to upload' : ''}</div></div><div class="pr">${esc(money(e.price,e.currency||cur))}<small>${esc(money(v,e.currency||cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div>${e.mine ? `<div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div>` : ''}</li>`}).join('')}</ol>` : ''}
   <form id="logf" class="logf">
    <div><label for="lgPlace">Place</label><input id="lgPlace" list="placeList" required placeholder="e.g. Tesco Express, The Malt Cross"><datalist id="placeList">${(s.places||[]).slice(0,60).map(p => `<option value="${esc(p.name)}">`).join('')}</datalist></div>
    <div><label for="lgKind">Type</label><select id="lgKind"><option value="bar">Bar / pub</option><option value="shop">Shop</option></select></div>
@@ -222,20 +250,32 @@ function render(out) {
    <p class="meta">Map data © OpenStreetMap contributors.</p>`}`;
   const f = out.querySelector('#logf');
   f.addEventListener('submit', e => { e.preventDefault(); const price = parseFloat(out.querySelector('#lgPrice').value);
-    if (!(price > 0)) return; addLog({beer:s.beer, city:s.city, place:out.querySelector('#lgPlace').value.trim(), kind:out.querySelector('#lgKind').value, price, size:out.querySelector('#lgSize').value}); render(out); });
+    if (!(price > 0)) return; const x = addLog({beer:s.beer, city:s.city, place:out.querySelector('#lgPlace').value.trim(), kind:out.querySelector('#lgKind').value, price, size:out.querySelector('#lgSize').value, currency:cur});
+    render(out);
+    if (SH()) window.Shared.add(x).then(name => { setLog(x.id, {remote: name}); window.Shared.forget(s.beer, s.city); loadShared(out); }).catch(() => {}); });
   out.querySelector('#aiGo')?.addEventListener('click', () => s.onAI());
 }
 document.addEventListener('click', e => {
   const out = document.getElementById('out');
-  const d = e.target.closest('[data-dellog]'); if (d) { delLog(d.dataset.dellog); render(out); return; }
+  const d = e.target.closest('[data-dellog]'); if (d) {
+    const id = d.dataset.dellog;
+    if (id.startsWith('projects/')) {
+      d.disabled = true; d.textContent = 'Deleting…';
+      window.Shared.del(id).then(() => { LS.set('bf-log', getLog().filter(x => x.remote !== id)); window.Shared.forget(state.beer, state.city); loadShared(out); })
+        .catch(() => { d.disabled = false; d.textContent = 'Couldn’t delete, try again'; });
+    } else { delLog(id); render(out); }
+    return; }
   const l = e.target.closest('[data-logplace]'); if (l) { const p = out.querySelector('#lgPlace'); p.value = l.dataset.logplace; out.querySelector('#lgKind').value = l.dataset.logkind; p.scrollIntoView({behavior:'smooth', block:'center'}); out.querySelector('#lgPrice').focus({preventScroll:true}); }
 });
 
 // Best logged deal per favourite.
-function deals(favs, city, out) {
-  const rows = favs.map(b => { const l = logFor(b, city); return {b, shop: l.find(e => e.kind==='shop'), bar: l.find(e => e.kind==='bar')}; });
-  const cell = (e, lbl) => e ? `<div class="deal"><div><span class="kind">${lbl}</span><b>${esc(e.place)}</b> <span class="meta">${esc(sizeLabel(e.size))}</span></div><div class="pr" style="font-size:20px">${esc(money(e.price, CUR[state?.where?.cc]||'GBP'))}</div></div>` : `<div class="meta">${lbl}: nothing logged yet</div>`;
-  out.innerHTML = `<div class="top"><div><h2>Your best deals in ${esc(String(city).split(',')[0])}</h2><p class="sum">Cheapest prices you've logged for each favourite. Tap a beer to check more places.</p></div></div><ol>` +
+async function deals(favs, city, out) {
+  let sharedBy = {};
+  if (SH()) { out.innerHTML = '<p class="status">Checking prices from everyone…</p>'; await syncPending().catch(()=>{});
+    await Promise.all(favs.map(async b => { try { sharedBy[b] = await window.Shared.list(b, city); } catch {} })); }
+  const rows = favs.map(b => { const l = combined(b, city, sharedBy[b]); return {b, shop: l.find(e => e.kind==='shop'), bar: l.find(e => e.kind==='bar')}; });
+  const cell = (e, lbl) => e ? `<div class="deal"><div><span class="kind">${lbl}</span><b>${esc(e.place)}</b> <span class="meta">${esc(sizeLabel(e.size))}</span></div><div class="pr" style="font-size:20px">${esc(money(e.price, e.currency || CUR[state?.where?.cc]||'GBP'))}</div></div>` : `<div class="meta">${lbl}: nothing logged yet</div>`;
+  out.innerHTML = `<div class="top"><div><h2>Your best deals in ${esc(String(city).split(',')[0])}</h2><p class="sum">Cheapest prices ${SH() ? 'anyone has logged' : "you've logged"} for each favourite. Tap a beer to check more places.</p></div></div><ol>` +
     rows.map(r => `<li class="r" style="grid-template-columns:minmax(0,1fr)"><div class="nm"><a href="#" data-beer="${esc(r.b)}">${esc(r.b)}</a></div>${cell(r.shop,'Shop')}${cell(r.bar,'Bar')}</li>`).join('') + '</ol>';
 }
 

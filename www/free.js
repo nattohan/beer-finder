@@ -3,10 +3,13 @@
 {
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const SIZES = [['pint','Pint (568 ml)',568],['half','Half pint (284 ml)',284],['330','330 ml bottle/can',330],['440','440 ml can',440],['500','500 ml bottle/can',500],['750','750 ml bottle',750],['4x330','4 × 330 ml',1320],['4x440','4 × 440 ml',1760],['4x500','4 × 500 ml',2000],['6x330','6 × 330 ml',1980],['12x330','12 × 330 ml',3960]];
+const SIZES = [['pint','Pint (568 ml)',568],['half','Half pint (284 ml)',284],['330','330 ml (bottle, can or 0.3 l glass)',330],['440','440 ml can',440],['500','500 ml (bottle, can or 0.5 l glass)',500],['750','750 ml bottle',750],['4x330','4 × 330 ml',1320],['4x440','4 × 440 ml',1760],['4x500','4 × 500 ml',2000],['6x330','6 × 330 ml',1980],['12x330','12 × 330 ml',3960]];
 const ml = id => (SIZES.find(s => s[0] === id) || [0,0,500])[2];
 const sizeLabel = id => (SIZES.find(s => s[0] === id) || [0,id])[1];
-const CUR = {GB:'GBP',SI:'EUR',IE:'EUR',DE:'EUR',BE:'EUR',NL:'EUR',FR:'EUR',AT:'EUR',IT:'EUR',ES:'EUR',HR:'EUR',US:'USD',CZ:'CZK',PL:'PLN',HU:'HUF'};
+const CUR = new Proxy({}, {get: (_, cc) => (window.COUNTRIES||{})[cc]?.cur});
+const CTRY = cc => (window.COUNTRIES||{})[cc] || null;
+const W = cc => (window.LANGW||{})[CTRY(cc)?.lang || 'en'] || {price:'price',beer:'beer',glass:'pint',shop:'shop',bar:'bar',cheap:'cheap',forum:'forum'};
+const fill = (u, beer) => u.startsWith('G:') ? G(u.slice(2).replace(/\{b\}/g, beer)) : u.replace(/\{q\}/g, encodeURIComponent(beer));
 const money = (v,c) => { try { return new Intl.NumberFormat('en-GB',{style:'currency',currency:c||'GBP'}).format(v) } catch { return (+v).toFixed(2) } };
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
 
@@ -114,7 +117,7 @@ function matches(p, beer) {
 
 const G = q => 'https://www.google.com/search?q=' + encodeURIComponent(q);
 const RETAILERS = [
-  [/tesco/, 'Tesco', b => `https://www.tesco.com/groceries/en-GB/search?query=${encodeURIComponent(b)}`],
+  [/tesco/, 'Tesco', b => `https://www.tesco.com/shop/en-GB/search?query=${encodeURIComponent(b)}`],
   [/sainsbury/, "Sainsbury's", b => `https://www.sainsburys.co.uk/gol-ui/SearchResults/${encodeURIComponent(b)}`],
   [/asda/, 'Asda', b => `https://groceries.asda.com/search/${encodeURIComponent(b)}`],
   [/morrisons/, 'Morrisons', b => `https://groceries.morrisons.com/search?q=${encodeURIComponent(b)}`],
@@ -130,15 +133,26 @@ const RETAILERS = [
   [/mercator/, 'Mercator', b => `https://mercatoronline.si/brskaj#search=${encodeURIComponent(b)}`],
   [/hofer/, 'Hofer', b => G(`site:hofer.si ${b}`)],
   [/\btus\b|tuš/, 'Tuš', b => G(`site:tus.si ${b}`)],
-  [/spar/, 'Spar', b => G(`spar ${b} price`)],
 ];
+// Chains found worldwide: link to the country's own search page if we know it, else a site search.
+const CHAINS = [[/rewe/,'REWE'],[/edeka/,'EDEKA'],[/kaufland/,'Kaufland'],[/\bnetto\b/,'Netto'],[/penny/,'Penny'],[/billa/,'BILLA'],[/\bspar\b|interspar|eurospar/,'SPAR'],[/carrefour/,'Carrefour'],[/auchan|alcampo/,'Auchan'],[/leclerc/,'E.Leclerc'],[/intermarch/,'Intermarché'],[/monoprix/,'Monoprix'],[/mercadona/,'Mercadona'],[/\bdia\b/,'Dia'],[/corte ingl/,'El Corte Inglés'],[/continente/,'Continente'],[/pingo doce/,'Pingo Doce'],[/albert heijn|\bah\b/,'Albert Heijn'],[/jumbo/,'Jumbo'],[/gall ?& ?gall/,'Gall & Gall'],[/delhaize/,'Delhaize'],[/colruyt/,'Colruyt'],[/konzum/,'Konzum'],[/\bcoop\b/,'Coop'],[/denner/,'Denner'],[/migros/,'Migros'],[/esselunga/,'Esselunga'],[/conad/,'Conad'],[/rohlik/,'Rohlik'],[/albert\b/,'Albert'],[/žabka|zabka/,'Żabka'],[/biedronka/,'Biedronka'],[/systembolaget/,'Systembolaget'],[/vinmonopolet/,'Vinmonopolet'],[/\balko\b/,'Alko'],[/total wine/,'Total Wine'],[/walmart/,'Walmart'],[/target/,'Target'],[/kroger/,'Kroger'],[/whole foods/,'Whole Foods'],[/trader joe/,'Trader Joe'],[/7-?eleven/,'7-Eleven'],[/dan murphy/,"Dan Murphy's"],[/\bbws\b/,'BWS'],[/liquorland/,'Liquorland'],[/woolworths/,'Woolworths'],[/\bcoles\b/,'Coles'],[/lcbo/,'LCBO'],[/\bsaq\b/,'SAQ'],[/beer store/,'The Beer Store'],[/big ?c\b/,'Big C'],[/lotus/,"Lotus's"],[/family ?mart/,'FamilyMart'],[/lawson/,'Lawson'],[/oxxo/,'OXXO'],[/checkers/,'Checkers'],[/fairprice/,'FairPrice']];
+function chainLink(who, beer, cc) {
+  const ct = CTRY(cc);
+  const own = (ct?.shops || []).find(([n]) => { const k = norm(n).split(/[\s(]/)[0]; return k.length > 2 && who.includes(k); });
+  if (own) return [`Find it at ${own[0].replace(/\s*\(.*\)/,'')}`, fill(own[1], beer), 'buy'];
+  const ch = CHAINS.find(([re]) => re.test(who));
+  if (ch) return [`Find it at ${ch[1]}`, G(`${ch[1]} ${beer}${ct ? ' ' + ct.n : ''}`), 'buy'];
+  if (/aldi|lidl|hofer|spar|tesco/.test(who) && ct && cc !== 'GB') { const n = who.match(/aldi|lidl|hofer|spar|tesco/)[0]; return [`Find it at ${n[0].toUpperCase()+n.slice(1)}`, G(`site:${n}.${ct.tld} ${beer}`), 'buy']; }
+  return null;
+}
 const safe = u => /^https?:\/\//i.test(u||'') ? (u.startsWith('http://') ? 'https://' + u.slice(7) : u) : (u && /^[\w.-]+\.[a-z]{2,}/i.test(u) ? 'https://' + u : '');
-function placeLinks(p, beer, city) {
+function placeLinks(p, beer, city, cc) {
   const t = p.tags, out = [], who = norm([p.name, t.brand, t.operator].join(' '));
   const web = safe(p.web), menu = safe(t['website:menu'] || t['menu:url'] || t['url:menu'] || t['contact:menu']);
   if (p.kind === 'shop') {
-    const r = RETAILERS.find(([re]) => re.test(who));
-    if (r) out.push([`Find it at ${r[1]}`, r[2](beer), 'buy']);
+    const uk = !cc || cc === 'GB' || cc === 'SI';
+    const r0 = uk && RETAILERS.find(([re]) => re.test(who)), r = r0 ? [`Find it at ${r0[1]}`, r0[2](beer), 'buy'] : chainLink(who, beer, cc);
+    if (r) out.push(r);
     if (web) out.push(['Shop website', web]);
     if (!r) out.push(['Search this shop for it', G(`"${p.name}" ${city.split(',')[0]} ${beer}`)]);
   } else {
@@ -152,27 +166,29 @@ function placeLinks(p, beer, city) {
 }
 // One-tap searches of forums, deal sites and price surveys (opened in the browser; nothing is read automatically).
 function wider(beer, city, cc) {
-  const c = String(city).split(',')[0].trim(), q = encodeURIComponent, yr = '&tbs=qdr:y';
+  const c = String(city).split(',')[0].trim(), q = encodeURIComponent, yr = '&tbs=qdr:y', w = W(cc), ct = CTRY(cc);
   const numbeo = c.replace(/\s+/g,'-').replace(/^./, m => m.toUpperCase());
   const L = [
-    ['Reddit discussions', `https://www.reddit.com/search/?q=${q(`"${beer}" price ${c}`)}`],
-    ['Forums and reviews (past year)', G(`"${beer}" (price OR pint OR "£" OR "€") ${c} (forum OR reddit OR review)`) + yr],
-    ['Pub reviews mentioning the price', G(`"${beer}" pint price ${c} pub review`) + yr],
-    ['Tripadvisor mentions', G(`site:tripadvisor.co.uk "${beer}" ${c}`)],
+    ['Reddit discussions', `https://www.reddit.com/search/?q=${q(`"${beer}" ${c}`)}`],
+    ['Forums and reviews (past year)', G(`"${beer}" (price OR pint OR "£" OR "€" OR "$") ${c} (forum OR reddit OR review)`) + yr],
+  ];
+  if (ct && ct.lang !== 'en') L.push([`Local-language forums and prices (${ct.n})`, G(`"${beer}" ${w.price} ${c} (${w.forum} OR ${w.bar} OR ${w.shop})`) + yr], [`Local offers: “${beer} ${w.cheap}”`, G(`${beer} ${w.cheap} ${w.price}`) + `&gl=${cc.toLowerCase()}` + yr]);
+  L.push(['Pub and bar reviews mentioning it', G(`"${beer}" ${c} bar review ${ct && ct.lang !== 'en' ? w.price : 'pint price'}`) + yr],
+    ['Tripadvisor mentions', G(`site:tripadvisor.com OR site:tripadvisor.co.uk "${beer}" ${c}`)],
     [`Typical beer prices in ${c} (Numbeo)`, `https://www.numbeo.com/cost-of-living/in/${numbeo}`],
     ['Untappd check-ins and venues', `https://untappd.com/search?q=${q(beer)}`],
-    ['RateBeer', G(`site:ratebeer.com "${beer}"`)],
-  ];
-  if (cc === 'GB' || !cc) L.splice(2, 0, ['Deals on hotukdeals', `https://www.hotukdeals.com/search?q=${q(beer)}`]);
-  if (cc === 'SI') L.splice(2, 0, ['Slovenian forums (Med.Over.Net)', G(`site:med.over.net "${beer}" cena`)]);
+    ['RateBeer', G(`site:ratebeer.com "${beer}"`)]);
+  (ct?.extra || []).forEach(([n,u]) => L.splice(2, 0, [n, fill(u, beer)]));
   return L;
 }
 function links(beer, cc) {
-  const q = encodeURIComponent(beer);
-  const uk = [['Trolley (compares UK supermarkets)',`https://www.trolley.co.uk/search/?q=${q}`],['Tesco',`https://www.tesco.com/groceries/en-GB/search?query=${q}`],["Sainsbury's",`https://www.sainsburys.co.uk/gol-ui/SearchResults/${q}`],['Asda',`https://groceries.asda.com/search/${q}`],['Morrisons',`https://groceries.morrisons.com/search?q=${q}`],['Waitrose',`https://www.waitrose.com/ecom/shop/search?searchTerm=${q}`],['Majestic',`https://www.majestic.co.uk/search?q=${q}`],['PerfectDraft (kegs, ex-Beer Hawk)',`https://www.perfectdraft.com/en-gb/catalogsearch/result/?q=${q}`],['Amazon UK (buy online)',`https://www.amazon.co.uk/s?k=${q}`],['Ocado',`https://www.ocado.com/search?entry=${q}`]];
-  const si = [['Mercator',`https://mercatoronline.si/brskaj#search=${q}`],['Google prices (SI)',`https://www.google.com/search?tbm=shop&gl=si&q=${q}`]];
-  const any = [['Untappd (beer page and where it’s drunk)',`https://untappd.com/search?q=${q}`],['Google Shopping',`https://www.google.com/search?tbm=shop&q=${q}`],['Pubs near me serving it (Google Maps)',`https://www.google.com/maps/search/${encodeURIComponent(beer+' pub')}`]];
-  return (cc === 'GB' ? uk : cc === 'SI' ? si : []).concat(any);
+  const q = encodeURIComponent(beer), ct = CTRY(cc);
+  const local = (ct?.shops || []).map(([n,u]) => [n, fill(u, beer)]);
+  const bars = (ct?.bars || []).map(([n,u]) => [n, fill(u, beer)]);
+  const gl = cc ? `&gl=${cc.toLowerCase()}` : '';
+  const any = [['Untappd (beer page and where it’s drunk)',`https://untappd.com/search?q=${q}`],[`Google Shopping${ct ? ' ('+ct.n+')' : ''}`,`https://www.google.com/search?tbm=shop&q=${q}${gl}`],['Bars near me serving it (Google Maps)',`https://www.google.com/maps/search/${encodeURIComponent(beer+' '+(W(cc).bar))}`]];
+  if (!local.length) any.unshift([`Shops selling it${ct ? ' in '+ct.n : ''} (Google)`, G(`${beer} ${W(cc).price} ${W(cc).shop}`) + gl]);
+  return local.concat(bars, any);
 }
 
 // ---- price log ----
@@ -184,8 +200,11 @@ function delLog(id) { LS.set('bf-log', getLog().filter(e => e.id !== id)); }
 // Send any entries that haven't reached the shared database yet.
 async function syncPending() {
   if (!SH()) return 0; let n = 0;
-  for (const e of getLog().filter(e => !e.remote)) {
-    try { const name = await window.Shared.add(e); setLog(e.id, {remote: name}); window.Shared.forget(e.beer, e.city); n++; } catch { break; }
+  for (const e of getLog().filter(e => !e.remote && !e.localOnly)) {
+    // The shared list only takes prices up to 500, so very large-number currencies (HUF, JPY, ISK…) stay on this device.
+    if (!(e.price <= 500)) { setLog(e.id, {localOnly: true}); continue; }
+    try { const name = await window.Shared.add(e); setLog(e.id, {remote: name}); window.Shared.forget(e.beer, e.city); n++; }
+    catch (err) { if (err.status === 400 || err.status === 403) { setLog(e.id, {localOnly: true}); continue; } break; }
   }
   return n;
 }
@@ -195,7 +214,7 @@ function combined(beer, city, shared) {
   const local = logFor(beer, city);
   if (!SH() || !shared) return local.map(e => ({...e, mine: true}));
   const rows = shared.map(r => ({...r, id: r.remote, mine: !!mine && r.uid === mine}));
-  const pending = local.filter(e => !e.remote).map(e => ({...e, mine: true, pending: true}));
+  const pending = local.filter(e => !e.remote).map(e => ({...e, mine: true, pending: !e.localOnly}));
   return [...rows, ...pending].filter(e => e.price > 0).sort((x,y) => per500(x)-per500(y));
 }
 const ago = t => { const d = Math.floor((Date.now()-t)/86400e3); return d < 1 ? 'today' : d === 1 ? 'yesterday' : d < 60 ? d + ' days ago' : new Date(t).toLocaleDateString('en-GB'); };
@@ -217,7 +236,7 @@ function loadSummaries() {
 function summaryFor(beer, city) { return sumData?.items?.[nk(beer) + '|' + nk(String(city).split(',')[0])] || null; }
 function webPanel(s) {
   const x = summaryFor(s.beer, s.city);
-  if (!x) return `<details class="wider web"><summary>What the web says</summary><p class="meta">${sumData ? `No web summary for ${esc(s.beer)} in ${esc(String(s.city).split(',')[0])} yet. Summaries are made each morning for popular beers in Nottingham and Ljubljana, plus any beer someone logs a price for, so it should appear within a day.` : 'Loading…'}</p></details>`;
+  if (!x) return `<details class="wider web"><summary>What the web says</summary><p class="meta">${sumData ? `No web summary for ${esc(s.beer)} in ${esc(String(s.city).split(',')[0])} yet. Summaries are made every morning for popular beers in Nottingham, Ljubljana and about 50 holiday cities, plus beers people log prices for, so check back in a day or two.` : 'Loading…'}</p></details>`;
   const c = x.currency || 'GBP', rng = r => r && (r.low != null) ? `${money(r.low,c)}${r.high != null && r.high !== r.low ? '–'+money(r.high,c) : ''}${r.size ? ' <span class="meta">('+esc(r.size)+')</span>' : ''}` : '';
   const conf = {high:'High confidence', medium:'Medium confidence', low:'Low confidence'}[x.confidence] || '';
   return `<div class="wider web open"><div class="wh"><b>What the web says</b><span class="meta">${esc(ago(Date.parse(x.at)))}${conf ? ' · '+conf : ''}</span></div>
@@ -258,7 +277,7 @@ async function run({beer, city, near, coords, mode, out, onAI}) {
 
 function render(out) {
   const s = state; if (!s) return;
-  const cur = CUR[s.where?.cc] || (/(uk|united kingdom|england)/i.test(s.city) ? 'GBP' : 'EUR');
+  const cur = CUR[s.where?.cc] || (/(uk|united kingdom|england|scotland|wales)/i.test(s.city) ? 'GBP' : 'EUR');
   const log = combined(s.beer, s.city, s.shared);
   const shared = SH() && s.shared && !s.sharedErr;
   const shopMin = log.find(e => e.kind==='shop'), barMin = log.find(e => e.kind==='bar');
@@ -281,23 +300,24 @@ function render(out) {
    <div class="lk">${wider(s.beer, s.city, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
   </details>
   <h3>${shared ? 'Prices from everyone' : 'Your price log'}</h3>${s.sharedErr ? `<p class="meta">${esc(s.sharedErr)}</p>` : ''}
-  ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · ${esc(ago(e.at))}${e.mine ? ' · <b>you</b>' : ''}${e.pending ? ' · waiting to upload' : ''}</div></div><div class="pr">${esc(money(e.price,e.currency||cur))}<small>${esc(money(v,e.currency||cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div>${e.mine ? `<div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div>` : ''}</li>`}).join('')}</ol>` : ''}
+  ${log.length ? `<ol>${log.map((e,i) => { const v = per500(e), max = per500(log[log.length-1]) || 1; return `<li class="r${i?'':' best'}"><div><div class="nm">${esc(e.place)}</div><div class="meta"><span class="kind">${e.kind==='shop'?'Shop':'Bar'}</span>${esc(sizeLabel(e.size))} · ${esc(ago(e.at))}${e.mine ? ' · <b>you</b>' : ''}${e.pending ? ' · waiting to upload' : e.localOnly ? ' · only on this phone' : ''}</div></div><div class="pr">${esc(money(e.price,e.currency||cur))}<small>${esc(money(v,e.currency||cur))} per 500 ml</small></div><div class="bar"><i style="width:${Math.max(4, v/max*100)}%"></i></div>${e.mine ? `<div class="links"><button type="button" class="lnk" data-dellog="${esc(e.id)}">Delete</button></div>` : ''}</li>`}).join('')}</ol>` : ''}
   <form id="logf" class="logf">
    <div><label for="lgPlace">Place</label><input id="lgPlace" list="placeList" required placeholder="e.g. Tesco Express, The Malt Cross"><datalist id="placeList">${(s.places||[]).slice(0,60).map(p => `<option value="${esc(p.name)}">`).join('')}</datalist></div>
    <div><label for="lgKind">Type</label><select id="lgKind"><option value="bar">Bar / pub</option><option value="shop">Shop</option></select></div>
-   <div><label for="lgPrice">Price (${esc(cur)})</label><input id="lgPrice" type="number" step="0.01" min="0" required inputmode="decimal"></div>
-   <div><label for="lgSize">Size</label><select id="lgSize">${SIZES.map(z => `<option value="${z[0]}">${esc(z[1])}</option>`).join('')}</select></div>
+   <div><label for="lgPrice">Price</label><input id="lgPrice" type="number" step="0.01" min="0" required inputmode="decimal"></div>
+   <div><label for="lgCur">Currency</label><select id="lgCur">${[...new Set([cur, 'GBP', 'EUR', 'USD', ...Object.values(window.COUNTRIES||{}).map(c => c.cur).sort()])].map(c => `<option${c===cur?' selected':''}>${esc(c)}</option>`).join('')}</select></div>
+   <div><label for="lgSize">Size</label><select id="lgSize">${SIZES.map(z => `<option value="${z[0]}"${z[0] === (['GB','IE'].includes(s.where?.cc) || !s.where?.cc ? 'pint' : '500') ? ' selected' : ''}>${esc(z[1])}</option>`).join('')}</select></div>
    <div class="b"><button class="go" type="submit">Log price</button></div>
   </form>
   <h3>Nearby ${s.mode==='bars'?'pubs and bars':s.mode==='shops'?'shops':'pubs, bars and shops'}</h3>
   ${!s.where ? '' : s.err ? `<p class="status err">${esc(s.err)}</p>` : !s.places ? `<p class="status">${esc(s.statusMsg || 'Loading nearby places from OpenStreetMap…')}</p>` : !shown.length ? '<p class="empty">Nothing found nearby.</p>' :
    `<p class="meta">Distances from ${esc(s.near || s.where.label || s.city)}. Places marked “Listed as serving” have the brewery recorded on OpenStreetMap; for the rest, check before you go.</p>
    <ol>${shown.map(p => `<li class="r pl"><div><div class="nm">${esc(p.name)} ${p.hit ? '<span class="hit">Listed as serving</span>' : ''}</div><div class="meta"><span class="kind">${p.kind==='shop'?'Shop':'Bar'}</span>${esc(p.type.replace('_',' '))}${p.addr ? ' · '+esc(p.addr) : ''}</div></div><div class="pr" style="font-size:20px">${p.km < 1 ? Math.round(p.km*1000)+' m' : p.km.toFixed(1)+' km'}</div>
-    <div class="links">${placeLinks(p, s.beer, s.city).map(([n,u,c]) => `<a class="${c||''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}<a href="${esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([p.name,p.addr,s.city].filter(Boolean).join(', ')))}" target="_blank" rel="noopener">Open in maps</a>${p.tags.phone ? `<a href="tel:${esc(p.tags.phone.replace(/[^+\d]/g,''))}">Call ${esc(p.tags.phone)}</a>` : ''}<button type="button" class="lnk" data-logplace="${esc(p.name)}" data-logkind="${p.kind}">Log a price here</button></div></li>`).join('')}</ol>
+    <div class="links">${placeLinks(p, s.beer, s.city, s.where?.cc).map(([n,u,c]) => `<a class="${c||''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}<a href="${esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([p.name,p.addr,s.city].filter(Boolean).join(', ')))}" target="_blank" rel="noopener">Open in maps</a>${p.tags.phone ? `<a href="tel:${esc(p.tags.phone.replace(/[^+\d]/g,''))}">Call ${esc(p.tags.phone)}</a>` : ''}<button type="button" class="lnk" data-logplace="${esc(p.name)}" data-logkind="${p.kind}">Log a price here</button></div></li>`).join('')}</ol>
    <p class="meta">Map data © OpenStreetMap contributors.</p>`}`;
   const f = out.querySelector('#logf');
   f.addEventListener('submit', e => { e.preventDefault(); const price = parseFloat(out.querySelector('#lgPrice').value);
-    if (!(price > 0)) return; const x = addLog({beer:s.beer, city:s.city, place:out.querySelector('#lgPlace').value.trim(), kind:out.querySelector('#lgKind').value, price, size:out.querySelector('#lgSize').value, currency:cur});
+    if (!(price > 0)) return; const x = addLog({beer:s.beer, city:s.city, place:out.querySelector('#lgPlace').value.trim(), kind:out.querySelector('#lgKind').value, price, size:out.querySelector('#lgSize').value, currency:out.querySelector('#lgCur').value || cur});
     render(out);
     if (SH()) window.Shared.add(x).then(name => { setLog(x.id, {remote: name}); window.Shared.forget(s.beer, s.city); loadShared(out); }).catch(() => {}); });
   out.querySelector('#aiGo')?.addEventListener('click', () => s.onAI());

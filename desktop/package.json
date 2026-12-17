@@ -1,7 +1,7 @@
 {
   "name": "beer-finder",
   "productName": "Beer Finder",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Find the cheapest bars and shops for any beer",
   "author": "Beer Finder",
   "main": "main.js",

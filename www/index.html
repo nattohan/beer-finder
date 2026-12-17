@@ -93,7 +93,7 @@ li.r.best{border:2px solid var(--gold)}
 .links a.buy{font-weight:700}
 h3{font:400 22px/1.2 "Alfa Slab One",Georgia,serif;margin:28px 0 10px}
 .lk{display:flex;flex-wrap:wrap;gap:8px}.lk a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;text-decoration:none;font-weight:600;background:var(--card)}
-.logf{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.2fr) auto;gap:10px;align-items:end;margin-top:12px;background:var(--gold2);padding:14px;border-radius:14px}
+.logf{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,.7fr) minmax(0,1.2fr) auto;gap:10px;align-items:end;margin-top:12px;background:var(--gold2);padding:14px;border-radius:14px}
 .logf input,.logf select{border-color:var(--line)}
 @media(max-width:820px){.logf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.logf .b{grid-column:1/-1}.logf .go{width:100%}}
 .wider{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.wider summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center}.wider .lk{margin-top:8px}.web .wh{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}.web p{margin:8px 0}.web .rng{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;font-size:18px;margin:6px 0}.web .ex{margin:6px 0;padding-left:18px}.web .ex li{margin:2px 0}
@@ -110,7 +110,7 @@ li.pl{grid-template-columns:minmax(0,1fr) 90px}
   <p>Pick from 199 popular beers (or type any) and a city. See nearby pubs and shops, check prices at the big retailers in one tap, and keep a log of the prices you find, ranked cheapest first.</p>
   <form id="f">
    <div class="ta"><label for="beer">Beer</label><input id="beer" placeholder="Search popular beers or type any" autocomplete="off" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="beerSug"><ul id="beerSug" role="listbox" hidden></ul></div>
-   <div><label for="city">City</label><input id="city" value="Nottingham, UK" required></div>
+   <div><label for="city">City</label><input id="city" value="Nottingham, UK" required list="cityList" autocomplete="off"><datalist id="cityList"><option value="Nottingham, UK"><option value="Ljubljana, Slovenia"><option value="London, UK"><option value="Dublin, Ireland"><option value="Munich, Germany"><option value="Berlin, Germany"><option value="Vienna, Austria"><option value="Zurich, Switzerland"><option value="Paris, France"><option value="Brussels, Belgium"><option value="Bruges, Belgium"><option value="Amsterdam, Netherlands"><option value="Barcelona, Spain"><option value="Madrid, Spain"><option value="Malaga, Spain"><option value="Benidorm, Spain"><option value="Palma, Spain"><option value="Tenerife, Spain"><option value="Lisbon, Portugal"><option value="Albufeira, Portugal"><option value="Rome, Italy"><option value="Milan, Italy"><option value="Prague, Czechia"><option value="Krakow, Poland"><option value="Budapest, Hungary"><option value="Split, Croatia"><option value="Dubrovnik, Croatia"><option value="Athens, Greece"><option value="Crete, Greece"><option value="Paphos, Cyprus"><option value="Valletta, Malta"><option value="Antalya, Türkiye"><option value="Copenhagen, Denmark"><option value="Stockholm, Sweden"><option value="Reykjavik, Iceland"><option value="New York, USA"><option value="Las Vegas, USA"><option value="Orlando, USA"><option value="Toronto, Canada"><option value="Cancun, Mexico"><option value="Punta Cana, Dominican Republic"><option value="Bangkok, Thailand"><option value="Phuket, Thailand"><option value="Bali, Indonesia"><option value="Tokyo, Japan"><option value="Sydney, Australia"><option value="Dubai, United Arab Emirates"><option value="Cape Town, South Africa"><option value="Marrakech, Morocco"></datalist></div>
    <div><label for="near">Near (optional)</label><input id="near" placeholder="Postcode or area, e.g. NG1 or Lace Market"></div>
    <div class="b"><button class="go" id="go" type="submit">Search</button></div>
   </form>
@@ -132,6 +132,7 @@ li.pl{grid-template-columns:minmax(0,1fr) 90px}
 </main>
 <script src="config.js"></script>
 <script src="shared.js"></script>
+<script src="countries.js"></script>
 <script src="beers.js"></script>
 <script src="free.js"></script>
 
@@ -146,7 +147,7 @@ let mode='both',favs=LS.get('bf-favs',[]),coords=null;
 function setMode(m){mode=m;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))}
 document.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>{setMode(b.dataset.m);if($('out').querySelector('h2'))search()}));
 function renderCities(){
- const rec=LS.get('bf-cities',[]);const all=[...new Set([...PRESET,...rec])].slice(0,6);
+ const rec=LS.get('bf-cities',[]);const all=[...new Set([...rec,...PRESET])].slice(0,6);
  $('cities').innerHTML=all.map(c=>`<button type="button" data-c="${esc(c)}">${esc(c.split(',')[0])}</button>`).join('');
 }
 $('cities').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){$('city').value=b.dataset.c;$('near').value='';coords=null}});

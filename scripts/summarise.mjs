@@ -1,12 +1,12 @@
-// Daily job: for each beer and city, ask Gemini (free tier, with Google Search grounding)
-// what people pay and where it's available, and save short summaries for the app.
+// Daily job: for each beer and city, gather web search results (DuckDuckGo and Bing, in English and the local
+// language), then ask Gemini (free tier, no paid search tool) to summarise prices and availability for the app.
 import { readFile, writeFile } from 'node:fs/promises';
 
 const KEY = process.env.GEMINI_API_KEY;
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const OUT = 'www/data/summaries.json';
 const FIREBASE = { apiKey: 'AIzaSyAE_1MjOocBGdCHTUDhqvVaJedgbfZ-Gb8', projectId: 'beer-finder-8fa4f' };
-const LIMIT = +(process.env.MAX_ITEMS || 60);
+const LIMIT = +(process.env.MAX_ITEMS || 90);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/\s+/g,' ').trim();
 const cityKey = c => norm(String(c).split(',')[0]);
@@ -29,35 +29,95 @@ async function fromSharedLog(n) {
   } catch (e) { console.log('shared log unavailable:', e.message); return []; }
 }
 
-function prompt(beer, city) {
-  return `Today is ${today}. Use Google Search to find what people currently pay for "${beer}" in or near ${city}, and where it is available.
-Search in English AND in the local language of ${city} (for example Slovenian in Slovenia: cena, pivo, trgovina, lokal; German in Germany: Preis, Bier), and include local-language shop listings and forums.
-Look at supermarket and off-licence listings, pub menus, forums (e.g. Reddit), deal sites, reviews and news. Prefer information from the last 12 months.
-Reply with ONLY one JSON object, no markdown fences:
-{"summary": "2-3 plain English sentences (translate anything you found in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
- "currency": "GBP or EUR",
- "shop": {"low": number|null, "high": number|null, "size": "e.g. 500 ml bottle, 4 x 330 ml"},
- "pub": {"low": number|null, "high": number|null, "size": "e.g. pint, 0.5 l"},
- "examples": [{"place": "name", "kind": "shop|bar", "price": number, "size": "text", "when": "month year or 'current listing'"}],
- "availability": "one short sentence on where it is usually stocked or poured",
- "confidence": "high|medium|low"}
-Use null where you found nothing. Up to 5 examples, only ones you actually found.`;
+// Country words, from the app's own country file.
+const W = {}; new Function('window', await readFile('www/countries.js', 'utf8'))(W);
+function countryOf(city) {
+  const tail = norm(String(city).split(',').slice(1).join(',')) || norm(city);
+  const alias = { uk: 'GB', 'united kingdom': 'GB', england: 'GB', scotland: 'GB', wales: 'GB', usa: 'US', 'united states': 'US', czech: 'CZ', turkey: 'TR' };
+  for (const [k, cc] of Object.entries(alias)) if (tail.includes(k)) return cc;
+  return Object.entries(W.COUNTRIES).find(([, c]) => tail.includes(norm(c.n)))?.[0] || '';
+}
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+const unhtml = t => String(t || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+async function ddg(q, kl) {
+  const r = await fetch(`https://html.duckduckgo.com/html/?q=${encodeURIComponent(q)}${kl ? '&kl=' + kl : ''}`, { headers: { 'User-Agent': UA, 'Accept-Language': 'en-GB,en;q=0.8' }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error('ddg ' + r.status);
+  const h = await r.text(), out = [];
+  for (const m of h.matchAll(/<a[^>]+class="result__a"[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?class="result__snippet"[^>]*>([\s\S]*?)<\/a>/g)) {
+    let url = m[1]; const u = url.match(/uddg=([^&]+)/); if (u) url = decodeURIComponent(u[1]);
+    if (url.startsWith('//')) url = 'https:' + url;
+    if (/duckduckgo\.com\/y\.js|bing\.com\/aclick/.test(url)) continue; // ads
+    out.push({ title: unhtml(m[2]), url, text: unhtml(m[3]) });
+  }
+  return out;
+}
+async function bing(q, cc) {
+  const r = await fetch(`https://www.bing.com/search?format=rss&q=${encodeURIComponent(q)}${cc ? '&cc=' + cc : ''}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error('bing ' + r.status);
+  const x = await r.text(), out = [];
+  for (const m of x.matchAll(/<item>[\s\S]*?<title>([\s\S]*?)<\/title>[\s\S]*?<link>([\s\S]*?)<\/link>[\s\S]*?<description>([\s\S]*?)<\/description>/g)) out.push({ title: unhtml(m[1]), url: unhtml(m[2]), text: unhtml(m[3]) });
+  return out;
+}
+const DDG_REGION = { GB: 'uk-en', IE: 'ie-en', DE: 'de-de', AT: 'at-de', CH: 'ch-de', FR: 'fr-fr', BE: 'be-nl', NL: 'nl-nl', ES: 'es-es', PT: 'pt-pt', IT: 'it-it', GR: 'gr-el', HR: 'hr-hr', SI: 'sl-sl', CZ: 'cz-cs', SK: 'sk-sk', PL: 'pl-pl', HU: 'hu-hu', RO: 'ro-ro', BG: 'bg-bg', DK: 'dk-da', SE: 'se-sv', NO: 'no-no', FI: 'fi-fi', TR: 'tr-tr', US: 'us-en', CA: 'ca-en', MX: 'mx-es', AU: 'au-en', NZ: 'nz-en', TH: 'th-th', JP: 'jp-jp', SG: 'sg-en', ZA: 'za-en', IN: 'in-en', BR: 'br-pt', AR: 'ar-es' };
+async function gather(beer, city) {
+  const cc = countryOf(city), c = String(city).split(',')[0].trim(), ct = W.COUNTRIES[cc], w = W.LANGW[ct?.lang || 'en'] || W.LANGW.en;
+  const qs = [[`"${beer}" price ${c}`, 'en'], [`"${beer}" pint OR bottle price ${c} pub OR supermarket`, 'en']];
+  if (ct && ct.lang !== 'en') qs.push([`${beer} ${w.price} ${c}`, 'local'], [`${beer} ${w.price} ${w.shop}`, 'local']);
+  const seen = new Set(), res = [];
+  for (const [q, kind] of qs) {
+    for (const f of [() => ddg(q, kind === 'local' ? DDG_REGION[cc] : (DDG_REGION[cc] || 'uk-en')), () => bing(q, cc)]) {
+      try { for (const x of await f()) { const k = x.url.replace(/[?#].*$/, ''); if (seen.has(k) || !x.text) continue; seen.add(k); res.push(x); } } catch (e) { console.log('  search:', e.message); }
+      await sleep(1500);
+    }
+  }
+  return { cc, results: res.slice(0, 30) };
 }
 
+function prompt(beer, city, cc, results) {
+  const ct = W.COUNTRIES[cc];
+  return `Today is ${today}. Below are web search results (some may be in ${ct ? 'the local language of ' + ct.n : 'other languages'}) about "${beer}" in or near ${city}.
+Using ONLY these results, work out what people currently pay for "${beer}" in shops and in pubs/bars in or near ${city}, and where it's available.
+Ignore results about other beers or other countries. If the results show nothing useful, say so and use null values; never guess numbers.
+Reply with ONLY one JSON object, no markdown fences:
+{"summary": "2-3 plain English sentences (translate anything in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
+ "currency": "${ct?.cur || 'GBP'} (or the currency actually shown)",
+ "shop": {"low": number|null, "high": number|null, "size": "e.g. 500 ml bottle, 4 x 330 ml"},
+ "pub": {"low": number|null, "high": number|null, "size": "e.g. pint, 0.5 l"},
+ "examples": [{"place": "name", "kind": "shop|bar", "price": number, "size": "text", "when": "date if shown, else 'listing'"}],
+ "availability": "one short sentence on where it is usually stocked or poured",
+ "confidence": "high|medium|low",
+ "used": [numbers of the results you relied on]}
+Up to 5 examples, only ones that appear in the results.
+
+Search results:
+${results.map((r, i) => `[${i + 1}] ${r.title}\n${r.url}\n${r.text}`).join('\n\n')}`;
+}
+
+const MODELS = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.6-flash').split(',');
+let mi = 0;
 async function ask(beer, city) {
-  const body = { contents: [{ role: 'user', parts: [{ text: prompt(beer, city) }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.2 } };
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body), signal: AbortSignal.timeout(120000) }).catch(e => ({ status: 599, err: e }));
-    if (r.status === 429 || r.status >= 500) { let msg = r.err ? r.err.message : ''; try { msg ||= (await r.json()).error?.message || ''; } catch {} console.log(`  ${r.status} ${msg.slice(0, 400)}, waiting before retry`); if (/limit: 0\b/.test(msg)) throw new Error('no free quota for this model/tool: ' + msg.slice(0, 300)); await sleep(30000 * attempt); continue; }
+  const { cc, results } = await gather(beer, city);
+  if (!results.length) throw new Error('no search results');
+  const body = { contents: [{ role: 'user', parts: [{ text: prompt(beer, city, cc, results) }] }], generationConfig: { temperature: 0.2, responseMimeType: 'application/json' } };
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const model = MODELS[mi];
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body), signal: AbortSignal.timeout(120000) }).catch(e => ({ status: 599, err: e }));
+    if (r.status === 429 || r.status >= 500 || r.status === 404) {
+      let msg = r.err ? r.err.message : ''; try { msg ||= (await r.json()).error?.message || ''; } catch {}
+      console.log(`  ${model}: ${r.status} ${msg.slice(0, 200)}`);
+      // Daily quota used up or model gone: move to the next free model.
+      if (r.status === 404 || /per ?day|limit: 0\b|no longer available/i.test(msg)) { if (++mi >= MODELS.length) throw Object.assign(new Error('all free models are out of quota for today'), { stop: true }); continue; }
+      await sleep(20000 * attempt); continue;
+    }
     const j = await r.json();
     if (!r.ok) throw new Error(j.error?.message || 'HTTP ' + r.status);
-    const c = j.candidates?.[0];
-    const text = (c?.content?.parts || []).map(p => p.text || '').join('');
+    const text = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
     const a = text.indexOf('{'), b = text.lastIndexOf('}');
     if (a < 0 || b < a) throw new Error('no JSON in answer');
     const data = JSON.parse(text.slice(a, b + 1));
-    const sources = (c?.groundingMetadata?.groundingChunks || []).map(g => g.web).filter(w => w?.uri).map(w => ({ title: w.title || w.domain || 'source', url: w.uri })).slice(0, 8);
-    return { ...data, sources };
+    const used = (Array.isArray(data.used) ? data.used : []).map(n => results[n - 1]).filter(Boolean);
+    delete data.used;
+    return { ...data, cc, sources: used.slice(0, 8).map(x => ({ title: x.title, url: x.url })), model };
   }
   throw new Error('rate limited');
 }
@@ -65,18 +125,23 @@ async function ask(beer, city) {
 const cfg = JSON.parse(await readFile('scripts/watchlist.json', 'utf8'));
 let prev = { items: {} }; try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
 const jobs = [];
-for (const [city, beers] of Object.entries(cfg.cities)) for (const beer of beers) jobs.push({ beer, city });
+const aliases = {};
+for (const [city, v] of Object.entries(cfg.cities)) { const beers = Array.isArray(v) ? v : v.beers; if (v.aliases) aliases[cityKey(city)] = v.aliases.map(cityKey); for (const beer of beers) jobs.push({ beer, city }); }
 for (const x of await fromSharedLog(cfg.extraFromSharedLog)) if (!jobs.some(j => norm(j.beer) === norm(x.beer) && cityKey(j.city) === cityKey(x.city))) jobs.push(x);
 
 const items = { ...prev.items };
 let ok = 0, failed = 0;
+// Refresh the oldest summaries first, so a long list is covered over a few days.
+const age = j => Date.parse(prev.items?.[norm(j.beer) + '|' + cityKey(j.city)]?.at || 0) || 0;
+jobs.sort((x, y) => age(x) - age(y));
 for (const { beer, city } of jobs.slice(0, LIMIT)) {
   const key = norm(beer) + '|' + cityKey(city);
   try {
     const d = await ask(beer, city);
     items[key] = { beer, city, ...d, at: new Date().toISOString() };
+    for (const al of aliases[cityKey(city)] || []) items[norm(beer) + '|' + al] = items[key];
     ok++; console.log(`ok   ${beer} / ${city}: ${String(d.summary).slice(0, 90)}`);
-  } catch (e) { failed++; console.log(`fail ${beer} / ${city}: ${e.message}`); }
+  } catch (e) { failed++; console.log(`fail ${beer} / ${city}: ${e.message}`); if (e.stop) break; }
   await sleep(7000); // stay inside the free tier's per-minute limit
 }
 await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), model: MODEL, items }, null, 1));

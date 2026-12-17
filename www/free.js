@@ -150,8 +150,8 @@ function placeLinks(p, beer, city, cc) {
   const t = p.tags, out = [], who = norm([p.name, t.brand, t.operator].join(' '));
   const web = safe(p.web), menu = safe(t['website:menu'] || t['menu:url'] || t['url:menu'] || t['contact:menu']);
   if (p.kind === 'shop') {
-    const uk = !cc || cc === 'GB' || cc === 'SI';
-    const r0 = uk && RETAILERS.find(([re]) => re.test(who)), r = r0 ? [`Find it at ${r0[1]}`, r0[2](beer), 'buy'] : chainLink(who, beer, cc);
+    const SI_ONLY = /mercator|hofer|tu/;
+    const r0 = (!cc || cc === 'GB' || cc === 'SI') && RETAILERS.find(([re]) => re.test(who) && (cc === 'SI') === SI_ONLY.test(re.source)), r = r0 ? [`Find it at ${r0[1]}`, r0[2](beer), 'buy'] : chainLink(who, beer, cc);
     if (r) out.push(r);
     if (web) out.push(['Shop website', web]);
     if (!r) out.push(['Search this shop for it', G(`"${p.name}" ${city.split(',')[0]} ${beer}`)]);

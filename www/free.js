@@ -19,30 +19,87 @@ async function getJSON(url, opts={}, ms=25000) {
 // Place name -> {lat, lon, cc, label}
 async function geocode(q) {
   try {
-    const j = await getJSON('https://photon.komoot.io/api/?limit=1&q=' + encodeURIComponent(q));
+    const j = await getData('https://photon.komoot.io/api/?limit=1&q=' + encodeURIComponent(q));
     const f = j.features?.[0];
     if (f) { const p = f.properties || {}; return {lat:f.geometry.coordinates[1], lon:f.geometry.coordinates[0], cc:(p.countrycode||'').toUpperCase(), label:[p.name,p.city,p.country].filter(Boolean).join(', ')}; }
   } catch {}
-  const j = await getJSON('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=1&q=' + encodeURIComponent(q));
+  const j = await getData('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=1&q=' + encodeURIComponent(q));
   if (!j[0]) throw new Error(`Couldn't find “${q}” on the map.`);
   return {lat:+j[0].lat, lon:+j[0].lon, cc:(j[0].address?.country_code||'').toUpperCase(), label:j[0].display_name};
 }
 
 function km(a,b,c,d){const R=6371,r=x=>x*Math.PI/180,x=r(c-a),y=r(d-b);const h=Math.sin(x/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 
-const MIRRORS = ['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
-async function nearby(lat, lon, radius) {
-  const q = `[out:json][timeout:25];(nwr["amenity"~"^(pub|bar|biergarten)$"](around:${radius},${lat},${lon});nwr["shop"~"^(alcohol|beverages|wine|supermarket|convenience)$"](around:${radius},${lat},${lon}););out center tags 400;`;
-  let last;
+const MIRRORS = ['https://overpass-api.de/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+// Fetch JSON, but turn an HTML/XML error page into a readable error instead of a JSON parse failure.
+async function getData(url, opts={}, ms=15000) {
+  const ac = new AbortController(); const t = setTimeout(() => ac.abort(), ms);
+  try {
+    const r = await fetch(url, {...opts, signal: ac.signal});
+    const txt = await r.text();
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    if (!/^\s*[\[{]/.test(txt)) { const m = txt.replace(/<[^>]+>/g,' ').match(/Error\s*:?\s*(.{0,120})/i); throw new Error(m ? m[1].trim() : 'not JSON'); }
+    return JSON.parse(txt);
+  } catch (e) { throw e.name === 'AbortError' ? new Error('timed out') : e; }
+  finally { clearTimeout(t); }
+}
+function toPlace(t, la, lo, lat, lon) {
+  return {name:t.name||t.brand||'', kind:t.amenity?'bar':'shop', type:t.amenity||t.shop||'', brand:t.brand||'', tags:t,
+    addr:[[t['addr:housenumber'],t['addr:street']].filter(Boolean).join(' '),t['addr:postcode']].filter(Boolean).join(', '),
+    web:t.website||t['contact:website']||'', km:la!=null?km(lat,lon,la,lo):null};
+}
+async function viaOverpass(lat, lon, radius) {
+  const q = `[out:json][timeout:20];(nwr["amenity"~"^(pub|bar|biergarten)$"](around:${radius},${lat},${lon});nwr["shop"~"^(alcohol|beverages|wine|supermarket|convenience)$"](around:${radius},${lat},${lon}););out tags center 400;`;
+  const errs = [];
   for (const m of MIRRORS) {
-    try { const j = await getJSON(m, {method:'POST', body:'data='+encodeURIComponent(q), headers:{'Content-Type':'application/x-www-form-urlencoded'}}, 30000);
-      return (j.elements||[]).map(e => { const t=e.tags||{}, la=e.lat??e.center?.lat, lo=e.lon??e.center?.lon;
-        return {name:t.name||t.brand||'', kind:t.amenity?'bar':'shop', type:t.amenity||t.shop, brand:t.brand||'', tags:t,
-          addr:[[t['addr:housenumber'],t['addr:street']].filter(Boolean).join(' '),t['addr:postcode']].filter(Boolean).join(', '),
-          web:t.website||t['contact:website']||'', km:la!=null?km(lat,lon,la,lo):null}; }).filter(p => p.name && p.km != null).sort((a,b) => a.km-b.km);
-    } catch (e) { last = e; }
+    try { const j = await getData(m + '?data=' + encodeURIComponent(q), {}, 15000);
+      if (!Array.isArray(j.elements)) throw new Error(j.remark || 'no data');
+      if (!j.elements.length && j.remark) throw new Error(j.remark);
+      return j.elements.map(e => toPlace(e.tags||{}, e.lat??e.center?.lat, e.lon??e.center?.lon, lat, lon));
+    } catch (e) { errs.push(new URL(m).hostname + ': ' + e.message); }
   }
-  throw last || new Error('Map data is unavailable right now.');
+  throw new Error(errs.join('; '));
+}
+// Backup source: Nominatim category searches inside a box around the point (max 1 request a second).
+const PHRASES = [['pub','bar'],['bar','bar'],['beer garden','bar'],['supermarket','shop'],['off licence','shop'],['convenience store','shop'],['liquor store','shop']];
+async function viaNominatim(lat, lon, radius, mode) {
+  const d = radius/111000, dl = d/Math.cos(lat*Math.PI/180);
+  const box = [lon-dl, lat+d, lon+dl, lat-d].map(v => v.toFixed(5)).join(',');
+  const seen = new Set(), out = []; let ok = 0;
+  for (const [ph, kind] of PHRASES.filter(([,k]) => mode === 'both' || (mode === 'bars' ? k === 'bar' : k === 'shop'))) {
+    try {
+      const j = await getData(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=40&bounded=1&extratags=1&addressdetails=1&viewbox=${box}&q=${encodeURIComponent(ph)}`, {}, 12000);
+      ok++;
+      for (const r of j) {
+        const id = r.osm_type + r.osm_id; if (seen.has(id)) continue; seen.add(id);
+        if (!['amenity','shop'].includes(r.category)) continue;
+        const a = r.address || {};
+        const t = {...(r.extratags||{}), [r.category]: r.type, name: r.name || '', 'addr:street': a.road, 'addr:housenumber': a.house_number, 'addr:postcode': a.postcode};
+        out.push(toPlace(t, +r.lat, +r.lon, lat, lon));
+      }
+    } catch {}
+    await new Promise(r => setTimeout(r, 1100));
+  }
+  if (!ok) throw new Error('backup map search unavailable');
+  return out;
+}
+const PLACE_CACHE = 'bf-places';
+async function nearby(lat, lon, radius, mode, onStatus) {
+  const key = `${lat.toFixed(3)},${lon.toFixed(3)},${radius}`;
+  const cache = LS.get(PLACE_CACHE, {});
+  if (cache[key] && Date.now() - cache[key].at < 6*3600e3) { const p = cache[key].places; p.backup = cache[key].backup; return p; }
+  let places, first;
+  try { places = await viaOverpass(lat, lon, radius); }
+  catch (e) { first = e; onStatus?.('The main map server is busy, trying the backup…'); }
+  if (!places) {
+    try { places = await viaNominatim(lat, lon, radius, 'both'); }
+    catch { throw new Error('The free map servers aren’t responding right now. The price links and your price log still work. Try the search again in a few minutes.'); }
+  }
+  places = places.filter(p => p.name && p.km != null).sort((a,b) => a.km-b.km);
+  const c = LS.get(PLACE_CACHE, {}); for (const k of Object.keys(c)) if (Date.now() - c[k].at > 6*3600e3) delete c[k];
+  c[key] = {at: Date.now(), places, backup: !!first}; LS.set(PLACE_CACHE, c);
+  places.backup = !!first;
+  return places;
 }
 
 // Does OpenStreetMap say this place serves the beer's brewery/brand?
@@ -122,8 +179,9 @@ async function run({beer, city, near, coords, mode, out, onAI}) {
   render(out);
   if (!where) return;
   try {
-    let pl = await nearby(where.lat, where.lon, 2000);
-    if (pl.length < 8) pl = await nearby(where.lat, where.lon, 5000);
+    const st = m => { state.statusMsg = m; render(out); };
+    let pl = await nearby(where.lat, where.lon, 2000, mode, st);
+    if (pl.length < 8 && !pl.backup) { try { pl = await nearby(where.lat, where.lon, 5000, mode, st); } catch {} }
     state.places = pl;
   } catch (e) { state.err = e.message; }
   render(out);
@@ -157,7 +215,7 @@ function render(out) {
    <div class="b"><button class="go" type="submit">Log price</button></div>
   </form>
   <h3>Nearby ${s.mode==='bars'?'pubs and bars':s.mode==='shops'?'shops':'pubs, bars and shops'}</h3>
-  ${!s.where ? '' : s.err ? `<p class="status err">${esc(s.err)}</p>` : !s.places ? '<p class="status">Loading nearby places from OpenStreetMap…</p>' : !shown.length ? '<p class="empty">Nothing found nearby.</p>' :
+  ${!s.where ? '' : s.err ? `<p class="status err">${esc(s.err)}</p>` : !s.places ? `<p class="status">${esc(s.statusMsg || 'Loading nearby places from OpenStreetMap…')}</p>` : !shown.length ? '<p class="empty">Nothing found nearby.</p>' :
    `<p class="meta">Distances from ${esc(s.near || s.where.label || s.city)}. Places marked “Listed as serving” have the brewery recorded on OpenStreetMap; for the rest, check before you go.</p>
    <ol>${shown.map(p => `<li class="r pl"><div><div class="nm">${esc(p.name)} ${p.hit ? '<span class="hit">Listed as serving</span>' : ''}</div><div class="meta"><span class="kind">${p.kind==='shop'?'Shop':'Bar'}</span>${esc(p.type.replace('_',' '))}${p.addr ? ' · '+esc(p.addr) : ''}</div></div><div class="pr" style="font-size:20px">${p.km < 1 ? Math.round(p.km*1000)+' m' : p.km.toFixed(1)+' km'}</div>
     <div class="links">${placeLinks(p, s.beer, s.city).map(([n,u,c]) => `<a class="${c||''}" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}<a href="${esc('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([p.name,p.addr,s.city].filter(Boolean).join(', ')))}" target="_blank" rel="noopener">Open in maps</a>${p.tags.phone ? `<a href="tel:${esc(p.tags.phone.replace(/[^+\d]/g,''))}">Call ${esc(p.tags.phone)}</a>` : ''}<button type="button" class="lnk" data-logplace="${esc(p.name)}" data-logkind="${p.kind}">Log a price here</button></div></li>`).join('')}</ol>

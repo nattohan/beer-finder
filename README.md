@@ -4,9 +4,9 @@ Find nearby pubs and shops for any beer, check prices at the big retailers in on
 
 ## Download
 
-Get the latest **BeerFinder.apk** (Android) and **BeerFinder.exe** (Windows) from the [Releases page](../../releases/latest).
+**Android:** [Download BeerFinder.apk](https://github.com/nattohan/beer-finder/raw/main/downloads/BeerFinder.apk) (version 1.2). Open this page in Chrome while signed in to GitHub, tap the link, then tap **Open** when the download finishes and allow Chrome to install apps when asked.
 
-On Android: open the release page in Chrome, tap **BeerFinder.apk**, then tap **Open** when the download finishes and allow Chrome to install apps when asked.
+**Windows:** the EXE is too big for a GitHub file (110 MB), so get it from the Claude project.
 
 ## Features
 

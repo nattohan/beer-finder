@@ -1,0 +1,19 @@
+{
+  "name": "beer-finder",
+  "version": "1.0.0",
+  "description": "Beer Finder app (Android via Capacitor)",
+  "main": "index.js",
+  "scripts": {
+    "sync": "cap sync android",
+    "apk": "cap sync android && cd android && ./gradlew assembleRelease"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {}
+}

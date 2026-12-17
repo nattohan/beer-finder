@@ -7,6 +7,7 @@ const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const OUT = 'www/data/summaries.json';
 const FIREBASE = { apiKey: 'AIzaSyAE_1MjOocBGdCHTUDhqvVaJedgbfZ-Gb8', projectId: 'beer-finder-8fa4f' };
 const LIMIT = +(process.env.MAX_ITEMS || 90);
+const DEADLINE = Date.now() + 60 * 60e3; // stop starting new items after an hour
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/\s+/g,' ').trim();
 const cityKey = c => norm(String(c).split(',')[0]);
@@ -144,12 +145,15 @@ const age = j => Date.parse(prev.items?.[norm(j.beer) + '|' + cityKey(j.city)]?.
 jobs.sort((x, y) => age(x) - age(y));
 if (process.env.ONLY) { const o = norm(process.env.ONLY); jobs.splice(0, jobs.length, ...jobs.filter(j => norm(j.beer + ' ' + j.city).includes(o))); }
 for (const { beer, city } of jobs.slice(0, LIMIT)) {
+  if (Date.now() > DEADLINE) { console.log('time limit reached, stopping'); break; }
   const key = norm(beer) + '|' + cityKey(city);
   try {
     const d = await ask(beer, city);
     items[key] = { beer, city, ...d, at: new Date().toISOString() };
     for (const al of aliases[cityKey(city)] || []) items[norm(beer) + '|' + al] = items[key];
     ok++; console.log(`ok   ${beer} / ${city}: ${String(d.summary).slice(0, 90)}`);
+    // Save as we go, so a timeout or cancel keeps what was done.
+    await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), items }, null, 1));
   } catch (e) { failed++; console.log(`fail ${beer} / ${city}: ${e.message}`); if (e.stop) break; }
   await sleep(7000); // stay inside the free tier's per-minute limit
 }

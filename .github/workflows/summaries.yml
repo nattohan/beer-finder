@@ -43,7 +43,9 @@ jobs:
           ONLY: ${{ inputs.only }}
           DEBUG: ${{ inputs.debug }}
         run: node scripts/summarise.mjs
+        timeout-minutes: 70
       - name: Save the summaries
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "beer-finder-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,8 +53,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Update price summaries"
           git pull --rebase origin main && git push
       - uses: actions/configure-pages@v5
+        if: ${{ !cancelled() }}
       - uses: actions/upload-pages-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           path: www
       - id: deployment
+        if: ${{ !cancelled() }}
         uses: actions/deploy-pages@v4

@@ -169,7 +169,7 @@ function wider(beer, city, cc) {
 }
 function links(beer, cc) {
   const q = encodeURIComponent(beer);
-  const uk = [['Trolley (compares UK supermarkets)',`https://www.trolley.co.uk/search/?q=${q}`],['Tesco',`https://www.tesco.com/groceries/en-GB/search?query=${q}`],["Sainsbury's",`https://www.sainsburys.co.uk/gol-ui/SearchResults/${q}`],['Asda',`https://groceries.asda.com/search/${q}`],['Morrisons',`https://groceries.morrisons.com/search?q=${q}`],['Waitrose',`https://www.waitrose.com/ecom/shop/search?searchTerm=${q}`],['Beer Hawk (buy online)',`https://www.beerhawk.co.uk/search?q=${q}`],['Amazon UK (buy online)',`https://www.amazon.co.uk/s?k=${q}`],['Ocado',`https://www.ocado.com/search?entry=${q}`]];
+  const uk = [['Trolley (compares UK supermarkets)',`https://www.trolley.co.uk/search/?q=${q}`],['Tesco',`https://www.tesco.com/groceries/en-GB/search?query=${q}`],["Sainsbury's",`https://www.sainsburys.co.uk/gol-ui/SearchResults/${q}`],['Asda',`https://groceries.asda.com/search/${q}`],['Morrisons',`https://groceries.morrisons.com/search?q=${q}`],['Waitrose',`https://www.waitrose.com/ecom/shop/search?searchTerm=${q}`],['Majestic',`https://www.majestic.co.uk/search?q=${q}`],['PerfectDraft (kegs, ex-Beer Hawk)',`https://www.perfectdraft.com/en-gb/catalogsearch/result/?q=${q}`],['Amazon UK (buy online)',`https://www.amazon.co.uk/s?k=${q}`],['Ocado',`https://www.ocado.com/search?entry=${q}`]];
   const si = [['Mercator',`https://mercatoronline.si/brskaj#search=${q}`],['Google prices (SI)',`https://www.google.com/search?tbm=shop&gl=si&q=${q}`]];
   const any = [['Untappd (beer page and where it’s drunk)',`https://untappd.com/search?q=${q}`],['Google Shopping',`https://www.google.com/search?tbm=shop&q=${q}`],['Pubs near me serving it (Google Maps)',`https://www.google.com/maps/search/${encodeURIComponent(beer+' pub')}`]];
   return (cc === 'GB' ? uk : cc === 'SI' ? si : []).concat(any);
@@ -205,6 +205,30 @@ function logFor(beer, city) {
   return getLog().filter(e => norm(e.beer) === b && (!c || norm(e.city).includes(c))).sort((x,y) => per500(x)-per500(y));
 }
 
+// ---- daily web summaries (made once a day by a free Gemini job on GitHub; the app only downloads a file) ----
+const SUM_URL = 'https://nattohan.github.io/beer-finder/data/summaries.json';
+const nk = s => norm(s).replace(/\s+/g,' ').trim();
+let sumData = LS.get('bf-sum', null), sumLoading = null;
+function loadSummaries() {
+  if (sumData && Date.now() - (sumData._got||0) < 3*3600e3) return Promise.resolve(sumData);
+  return sumLoading ||= getData(SUM_URL + '?t=' + Math.floor(Date.now()/3600e3), {}, 12000).then(d => { sumData = {...d, _got: Date.now()}; LS.set('bf-sum', sumData); return sumData; })
+    .catch(() => sumData).finally(() => { sumLoading = null; });
+}
+function summaryFor(beer, city) { return sumData?.items?.[nk(beer) + '|' + nk(String(city).split(',')[0])] || null; }
+function webPanel(s) {
+  const x = summaryFor(s.beer, s.city);
+  if (!x) return `<details class="wider web"><summary>What the web says</summary><p class="meta">${sumData ? `No web summary for ${esc(s.beer)} in ${esc(String(s.city).split(',')[0])} yet. Summaries are made each morning for popular beers in Nottingham and Ljubljana, plus any beer someone logs a price for, so it should appear within a day.` : 'Loading…'}</p></details>`;
+  const c = x.currency || 'GBP', rng = r => r && (r.low != null) ? `${money(r.low,c)}${r.high != null && r.high !== r.low ? '–'+money(r.high,c) : ''}${r.size ? ' <span class="meta">('+esc(r.size)+')</span>' : ''}` : '';
+  const conf = {high:'High confidence', medium:'Medium confidence', low:'Low confidence'}[x.confidence] || '';
+  return `<div class="wider web open"><div class="wh"><b>What the web says</b><span class="meta">${esc(ago(Date.parse(x.at)))}${conf ? ' · '+conf : ''}</span></div>
+   <p>${esc(x.summary||'')}</p>
+   ${rng(x.shop)||rng(x.pub) ? `<div class="rng">${rng(x.shop) ? `<div><span class="kind">Shop</span>${rng(x.shop)}</div>` : ''}${rng(x.pub) ? `<div><span class="kind">Pub</span>${rng(x.pub)}</div>` : ''}</div>` : ''}
+   ${x.examples?.length ? `<ul class="ex">${x.examples.slice(0,5).map(e => `<li>${esc(typeof e === 'string' ? e : [e.place, e.price != null ? money(e.price,c) : '', e.size, e.when].filter(Boolean).join(' · '))}</li>`).join('')}</ul>` : ''}
+   ${x.availability ? `<p class="meta"><b>Where to find it:</b> ${esc(x.availability)}</p>` : ''}
+   ${x.sources?.length ? `<details><summary class="meta">Sources (${x.sources.length})</summary><div class="lk">${x.sources.slice(0,8).map(u => `<a href="${esc(u.url||u)}" target="_blank" rel="noopener">${esc(u.title||u.url||u)}</a>`).join('')}</div></details>` : ''}
+   <p class="meta">An automatic summary of web pages by Google Gemini, updated daily. Prices may be out of date; prices people log below are more reliable.</p></div>`;
+}
+
 let state = null;
 async function loadShared(out) {
   const s = state;
@@ -221,6 +245,7 @@ async function run({beer, city, near, coords, mode, out, onAI}) {
   state = {beer, city, near, mode, where, places: null, err: null, onAI, shared: null, sharedErr: null};
   render(out);
   if (SH()) loadShared(out);
+  loadSummaries().then(() => { if (state && state.beer === beer) render(out); });
   if (!where) return;
   try {
     const st = m => { state.statusMsg = m; render(out); };
@@ -248,6 +273,7 @@ function render(out) {
    ${(i => i ? `<p class="binfo"><b>${esc(i[1])}</b> · ${esc(i[2])} · ${esc(i[3])}% ABV · ${esc(i[4])}</p>` : '')(beerInfo(s.beer))}
    <p class="sum">${est ? `${shared ? `From ${log.length} price${log.length===1?'':'s'} logged by everyone` : 'From your log'}: ${esc(est)}.` : (SH() && !s.shared && !s.sharedErr ? 'Loading shared prices…' : 'No prices logged for this beer here yet. Check the links below, then log what you find.')}</p></div></div>
   ${s.onAI ? `<div class="ai-cta"><div><b>Automatic price search</b><br><span class="meta">Claude searches the web for places that stock it and their prices (uses your API key).</span></div><button type="button" class="go" id="aiGo">Find prices with Claude</button></div>` : ''}
+  ${webPanel(s)}
   <h3>Buy or check prices</h3>
   <div class="lk">${links(s.beer, s.where?.cc).map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div>
   <details class="wider"><summary>Search forums and other sources for prices</summary>

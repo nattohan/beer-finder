@@ -17,7 +17,8 @@ Find nearby pubs and shops for any beer, check prices at the big retailers in on
 - "Listed as serving" when a place's map entry names the beer's brewery
 - Links to confirm stock: pub menu, website, Untappd venue, menu search; "Find it at Tesco" and other retailers for chain shops
 - Wider search: one-tap searches of Reddit, forums, hotukdeals, pub reviews, Tripadvisor, Numbeo city averages, Untappd and RateBeer
-- Price links: Trolley, Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Ocado, Beer Hawk, Amazon UK, Untappd, Google Shopping; Mercator for Slovenia
+- Price links: Trolley, Tesco, Sainsbury's, Asda, Morrisons, Waitrose, Ocado, Majestic, PerfectDraft, Amazon UK, Untappd, Google Shopping; Mercator for Slovenia
+- **What the web says**: a short daily summary of web prices and availability for popular beers (and any beer someone logs), made each morning by a free Google Gemini job in GitHub Actions. The app just downloads the result, so using it costs nothing.
 - Shared price log: prices anyone logs are shared anonymously (Firebase Firestore), ranked by price per 500 ml; you can delete your own
 - Favourites and "My best deals"
 - Use my location (Android)

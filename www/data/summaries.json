@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:52:35.296Z",
+ "updated": "2026-12-17T22:54:15.662Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -70,6 +70,132 @@
    "sources": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T22:52:28.292Z"
+  },
+  "erdinger weissbier|ljubljana": {
+   "beer": "Erdinger Weißbier",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Erdinger Weißbier is available in supermarkets in Slovenia (such as Spar) for around 1.79 € to 1.99 € for a 0.5 l can. There is no specific pub or bar pricing data available from the results. Evidence for pub prices is thin, but shops stock it commonly.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.79,
+    "high": 1.99,
+    "size": "0.5 l can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 1.79,
+     "size": "0.5 l can",
+     "when": "listing"
+    },
+    {
+     "place": "Interspar Citypark Ljubljana",
+     "kind": "shop",
+     "price": 1.99,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major supermarkets like Spar and Interspar in Ljubljana.",
+   "confidence": "medium",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Erdinger 0,5 l: Akcija in Cena (Spar) od 25.02. | NajCena.si",
+     "url": "https://najcena.si/akcija/pivo-erdinger-05-l-93034"
+    },
+    {
+     "title": "Brezalkoholno pivo Erdinger, 0,5 l | Odpiralni Časi",
+     "url": "https://odpiralnicasi.com/catalogue/brezalkoholno-pivo-erdinger-05-l-oQkOpGs9elfYoEQQ"
+    },
+    {
+     "title": "Spar - Si",
+     "url": "https://online.spar.si/search?name=Erdinger&brands=Erdinger"
+    },
+    {
+     "title": "Pšenično pivo Weissbier, Erdinger (0.5 l) | INTERSPAR Citypark ... - Wolt",
+     "url": "https://wolt.com/sl/svn/ljubljana/venue/interspar-citypark-ljubljana/psenicno-pivo-weissbier-erdinger-0-5-l-itemid-01ced528143d0906447ce281"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T22:53:46.406Z"
+  },
+  "erdinger weissbier|london": {
+   "beer": "Erdinger Weißbier",
+   "city": "London, UK",
+   "summary": "Erdinger Weißbier is commonly available in major UK supermarkets like Tesco, Asda, Sainsbury's, Morrisons, and Ocado, as well as specialist wine retailers like Majestic Wine. Typical shop prices range from £1.75 to £2.95 for a 500ml bottle, with multi-buy deals bringing prices down (such as £1.75 each when buying 4 at Asda). There is no data in the search results regarding pub or bar prices.",
+   "currency": "GBP",
+   "shop": {
+    "low": 1.75,
+    "high": 2.95,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Asda",
+     "kind": "shop",
+     "price": 1.75,
+     "size": "500ml bottle",
+     "when": "17 Dec"
+    },
+    {
+     "place": "Trolley.co.uk price range across supermarkets",
+     "kind": "shop",
+     "price": 2.21,
+     "size": "500ml bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets and online grocers such as Tesco, Asda, Sainsbury's, Morrisons, Ocado, and Majestic Wine.",
+   "confidence": "high",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Erdinger Weissbier Wheat Beer (500ml) - Compare Prices & Where To Buy ...",
+     "url": "https://www.trolley.co.uk/product/erdinger-weissbier-wheat-beer-bottle/EMH740"
+    },
+    {
+     "title": "Erdinger Price UK — Tesco, Asda, Sainsbury's & Morrisons",
+     "url": "https://beersniper.co.uk/erdinger"
+    },
+    {
+     "title": "Erdinger Weissbier Wheat Beer Bottle 500ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/251821197"
+    },
+    {
+     "title": "Erdinger Weissbier Wheat Beer Bottle 500ml - Sainsbury's",
+     "url": "https://www.sainsburys.co.uk/groceries/product/erdinger-weissbier-wheat-beer-bottle-500ml"
+    },
+    {
+     "title": "Erdinger Weissbier Wheat Beer Bottle - Morrisons",
+     "url": "https://groceries.morrisons.com/products/erdinger-weissbier-wheat-beer-bottle/101549182"
+    },
+    {
+     "title": "Erdinger Weissbier Wheat Beer Bottle 500ml - ASDA Groceries",
+     "url": "https://www.asda.com/groceries/product/bottled-lager/erdinger-weissbier-wheat-beer-bottle-500ml/1109231"
+    },
+    {
+     "title": "Erdinger Weissbier - Ocado",
+     "url": "https://www.ocado.com/products/erdinger-weissbier/605938011"
+    },
+    {
+     "title": "Erdinger Weissbier Wheat Beer Bottle - Ocado",
+     "url": "https://www.ocado.com/products/erdinger-weissbier-wheat-beer-bottle/45329011"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T22:54:08.661Z"
   }
  }
 }

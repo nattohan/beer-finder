@@ -7,7 +7,13 @@ on:
     inputs:
       max_items:
         description: 'How many beer/city summaries to refresh'
-        default: '60'
+        default: '90'
+      only:
+        description: 'Optional: only beers/cities containing this text'
+        default: ''
+      debug:
+        description: 'Print the search results (1 = yes)'
+        default: ''
 
 permissions:
   contents: write
@@ -33,7 +39,9 @@ jobs:
       - name: Ask Gemini for price summaries
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_ITEMS: ${{ inputs.max_items || '60' }}
+          MAX_ITEMS: ${{ inputs.max_items || '90' }}
+          ONLY: ${{ inputs.only }}
+          DEBUG: ${{ inputs.debug }}
         run: node scripts/summarise.mjs
       - name: Save the summaries
         run: |
@@ -43,7 +51,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Update price summaries"
           git push
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: www
       - id: deployment

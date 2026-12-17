@@ -61,8 +61,8 @@ async function bing(q, cc) {
 const DDG_REGION = { GB: 'uk-en', IE: 'ie-en', DE: 'de-de', AT: 'at-de', CH: 'ch-de', FR: 'fr-fr', BE: 'be-nl', NL: 'nl-nl', ES: 'es-es', PT: 'pt-pt', IT: 'it-it', GR: 'gr-el', HR: 'hr-hr', SI: 'sl-sl', CZ: 'cz-cs', SK: 'sk-sk', PL: 'pl-pl', HU: 'hu-hu', RO: 'ro-ro', BG: 'bg-bg', DK: 'dk-da', SE: 'se-sv', NO: 'no-no', FI: 'fi-fi', TR: 'tr-tr', US: 'us-en', CA: 'ca-en', MX: 'mx-es', AU: 'au-en', NZ: 'nz-en', TH: 'th-th', JP: 'jp-jp', SG: 'sg-en', ZA: 'za-en', IN: 'in-en', BR: 'br-pt', AR: 'ar-es' };
 async function gather(beer, city) {
   const cc = countryOf(city), c = String(city).split(',')[0].trim(), ct = W.COUNTRIES[cc], w = W.LANGW[ct?.lang || 'en'] || W.LANGW.en;
-  const qs = [[`"${beer}" price ${c}`, 'en'], [`"${beer}" pint OR bottle price ${c} pub OR supermarket`, 'en']];
-  if (ct && ct.lang !== 'en') qs.push([`${beer} ${w.price} ${c}`, 'local'], [`${beer} ${w.price} ${w.shop}`, 'local']);
+  const qs = [[`${beer} price`, 'en'], [`"${beer}" pint price ${c}`, 'en'], [`"${beer}" ${c} pub OR bar OR menu`, 'en']];
+  if (ct && ct.lang !== 'en') qs.push([`${beer} ${w.price}`, 'local'], [`${beer} ${c} ${w.bar} ${w.price}`, 'local']);
   const seen = new Set(), res = [];
   for (const [q, kind] of qs) {
     for (const f of [() => ddg(q, kind === 'local' ? DDG_REGION[cc] : (DDG_REGION[cc] || 'uk-en')), () => bing(q, cc)]) {
@@ -70,13 +70,18 @@ async function gather(beer, city) {
       await sleep(1500);
     }
   }
-  return { cc, results: res.slice(0, 30) };
+  if (process.env.DEBUG) for (const r of res) console.log('   -', r.title, '|', r.url, '|', r.text.slice(0, 160));
+  // Results that mention a price come first.
+  const money = /[£€$¥฿]|\b(eur|gbp|usd|chf|czk|kč|zł|kr|ft|lei)\b|\d+[.,]\d{2}/i;
+  res.sort((a, b) => money.test(b.text) - money.test(a.text));
+  return { cc, results: res.slice(0, 35) };
 }
 
 function prompt(beer, city, cc, results) {
   const ct = W.COUNTRIES[cc];
   return `Today is ${today}. Below are web search results (some may be in ${ct ? 'the local language of ' + ct.n : 'other languages'}) about "${beer}" in or near ${city}.
 Using ONLY these results, work out what people currently pay for "${beer}" in shops and in pubs/bars in or near ${city}, and where it's available.
+Shop prices from national supermarket or online shop listings in ${ct ? ct.n : 'the same country'} count (chains usually price the same nationwide); say which shop.
 Ignore results about other beers or other countries. If the results show nothing useful, say so and use null values; never guess numbers.
 Reply with ONLY one JSON object, no markdown fences:
 {"summary": "2-3 plain English sentences (translate anything in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
@@ -134,6 +139,7 @@ let ok = 0, failed = 0;
 // Refresh the oldest summaries first, so a long list is covered over a few days.
 const age = j => Date.parse(prev.items?.[norm(j.beer) + '|' + cityKey(j.city)]?.at || 0) || 0;
 jobs.sort((x, y) => age(x) - age(y));
+if (process.env.ONLY) { const o = norm(process.env.ONLY); jobs.splice(0, jobs.length, ...jobs.filter(j => norm(j.beer + ' ' + j.city).includes(o))); }
 for (const { beer, city } of jobs.slice(0, LIMIT)) {
   const key = norm(beer) + '|' + cityKey(city);
   try {

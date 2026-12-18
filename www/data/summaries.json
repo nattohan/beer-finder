@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:06:26.038Z",
+ "updated": "2026-12-18T22:13:43.474Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -10075,6 +10075,1019 @@
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T18:06:19.033Z"
+  },
+  "efes pilsen|antalya": {
+   "beer": "Efes Pilsen",
+   "city": "Antalya, Türkiye",
+   "summary": "In December 2026, 50 cl Efes Pilsen typically costs around 125 TL in supermarkets and between 100 TL and 135 TL in local off-licences (tekel bayisi), while draft beer in bars averages around 260 TL. It is widely available across national supermarket chains and local beverage stores throughout Turkey.",
+   "currency": "TRY",
+   "shop": {
+    "low": 95,
+    "high": 135,
+    "size": "50 cl bottle or can"
+   },
+   "pub": {
+    "low": 260,
+    "high": 260,
+    "size": "50 cl draft"
+   },
+   "examples": [
+    {
+     "place": "Supermarket",
+     "kind": "shop",
+     "price": 125,
+     "size": "50 cl",
+     "when": "December 2026"
+    },
+    {
+     "place": "Bars",
+     "kind": "bar",
+     "price": 260,
+     "size": "50 cl draft",
+     "when": "December 2026"
+    }
+   ],
+   "availability": "Widely stocked in national supermarket chains, local off-licences, and bars across Turkey.",
+   "confidence": "high",
+   "cc": "TR",
+   "sources": [
+    {
+     "title": "Bira Fiyatları - Efes, Tuborg, Carlsberg (Aralık 2026) - Karekod Blog",
+     "url": "https://www.karekod.org/blog/bira-fiyatlari/"
+    },
+    {
+     "title": "Efes Pilsen Fiyatları 2026: Güncel Bira Listesi — tekelfiyatları.com",
+     "url": "https://tekelfiyatlari.com/marka/efes-pilsen"
+    },
+    {
+     "title": "Bira Fiyatları 2026 (Aralık): Markette ₺125, Barda ₺260 | Vahada",
+     "url": "https://getvahada.com/bira-fiyatlari"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:05:22.820Z"
+  },
+  "corona extra|orlando": {
+   "beer": "Corona Extra",
+   "city": "Orlando, USA",
+   "summary": "No recent US prices found online yet in the provided search results, as available listings are for the UK.",
+   "currency": "USD",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Corona Extra is widely stocked in major supermarkets and convenience stores across the US.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:06:24.887Z"
+  },
+  "molson canadian|toronto": {
+   "beer": "Molson Canadian",
+   "city": "Toronto, Canada",
+   "summary": "Molson Canadian is readily available in retail outlets around Toronto, such as the LCBO where a 30-pack of 355 ml cans is listed for $57.95 (currently on a special price of $54.95). Pub and bar prices are not detailed in the available online results. Evidence for shop pricing is solid, but specific pub pricing is missing.",
+   "currency": "CAD",
+   "shop": {
+    "low": 54.95,
+    "high": 57.95,
+    "size": "30 x 355 ml can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "LCBO",
+     "kind": "shop",
+     "price": 54.95,
+     "size": "30 x 355 ml can",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely stocked in major Ontario retailers like the LCBO, The Beer Store, and supermarkets.",
+   "confidence": "medium",
+   "cc": "CA",
+   "sources": [
+    {
+     "title": "Beer - Products | LCBO",
+     "url": "https://www.lcbo.com/en/products/beer"
+    },
+    {
+     "title": "Molson Canadian - LCBO",
+     "url": "https://www.lcbo.com/en/molson-canadian-15500"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:06:44.011Z"
+  },
+  "steam whistle pilsner|toronto": {
+   "beer": "Steam Whistle Pilsner",
+   "city": "Toronto, Canada",
+   "summary": "Steam Whistle Pilsner is commonly found at The Beer Store in Ontario, where a 6-pack of 473 ml cans is priced at $18.79 and a 24-pack of 355 ml cans costs $52.99. No pub or bar prices were found in the search results. Evidence for individual grocery store prices is thin as specific numerical values were not provided for those listings.",
+   "currency": "CAD",
+   "shop": {
+    "low": 18.79,
+    "high": 52.99,
+    "size": "6 x 473 ml cans or 24 x 355 ml cans"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "The Beer Store",
+     "kind": "shop",
+     "price": 18.79,
+     "size": "6 x 473 ml cans",
+     "when": "listing"
+    },
+    {
+     "place": "The Beer Store",
+     "kind": "shop",
+     "price": 52.99,
+     "size": "24 x 355 ml cans",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available at The Beer Store and major grocery retailers across Ontario.",
+   "confidence": "medium",
+   "cc": "CA",
+   "sources": [
+    {
+     "title": "Steam Whistle Premium Pilsner: 6 X Can 473 Ml | The Beer Store",
+     "url": "https://www.thebeerstore.ca/beers/steam-whistle-premium-pilsner_6-X-Can-473-ml"
+    },
+    {
+     "title": "Steam Whistle Premium Pilsner: 24 X Can 355 Ml | The Beer Store",
+     "url": "https://www.thebeerstore.ca/beers/steam-whistle-premium-pilsner_24-X-Can-355-ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:07:23.716Z"
+  },
+  "guinness draught|toronto": {
+   "beer": "Guinness Draught",
+   "city": "Toronto, Canada",
+   "summary": "No recent prices found online yet for Toronto pubs or shops, though Guinness Draught is listed at IGA in Canada for $14.99 per 8 x 440 ml pack. Evidence for local pricing is thin as search results lack specific Toronto store prices.",
+   "currency": "CAD",
+   "shop": {
+    "low": 14.99,
+    "high": 14.99,
+    "size": "8 x 440 ml (cans)"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "IGA",
+     "kind": "shop",
+     "price": 14.99,
+     "size": "8 x 440 ml (cans)",
+     "when": "listing"
+    }
+   ],
+   "availability": "Guinness Draught is typically stocked at major grocery and liquor retailers like LCBO and Metro.",
+   "confidence": "low",
+   "cc": "CA",
+   "sources": [
+    {
+     "title": "Guinness Products | IGA",
+     "url": "https://www.iga.ca/products/brand/Guinness"
+    },
+    {
+     "title": "Guinness Draught Stout - LCBO",
+     "url": "https://www.lcbo.com/en/guinness-draught-296244"
+    },
+    {
+     "title": "Guinness Draught Irish Stout Beer 4.2% | Metro",
+     "url": "https://www.metro.ca/en/online-grocery/aisles/beer-wine/beer-cider/imported-beer/irish-stout-beer-4-2/p/5000213002834"
+    },
+    {
+     "title": "Guinness Draught Beer 4.2% Alcohol 8 x 440 ml (cans) - IGA",
+     "url": "https://www.iga.ca/products/guinness-draught-beer-4%252E2--alcohol-8-x-440-ml-(cans)"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:08:02.547Z"
+  },
+  "corona extra|cancun": {
+   "beer": "Corona Extra",
+   "city": "Cancun, Mexico",
+   "summary": "No recent prices were found in the search results for Corona Extra in shops or pubs, as only product availability and listing pages without price numbers were provided. Evidence of specific pricing is thin, though the beer is commonly stocked across major Mexican supermarkets like Walmart, Chedraui, Soriana, and Bodega Aurrera.",
+   "currency": "MXN",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various sizes e.g. 330 ml, 355 ml, 710 ml, 1.2L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked in major Mexican supermarkets and online grocery stores.",
+   "confidence": "low",
+   "cc": "MX",
+   "sources": [
+    {
+     "title": "Corona Extra - Chedraui",
+     "url": "https://www.chedraui.com.mx/corona-extra"
+    },
+    {
+     "title": "Cerveza Corona Extra 710 ml | Walmart en línea",
+     "url": "https://www.walmart.com.mx/ip/cerveza-corona-extra-710-ml/00750106419927"
+    },
+    {
+     "title": "Cerveza Corona Extra 710 ml - Bodega Aurrera",
+     "url": "https://www.bodegaaurrera.com.mx/ip/cerveza-corona-extra-710-ml/00750106419927"
+    },
+    {
+     "title": "Cerveza Corona Extra 24 Latas de 330 ml c/u a precio de socio | Sam's ...",
+     "url": "https://www.sams.com.mx/ip/cerveza-corona-extra-24-latas-de-330-ml-c-u/981036165"
+    },
+    {
+     "title": "Cerveza Corona Extra 12 Pack 355 ml Lata - Soriana",
+     "url": "https://www.soriana.com/cerveza-corona-extra-12-pack-355-ml-lata/11060645.html"
+    },
+    {
+     "title": "Cerveza Corona Extral 4 Pack de 473 ml Latón | Soriana",
+     "url": "https://www.soriana.com/cerveza-clara-corona-extra-4-pack-latas-473-ml/11274017.html"
+    },
+    {
+     "title": "Cerveza clara Corona Extra 12 botellas de 355 ml c/u",
+     "url": "https://www.walmart.com.mx/ip/cerveza-clara-corona-extra-12-botellas-de-355-ml-c-u/00750106410132"
+    },
+    {
+     "title": "Cerveza Corona Extra Mega Botella 1.2L - Chedraui",
+     "url": "https://www.chedraui.com.mx/Cerveza-Corona-Extra-Mega-Botella-12L-3515704/p"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:08:19.816Z"
+  },
+  "modelo especial|cancun": {
+   "beer": "Modelo Especial",
+   "city": "Cancun, Mexico",
+   "summary": "No specific prices for Modelo Especial were found in the online search results, though the beer is widely available in major supermarkets across Mexico like Soriana, Chedraui, Bodega Aurrera, Walmart, and Sam's Club in various pack sizes. Evidence for pricing in or near Cancun is currently thin as price figures are omitted from the listings.",
+   "currency": "MXN",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various packs"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked in major Mexican supermarkets and online stores.",
+   "confidence": "low",
+   "cc": "MX",
+   "sources": [
+    {
+     "title": "Cerveza Clara Modelo Especial 6 Pack Latas 355 ml - Soriana",
+     "url": "https://www.soriana.com/cerveza-clara-modelo-especial-6-pack-latas-355-ml/1336734.html"
+    },
+    {
+     "title": "Modelo Especial cervezas - Chedraui",
+     "url": "https://www.chedraui.com.mx/modelo-especial"
+    },
+    {
+     "title": "Cerveza Modelo Especial 24 pack 210 ml c/u - Bodega Aurrera",
+     "url": "https://www.bodegaaurrera.com.mx/ip/cerveza-modelo-especial-24-pack-210-ml-c-u/00750305271375"
+    },
+    {
+     "title": "Cerveza Modelo Especial 24 pack 210 ml c/u | Walmart en línea",
+     "url": "https://www.walmart.com.mx/ip/cerveza-modelo-especial-24-pack-210-ml-c-u/00750305271375"
+    },
+    {
+     "title": "Modelo Especial | Walmart MX",
+     "url": "https://www.walmart.com.mx/c/kp/modelo-especial"
+    },
+    {
+     "title": "Cerveza Clara Modelo Especial Lata 710 ml - Soriana",
+     "url": "https://www.soriana.com/cerveza-clara-modelo-especial-lata-710-ml/11589514.html"
+    },
+    {
+     "title": "Cerveza Modelo Especial Lata 330 ML Pack de 24 Modelo",
+     "url": "https://www.bodegaaurrera.com.mx/ip/cervezas/cerveza-modelo-especial-lata-330-ml-pack-de-24-modelo/00060277223608"
+    },
+    {
+     "title": "Cerveza Modelo Especial 24 Latas de 330 ml a precio de socio | Sam's ...",
+     "url": "https://www.sams.com.mx/ip/cerveza-modelo-especial-24-latas-de-330-ml/981036684"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:08:41.351Z"
+  },
+  "pacifico clara|cancun": {
+   "beer": "Pacifico Clara",
+   "city": "Cancun, Mexico",
+   "summary": "Pacifico Clara is widely available in major supermarkets across Mexico like Soriana and Chedraui, though specific local pub prices were not found in the results. In shops, a 473 ml can costs around 26.90 MXN. Evidence for pub prices is currently missing.",
+   "currency": "MXN",
+   "shop": {
+    "low": 26.9,
+    "high": 26.9,
+    "size": "473 ml can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Soriana",
+     "kind": "shop",
+     "price": 26.9,
+     "size": "473 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets and online stores in Mexico such as Soriana, Chedraui, Walmart, Bodega Aurrera, and Sam's Club.",
+   "confidence": "medium",
+   "cc": "MX",
+   "sources": [
+    {
+     "title": "Cerveza Pacifico Clara 473 ml - Soriana",
+     "url": "https://www.soriana.com/cerveza-pacifico-clara-473-ml/11854762.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:08:58.413Z"
+  },
+  "dos equis lager especial|cancun": {
+   "beer": "Dos Equis Lager Especial",
+   "city": "Cancun, Mexico",
+   "summary": "No recent pub or bar prices were found online for Dos Equis Lager Especial. In shops, individual 355 ml bottles are listed around 22 MXN, while multipacks and larger formats are widely stocked across major national supermarkets like Walmart, Soriana, and Bodega Aurrera.",
+   "currency": "MXN",
+   "shop": {
+    "low": 22,
+    "high": 22,
+    "size": "355 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "La Charcu",
+     "kind": "shop",
+     "price": 22,
+     "size": "355 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely available in major Mexican supermarkets and online delivery shops.",
+   "confidence": "medium",
+   "cc": "MX",
+   "sources": [
+    {
+     "title": "Cerveza Dos Equis Lager Especial 355 Ml - La Charcu",
+     "url": "https://lacharcu.com.mx/product/cerveza-dos-equis-lager-especial-355-ml/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:09:21.036Z"
+  },
+  "presidente|punta cana": {
+   "beer": "Presidente",
+   "city": "Punta Cana, Dominican Republic",
+   "summary": "Presidente beer is widely available in major supermarkets across the Dominican Republic, with 12 oz bottles priced around RD$102 to RD$119.95 and 8 oz bottles around RD$69.95 to RD$79.95 at Supermercados Nacional and Jumbo. Larger formats like a 1-litre Jumbo bottle start around RD$199, and full cases (24 units of 650 ml) start from RD$3,700. No pub or bar prices were found in the current online results, and the available price evidence is based entirely on national supermarket listings.",
+   "currency": "DOP",
+   "shop": {
+    "low": 69.95,
+    "high": 3700,
+    "size": "8 oz bottle up to 24-pack of 650 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Supermercados Nacional",
+     "kind": "shop",
+     "price": 69.95,
+     "size": "8 Onz",
+     "when": "listing"
+    },
+    {
+     "place": "SupermercadosRD",
+     "kind": "shop",
+     "price": 199,
+     "size": "1 l",
+     "when": "listing"
+    },
+    {
+     "place": "Jumbo",
+     "kind": "shop",
+     "price": 102,
+     "size": "Botella 12 Onz",
+     "when": "listing"
+    },
+    {
+     "place": "Supermercados Nacional",
+     "kind": "shop",
+     "price": 114.95,
+     "size": "Lata 16 Onz",
+     "when": "listing"
+    },
+    {
+     "place": "SupermercadosRD",
+     "kind": "shop",
+     "price": 3700,
+     "size": "Caja 24 x 650 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Presidente is commonly found in national supermarkets and online grocery delivery services throughout the Dominican Republic.",
+   "confidence": "high",
+   "cc": "DO",
+   "sources": [
+    {
+     "title": "Cervezas - Cervezas, Vinos y Licores - Supermercados Nacional",
+     "url": "https://supermercadosnacional.com/cervezas-vinos-y-licores/cervezas"
+    },
+    {
+     "title": "Presidente Caja de Cerveza Regular Tipo Pilsener 24 Unidades",
+     "url": "https://supermercadosrd.com/productos/presidente-caja-de-cerveza-regular-tipo-pilsener-24-unidades/26164"
+    },
+    {
+     "title": "Cerveza Presidente Jumbo Regular 1 l - Precio en RD | SupermercadosRD",
+     "url": "https://supermercadosrd.com/productos/cerveza-presidente-jumbo-regular/25510"
+    },
+    {
+     "title": "Cervezas - Cervezas, Vinos y Licores - Supermercado - Jumbo",
+     "url": "https://jumbo.com.do/supermercado/cervezas-vinos-y-licores/cervezas"
+    },
+    {
+     "title": "Cervezas Lights - Cervezas - Cervezas, Vinos y Licores",
+     "url": "https://supermercadosnacional.com/cervezas-vinos-y-licores/cervezas/cervezas-lights"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:10:03.680Z"
+  },
+  "corona extra|punta cana": {
+   "beer": "Corona Extra",
+   "city": "Punta Cana, Dominican Republic",
+   "summary": "Corona Extra is available in Dominican Republic supermarkets starting from around RD$129 for a 355 ml bottle and RD$725 for a 6-pack of 330 ml bottles, with evidence sourced from online supermarket price aggregators. No pub or bar prices were found in the results. The available pricing data is thin and limited to online listings.",
+   "currency": "DOP",
+   "shop": {
+    "low": 129,
+    "high": 725,
+    "size": "355 ml bottle / 6 x 330 ml pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "SupermercadosRD",
+     "kind": "shop",
+     "price": 725,
+     "size": "6 x 330 ml",
+     "when": "listing"
+    },
+    {
+     "place": "SupermercadosRD",
+     "kind": "shop",
+     "price": 129,
+     "size": "355 ml bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in Dominican Republic supermarkets.",
+   "confidence": "medium",
+   "cc": "DO",
+   "sources": [
+    {
+     "title": "Corona Extra Cerveza 6 Unidades 330 ML 6 × 330 ml - Precio en RD ...",
+     "url": "https://supermercadosrd.com/productos/corona-extra-cerveza-6-unidades-330-ml/57234"
+    },
+    {
+     "title": "Cerveza Corona Extra Botella 355 ml - Precio en RD | SupermercadosRD",
+     "url": "https://supermercadosrd.com/productos/cerveza-corona-extra-botella/25275"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:10:20.875Z"
+  },
+  "singha|bangkok": {
+   "beer": "Singha",
+   "city": "Bangkok, Thailand",
+   "summary": "No specific prices for Singha beer were found in the provided results, though it is widely stocked across major Thai retailers like Makro, Big C, Tops, and Lotus's. Evidence for exact shop and pub pricing is thin as no figures are listed.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "320 ml can or 620 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint, 0.5 l"
+   },
+   "examples": [],
+   "availability": "Commonly available in major Thai supermarkets and online grocery platforms like Makro, Big C, Tops, and Lotus's.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "SINGHA Beer Can 320 ml x 24 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/223275-391385227122498"
+    },
+    {
+     "title": "SINGHA Beer 620 ml x 12 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/800080-231285855718258"
+    },
+    {
+     "title": "Big C Online | สั่งง่าย ส่งไว ส่งฟรี",
+     "url": "https://www.bigc.co.th/shop/singha"
+    },
+    {
+     "title": "Singha | สั่งเลย สั่งง่าย ส่งไว ครบตรงใจคุณ",
+     "url": "https://www.bigc.co.th/group/singha-20230309"
+    },
+    {
+     "title": "ซื้อ สิงห์เบียร์ขวดใหญ่ 620ซีซี แพค 12 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/singha-beer-620cc-pack-12-8850999111018"
+    },
+    {
+     "title": "Singha Online — ช้อปเครื่องดื่มและสินค้าจากสิงห์",
+     "url": "https://singhaonline.com/"
+    },
+    {
+     "title": "ซื้อสินค้า singha | Lotus's online โลตัส ออนไลน์",
+     "url": "https://www.lotuss.com/th/brand/singha"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:10:37.710Z"
+  },
+  "chang classic|bangkok": {
+   "beer": "Chang Classic",
+   "city": "Bangkok, Thailand",
+   "summary": "No recent individual bottle or pub prices were found online yet, but Chang Classic is commonly available in multi-packs from major Thai online grocers and delivery services like Makro PRO, Tops Online, and Wishbeer. Evidence for exact pricing is thin as specific numerical prices were omitted in the listings.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "320 ml x 24 bottles or 620 ml x 12/15 bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked at major online supermarkets and delivery services across Bangkok and Thailand.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "เบียร์ Chang Classic (320 มล. x 24 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/chang-classic-beer-320ml-x-24-bottles/"
+    },
+    {
+     "title": "เบียร์ Chang Large Bottle 12x620ml ส่งถึงบ้านโดย Wishbeer",
+     "url": "https://wishbeer.com/th/products/chang-24x320ml-65"
+    },
+    {
+     "title": "CHANG Beer Classic 620 ml x 15 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/825244-832790422873237"
+    },
+    {
+     "title": "CHANG Beer Classic 320 ml x 24 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/330603-490220759173765"
+    },
+    {
+     "title": "Buy Chang Classic Beer Bottle 620ml. Pack 12 Online | TOPS ONLINE",
+     "url": "https://www.tops.co.th/en/chang-classic-beer-bottle-620ml-pack-12-8851993616059"
+    },
+    {
+     "title": "เบียร์ Chang Classic ขวดใหญ่ (620 มล. x 12 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/chang-classic-large-beer-bottle-620ml-x-12-bottles/"
+    },
+    {
+     "title": "ซื้อ ช้างคลาสสิกเบียร์ขวด 320มล. แพค 24 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/chang-classic-beer-bottle-320ml-pack-24-8851993613102"
+    },
+    {
+     "title": "ช้อป Chang Beer Bottle 620ml ออนไลน์ในราคาที่ดีกว่า | Lazada Thailand",
+     "url": "https://www.lazada.co.th/tag/chang-beer-bottle-620ml/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:10:54.909Z"
+  },
+  "leo|bangkok": {
+   "beer": "Leo",
+   "city": "Bangkok, Thailand",
+   "summary": "No recent individual unit prices for Leo beer were found online in the search results, as only multi-pack and case listings appear. It is commonly stocked through major online delivery platforms and supermarkets like Villa Market, Tops, and Makro Pro. Evidence of exact pricing is thin as no figures are listed.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various packs (e.g. 620 ml x 12)"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Leo beer is widely available for home delivery and in supermarkets across Bangkok.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "Big C Online | สั่งง่าย ส่งไว ส่งฟรี",
+     "url": "https://www.bigc.co.th/search?q=leo%20beer"
+    },
+    {
+     "title": "เบียร์ Leo Large Bottle 12x620ml ส่งถึงบ้านโดย Wishbeer",
+     "url": "https://wishbeer.com/th/products/leo-24x330ml-6"
+    },
+    {
+     "title": "ซื้อ ลีโอเบียร์ขวดใหญ่ 620ซีซี แพค 12 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/leo-beer-bottle-620cc-pack-12-8850999141015"
+    },
+    {
+     "title": "Leo Beer Bottle 12 x 620ml | Villa Market",
+     "url": "https://shop.villamarket.com/product/45736"
+    },
+    {
+     "title": "LEO Beer 620 ml x 12 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/114978-450616511471051"
+    },
+    {
+     "title": "Buy Leo Beer Bottle 620cc. Pack 12 Online | TOPS ONLINE",
+     "url": "https://www.tops.co.th/en/leo-beer-bottle-620cc-pack-12-8850999141015"
+    },
+    {
+     "title": "Leo Beer Can 490ml | Villa Market",
+     "url": "https://shop.villamarket.com/product/215652"
+    },
+    {
+     "title": "เบียร์ Leo Lager (330 มล. x 24 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/leo-lager-beer-330ml-x-24-bottles/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:11:12.035Z"
+  },
+  "heineken|bangkok": {
+   "beer": "Heineken",
+   "city": "Bangkok, Thailand",
+   "summary": "No recent standard Heineken beer prices or pub prices were found in the online search results, as available listings only mention non-alcoholic Heineken 0.0 or packs without explicit individual pricing. Evidence for regular Heineken pricing in shops and pubs is currently thin.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Heineken products are commonly stocked in major supermarkets and convenience stores across Thailand.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "ไฮเนเก้น 0.0 เครื่องดื่มมอลต์ไม่มีแอลกอฮฮล์ แบบกระป๋อง 330 มล.",
+     "url": "https://gourmetmarketthailand.com/th/heineken_00_nonalcoholic_malt_beverage_can_330_ml_8888017300809"
+    },
+    {
+     "title": "ไฮเนเก้น 0.0 เครื่องดื่มมอลต์ไม่มีแอลกอฮฮล์ แบบขวด 330 มล. แพ็ค 24",
+     "url": "https://www.bigc.co.th/product/heineken-0-0-non-alcoholic-malt-beverage-bottle-330-ml-pack-24.83837"
+    },
+    {
+     "title": "ไฮเนเก้น 0.0 เครื่องดื่มมอลต์ไม่มีแอลกอฮอล์ 330 มล. แพ็ค 6",
+     "url": "https://www.bigc.co.th/product/heineken-0-0-non-alcoholic-malt-beverage-can-330-ml-pack-6.83839"
+    },
+    {
+     "title": "ซื้อ ไฮเนเก้นเบียร์ขวด 620มล. แพค12 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/heineken-beer-bottel-620ml-pack-12-8850571920120"
+    },
+    {
+     "title": "Buy Heineken Beer Bottle 620ml. Pack 3 Online | TOPS ONLINE",
+     "url": "https://www.tops.co.th/en/heineken-beer-bottle-620ml-pack-3-8850571606406"
+    },
+    {
+     "title": "ช้อป เบียร์ Heineken ราคาสุดคุ้ม พร้อมโปรฯ | Lazada Thailand",
+     "url": "https://www.lazada.co.th/tag/%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C-heineken/"
+    },
+    {
+     "title": "ขวดเบียร์ heineken และกระป๋อง/เบียร์เบียร์ heineken 330ml x 24ขวดราคาถูก",
+     "url": "https://thai.alibaba.com/product-detail/Heineken-Beer-Bottle-and-Cans-Heineken-11000007658519.html"
+    },
+    {
+     "title": "เบียร์ heineken ถูกที่สุด พร้อมโปรโมชั่น ธ.ค. 2026 | BigGoเช็คราคาง่ายๆ",
+     "url": "https://biggo.co.th/s/%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B9%8C%20heineken/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:11:31.493Z"
+  },
+  "singha|phuket": {
+   "beer": "Singha",
+   "city": "Phuket, Thailand",
+   "summary": "No specific Singha beer prices or pub menus were found in the search results, though national retailers like Makro PRO and Tops Online list multi-packs. Evidence regarding exact local pricing in Phuket is thin.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Available online via major Thai supermarkets and the official Singha online store.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "SINGHA Beer Can 320 ml x 24 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/223275-391385227122498"
+    },
+    {
+     "title": "SINGHA Beer 620 ml x 12 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/800080-231285855718258"
+    },
+    {
+     "title": "Singha Reserve Special Edition Beer Can 490ml. Pack 12",
+     "url": "https://www.tops.co.th/en/singha-reserve-special-edition-beer-can-490ml-pack-12-8850999016573"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:11:48.170Z"
+  },
+  "chang classic|phuket": {
+   "beer": "Chang Classic",
+   "city": "Phuket, Thailand",
+   "summary": "No recent prices found online yet for Chang Classic in or near Phuket, as the search results only mention national online listings and international stores without specific pricing data. Evidence of local Phuket pricing is thin, though the beer is commonly available nationally through online supermarkets like Tops and Makro Pro.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "320 ml or 620 ml bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked online and in major Thai supermarkets and convenience stores.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "เบียร์ Chang Classic (320 มล. x 24 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/chang-classic-beer-320ml-x-24-bottles/"
+    },
+    {
+     "title": "เบียร์ Chang Large Bottle 12x620ml ส่งถึงบ้านโดย Wishbeer",
+     "url": "https://wishbeer.com/th/products/chang-24x320ml-65"
+    },
+    {
+     "title": "CHANG Beer Classic 620 ml x 15 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/825244-832790422873237"
+    },
+    {
+     "title": "ซื้อ ช้างคลาสสิกเบียร์ขวด 320มล. แพค 24 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/chang-classic-beer-bottle-320ml-pack-24-8851993613102"
+    },
+    {
+     "title": "เบียร์ Chang Classic ขวดใหญ่ (620 มล. x 12 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/chang-classic-large-beer-bottle-620ml-x-12-bottles/"
+    },
+    {
+     "title": "Buy Chang Classic Beer Bottle 620ml. Pack 12 Online | TOPS ONLINE",
+     "url": "https://www.tops.co.th/en/chang-classic-beer-bottle-620ml-pack-12-8851993616059"
+    },
+    {
+     "title": "ช้อป Chang Beer Bottle 620ml ออนไลน์ในราคาที่ดีกว่า | Lazada Thailand",
+     "url": "https://www.lazada.co.th/tag/chang-beer-bottle-620ml/"
+    },
+    {
+     "title": "Chang Classic - Buy Online | GotoLiquorStore",
+     "url": "https://www.gotoliquorstore.com/p/chang-classic/13692"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:12:08.604Z"
+  },
+  "leo|phuket": {
+   "beer": "Leo",
+   "city": "Phuket, Thailand",
+   "summary": "No recent specific prices for Leo beer were found in the online search results for shops or pubs in or near Phuket, though it is widely stocked online through major Thai supermarkets and delivery services like Tops, Villa Market, Makro, and Wishbeer.",
+   "currency": "THB",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "620 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint, 0.5 l"
+   },
+   "examples": [],
+   "availability": "Leo beer is commonly available across major Thai supermarkets and online beverage delivery platforms.",
+   "confidence": "low",
+   "cc": "TH",
+   "sources": [
+    {
+     "title": "Big C Online | สั่งง่าย ส่งไว ส่งฟรี",
+     "url": "https://www.bigc.co.th/search?q=leo%20beer"
+    },
+    {
+     "title": "เบียร์ Leo Large Bottle 12x620ml ส่งถึงบ้านโดย Wishbeer",
+     "url": "https://wishbeer.com/th/products/leo-24x330ml-6"
+    },
+    {
+     "title": "ซื้อ ลีโอเบียร์ขวดใหญ่ 620ซีซี แพค 12 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/leo-beer-bottle-620cc-pack-12-8850999141015"
+    },
+    {
+     "title": "Leo Beer Bottle 12 x 620ml | Villa Market",
+     "url": "https://shop.villamarket.com/product/45736"
+    },
+    {
+     "title": "LEO Beer 620 ml x 12 | Makro PRO",
+     "url": "https://www.makro.pro/en/p/114978-450616511471051"
+    },
+    {
+     "title": "Leo Beer Can 490ml | Villa Market",
+     "url": "https://shop.villamarket.com/product/215652"
+    },
+    {
+     "title": "ซื้อ ลีโอเบียร์ขวดใหญ่ 620มล. แพค 3 ออนไลน์ | Tops Online",
+     "url": "https://www.tops.co.th/th/leo-beer-bottle-620ml-pack-3-8850999002422"
+    },
+    {
+     "title": "เบียร์ Leo Lager (330 มล. x 24 ขวด) - Omori Mart",
+     "url": "https://omorimart.com/th/product/leo-lager-beer-330ml-x-24-bottles/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:12:25.243Z"
+  },
+  "bintang pilsener|bali": {
+   "beer": "Bintang Pilsener",
+   "city": "Bali, Indonesia",
+   "summary": "In Bali supermarkets, a small bottle of Bintang Pilsener typically costs between IDR 18,000 and IDR 25,000. In bars and pubs, prices range from IDR 20,000 on the lower end to between IDR 40,000 and IDR 70,000 more realistically. It is commonly found stocked in local supermarkets and served in bars across Bali.",
+   "currency": "IDR",
+   "shop": {
+    "low": 18000,
+    "high": 25000,
+    "size": "small bottle"
+   },
+   "pub": {
+    "low": 20000,
+    "high": 70000,
+    "size": "small bottle / drink"
+   },
+   "examples": [
+    {
+     "place": "Bali Supermarket",
+     "kind": "shop",
+     "price": 18000,
+     "size": "small bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Bali Bar",
+     "kind": "bar",
+     "price": 40000,
+     "size": "small bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in supermarkets and poured in bars throughout Bali.",
+   "confidence": "medium",
+   "cc": "ID",
+   "sources": [
+    {
+     "title": "How Much Is A Beer In Bali? The Actual Price Of Bintang",
+     "url": "https://guideyourtravel.com/beer-price-bali/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:12:42.276Z"
+  },
+  "heineken|bali": {
+   "beer": "Heineken",
+   "city": "Bali, Indonesia",
+   "summary": "No recent prices found online yet for Heineken in Bali, Indonesia, as the available search results only contain UK supermarket listings. Therefore, no local shop or pub prices can be provided at this time.",
+   "currency": "IDR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No information available from the provided results.",
+   "confidence": "low",
+   "cc": "ID",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:12:58.991Z"
+  },
+  "asahi super dry|tokyo": {
+   "beer": "Asahi Super Dry",
+   "city": "Tokyo, Japan",
+   "summary": "No recent pub prices found online yet. Asahi Super Dry is widely available in Japanese supermarkets and online shops, with typical prices ranging from ¥140 for a single 350ml can up to ¥6,500 for a 24-pack case.",
+   "currency": "JPY",
+   "shop": {
+    "low": 140,
+    "high": 6500,
+    "size": "350ml can to 350ml/500ml case (24 cans)"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": ""
+   },
+   "examples": [
+    {
+     "place": "Beer Shumi Zukan",
+     "kind": "shop",
+     "price": 140,
+     "size": "350ml can",
+     "when": "2026-07"
+    }
+   ],
+   "availability": "Commonly stocked in supermarkets and online shops across Japan.",
+   "confidence": "medium",
+   "cc": "JP",
+   "sources": [
+    {
+     "title": "アサヒスーパードライの味わい・評価と価格帯｜ビール図鑑",
+     "url": "https://beer.shumi-zukan.com/items/asahi-super-dry"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:13:16.112Z"
+  },
+  "kirin ichiban|tokyo": {
+   "beer": "Kirin Ichiban",
+   "city": "Tokyo, Japan",
+   "summary": "No recent prices found online yet.",
+   "currency": "JPY",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No availability data found in Tokyo from the results.",
+   "confidence": "low",
+   "cc": "JP",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T22:13:36.469Z"
   }
  }
 }

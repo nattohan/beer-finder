@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:54:00.590Z",
+ "updated": "2026-12-18T18:06:26.038Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -8946,6 +8946,1135 @@
    "sources": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T09:53:53.585Z"
+  },
+  "efes malt|antalya": {
+   "beer": "Efes Malt",
+   "city": "Antalya, Türkiye",
+   "summary": "Efes Malt typically costs around 123 TL to 125 TL for a 50 cl bottle in markets and shops across Türkiye. No specific pub prices or Antalya-only venue listings were found in the available data. Evidence for retail prices is solid, but pub pricing is thin.",
+   "currency": "TRY",
+   "shop": {
+    "low": 123,
+    "high": 125,
+    "size": "50 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "National supermarkets and off-licences",
+     "kind": "shop",
+     "price": 123,
+     "size": "50 cl depozitolu şişe",
+     "when": "2026-10-12"
+    },
+    {
+     "place": "National supermarkets and off-licences",
+     "kind": "shop",
+     "price": 125,
+     "size": "50 cl",
+     "when": "2026-10-12"
+    }
+   ],
+   "availability": "Commonly stocked in nationwide supermarkets, convenience stores, and off-licences (tekel bayii) throughout Türkiye.",
+   "confidence": "medium",
+   "cc": "TR",
+   "sources": [
+    {
+     "title": "Efes Malt Fiyatları 2026: Güncel Bira Listesi — tekelfiyatları.com",
+     "url": "https://tekelfiyatlari.com/marka/efes-malt"
+    },
+    {
+     "title": "Efes Bira Fiyatı 2026: Efes Pilsen ve Efes Malt Kaç TL?",
+     "url": "https://www.sahinsezgin.com/efes-bira-fiyatlari/"
+    },
+    {
+     "title": "Bira Fiyatları 2026 (Aralık): Markette ₺125, Barda ₺260 | Vahada",
+     "url": "https://getvahada.com/bira-fiyatlari"
+    },
+    {
+     "title": "Efes Malt Fiyatı 2026: 50 cl şişe 123 TL — alkolfiyatları.net",
+     "url": "https://alkolfiyatlari.net/bira/efes-malt"
+    },
+    {
+     "title": "Efes Malt Fiyatı 2026: 123 TL — Zam Geçmişi — tekelfiyatları.com",
+     "url": "https://tekelfiyatlari.com/urun/efes-malt-50-cl-depozitolu-sise"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:49:12.275Z"
+  },
+  "bomonti filtresiz|antalya": {
+   "beer": "Bomonti Filtresiz",
+   "city": "Antalya, Türkiye",
+   "summary": "No specific Antalya venue prices were found, but current 2026 listings show Bomonti Filtresiz 50 cl priced around 130 TRY in markets like Metro. Pub prices are not detailed in the sources, and evidence for local bar pricing is thin.",
+   "currency": "TRY",
+   "shop": {
+    "low": 130,
+    "high": 130,
+    "size": "50 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Metro Market",
+     "kind": "shop",
+     "price": 130,
+     "size": "50 cl",
+     "when": "2026"
+    }
+   ],
+   "availability": "Found in major supermarkets and grocery delivery services across Türkiye.",
+   "confidence": "medium",
+   "cc": "TR",
+   "sources": [
+    {
+     "title": "Metro Bira Fiyatları 2026: Güncel Market Listesi",
+     "url": "https://www.habergazetesi.com.tr/metro-bira-fiyatlari"
+    },
+    {
+     "title": "Karekod Blog | Güncel bira fiyatları 2026 listesi yayımlandı! Yeni ...",
+     "url": "https://www.instagram.com/p/DaurrdUGoOw/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:49:29.379Z"
+  },
+  "carlsberg danish pilsner|copenhagen": {
+   "beer": "Carlsberg Danish Pilsner",
+   "city": "Copenhagen, Denmark",
+   "summary": "Carlsberg Danish Pilsner is available in Danish supermarkets such as Spar and BilkaToGo, with individual cans found from around 10.00 kr and larger packs or quantities available from 89.99 kr to 109.00 kr. Pub prices are not detailed in the available listings. Evidence for specific standard sizes is thin as search results refer to mixed or bulk quantities.",
+   "currency": "DKK",
+   "shop": {
+    "low": 10,
+    "high": 109,
+    "size": "mixed pack sizes and units"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 10,
+     "size": "unit",
+     "when": "listing"
+    },
+    {
+     "place": "Prej / exportvare",
+     "kind": "shop",
+     "price": 89.99,
+     "size": "7,9 L",
+     "when": "listing"
+    },
+    {
+     "place": "BilkaToGo",
+     "kind": "shop",
+     "price": 109,
+     "size": "9,9 L",
+     "when": "listing"
+    }
+   ],
+   "availability": "Stocked in national supermarkets across Denmark including Spar and BilkaToGo.",
+   "confidence": "medium",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Carlsberg Pilsner - pris fra 10,00 kr i 1 butik | Goma",
+     "url": "https://goma.gg/varer/carlsberg-pilsner-77932"
+    },
+    {
+     "title": "Carlsberg Pilsner — Pris & Sammenligning — Prej",
+     "url": "https://prej.dk/produkt/carlsberg-pilsner-125869"
+    },
+    {
+     "title": "Carlsberg Pilsner 9,9 L — pris fra 109,00 kr i 1 butik | Prej",
+     "url": "https://prej.dk/produkt/carlsberg-pilsner-14299"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:49:50.471Z"
+  },
+  "carlsberg danish pilsner|københavn": {
+   "beer": "Carlsberg Danish Pilsner",
+   "city": "Copenhagen, Denmark",
+   "summary": "Carlsberg Danish Pilsner is available in Danish supermarkets such as Spar and BilkaToGo, with individual cans found from around 10.00 kr and larger packs or quantities available from 89.99 kr to 109.00 kr. Pub prices are not detailed in the available listings. Evidence for specific standard sizes is thin as search results refer to mixed or bulk quantities.",
+   "currency": "DKK",
+   "shop": {
+    "low": 10,
+    "high": 109,
+    "size": "mixed pack sizes and units"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 10,
+     "size": "unit",
+     "when": "listing"
+    },
+    {
+     "place": "Prej / exportvare",
+     "kind": "shop",
+     "price": 89.99,
+     "size": "7,9 L",
+     "when": "listing"
+    },
+    {
+     "place": "BilkaToGo",
+     "kind": "shop",
+     "price": 109,
+     "size": "9,9 L",
+     "when": "listing"
+    }
+   ],
+   "availability": "Stocked in national supermarkets across Denmark including Spar and BilkaToGo.",
+   "confidence": "medium",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Carlsberg Pilsner - pris fra 10,00 kr i 1 butik | Goma",
+     "url": "https://goma.gg/varer/carlsberg-pilsner-77932"
+    },
+    {
+     "title": "Carlsberg Pilsner — Pris & Sammenligning — Prej",
+     "url": "https://prej.dk/produkt/carlsberg-pilsner-125869"
+    },
+    {
+     "title": "Carlsberg Pilsner 9,9 L — pris fra 109,00 kr i 1 butik | Prej",
+     "url": "https://prej.dk/produkt/carlsberg-pilsner-14299"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:49:50.471Z"
+  },
+  "tuborg grøn|copenhagen": {
+   "beer": "Tuborg Grøn",
+   "city": "Copenhagen, Denmark",
+   "summary": "Tuborg Grøn is widely available in Danish supermarkets like Rema 1000 and Min Købmand, with shop prices ranging from 3.50 kr to 8.95 kr for a 330 ml size. No pub or bar prices were found in the current listings. Evidence for shop prices is clear, while bar pricing is missing.",
+   "currency": "DKK",
+   "shop": {
+    "low": 3.5,
+    "high": 8.95,
+    "size": "330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Rema 1000",
+     "kind": "shop",
+     "price": 3.5,
+     "size": "330 ml",
+     "when": "listing"
+    },
+    {
+     "place": "Min Købmand",
+     "kind": "shop",
+     "price": 8.95,
+     "size": "330 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in Danish supermarkets and convenience stores across the country.",
+   "confidence": "high",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Grøn Tuborg tilbud - 15 priser fra 3,50 kr | Sparekurven",
+     "url": "https://sparekurven.dk/tilbud/groen-tuborg"
+    },
+    {
+     "title": "Grøn tuborg 4,6% 4 Pk. 2 l — pris hos Rema 1000 | RadarSuper",
+     "url": "https://radarsuper.com/dk/rema-1000/p/groen-tuborg-4-6-4-stk-2-liter-4-pk-2l-rema-1000-dk"
+    },
+    {
+     "title": "Tuborg Grøn Tuborg Pilsner 330 ml — pris fra 3,50 kr i 6 butikker | Prej",
+     "url": "https://prej.dk/produkt/tuborg-groen-tuborg-pilsner-305"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:50:09.638Z"
+  },
+  "tuborg grøn|københavn": {
+   "beer": "Tuborg Grøn",
+   "city": "Copenhagen, Denmark",
+   "summary": "Tuborg Grøn is widely available in Danish supermarkets like Rema 1000 and Min Købmand, with shop prices ranging from 3.50 kr to 8.95 kr for a 330 ml size. No pub or bar prices were found in the current listings. Evidence for shop prices is clear, while bar pricing is missing.",
+   "currency": "DKK",
+   "shop": {
+    "low": 3.5,
+    "high": 8.95,
+    "size": "330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Rema 1000",
+     "kind": "shop",
+     "price": 3.5,
+     "size": "330 ml",
+     "when": "listing"
+    },
+    {
+     "place": "Min Købmand",
+     "kind": "shop",
+     "price": 8.95,
+     "size": "330 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in Danish supermarkets and convenience stores across the country.",
+   "confidence": "high",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Grøn Tuborg tilbud - 15 priser fra 3,50 kr | Sparekurven",
+     "url": "https://sparekurven.dk/tilbud/groen-tuborg"
+    },
+    {
+     "title": "Grøn tuborg 4,6% 4 Pk. 2 l — pris hos Rema 1000 | RadarSuper",
+     "url": "https://radarsuper.com/dk/rema-1000/p/groen-tuborg-4-6-4-stk-2-liter-4-pk-2l-rema-1000-dk"
+    },
+    {
+     "title": "Tuborg Grøn Tuborg Pilsner 330 ml — pris fra 3,50 kr i 6 butikker | Prej",
+     "url": "https://prej.dk/produkt/tuborg-groen-tuborg-pilsner-305"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:50:09.638Z"
+  },
+  "mikkeller visions lager|copenhagen": {
+   "beer": "Mikkeller Visions Lager",
+   "city": "Copenhagen, Denmark",
+   "summary": "Mikkeller Visions Lager is available online from the Mikkeller Webshop for 35 kr. Pub prices and additional shop prices are not mentioned in the current listings, so evidence is quite thin.",
+   "currency": "DKK",
+   "shop": {
+    "low": 35,
+    "high": 35,
+    "size": "not specified"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Mikkeller Webshop",
+     "kind": "shop",
+     "price": 35,
+     "size": "not specified",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available online via the Mikkeller Webshop.",
+   "confidence": "low",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Visions Lager - Mikkeller @ Mikkeller Webshop | Beerizer",
+     "url": "https://beerizer.com/shop/mikkeller/visions-lager--114521"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:50:50.061Z"
+  },
+  "mikkeller visions lager|københavn": {
+   "beer": "Mikkeller Visions Lager",
+   "city": "Copenhagen, Denmark",
+   "summary": "Mikkeller Visions Lager is available online from the Mikkeller Webshop for 35 kr. Pub prices and additional shop prices are not mentioned in the current listings, so evidence is quite thin.",
+   "currency": "DKK",
+   "shop": {
+    "low": 35,
+    "high": 35,
+    "size": "not specified"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Mikkeller Webshop",
+     "kind": "shop",
+     "price": 35,
+     "size": "not specified",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available online via the Mikkeller Webshop.",
+   "confidence": "low",
+   "cc": "DK",
+   "sources": [
+    {
+     "title": "Visions Lager - Mikkeller @ Mikkeller Webshop | Beerizer",
+     "url": "https://beerizer.com/shop/mikkeller/visions-lager--114521"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:50:50.061Z"
+  },
+  "mariestads export|stockholm": {
+   "beer": "Mariestads Export",
+   "city": "Stockholm, Sweden",
+   "summary": "Mariestads Export is typically available at Systembolaget and through online beverage suppliers. Prices found online range from about 14.50 kr to 17.50 kr for a 33 cl or 50 cl format depending on the source. Pub prices were not mentioned in the available listings.",
+   "currency": "SEK",
+   "shop": {
+    "low": 14.5,
+    "high": 17.5,
+    "size": "33 cl / 50 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Systembolaget",
+     "kind": "shop",
+     "price": 15.9,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Systembolaget",
+     "kind": "shop",
+     "price": 17.5,
+     "size": "50 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Vinodino",
+     "kind": "shop",
+     "price": 14.5,
+     "size": "330 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely available at Systembolaget shops and online beverage retailers in Sweden.",
+   "confidence": "high",
+   "cc": "SE",
+   "sources": [
+    {
+     "title": "Mariestads Export - Spendrups Bryggeri @ Systembolaget | Beerizer",
+     "url": "https://beerizer.com/shop/systembolaget/mariestads-export--1149"
+    },
+    {
+     "title": "Mariestads Export, 50 cl, 17.5 kr | Ljus lager på Vinguiden.com",
+     "url": "https://www.vinguiden.com/produkter/mariestads-export-3/"
+    },
+    {
+     "title": "Mariestads Export | Lager Dortmunder / Export",
+     "url": "https://untappdbolaget.se/beer/120003"
+    },
+    {
+     "title": "Mariestads Export - Systembolaget",
+     "url": "https://www.systembolaget.se/produkt/ol/mariestads-export-120003/"
+    },
+    {
+     "title": "Mariestads Export - ljus lager, Sverige | 14.5 kr",
+     "url": "https://vinodino.se/sortiment/mariestads-export-120315/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:51:07.230Z"
+  },
+  "norrlands guld|stockholm": {
+   "beer": "Norrlands Guld",
+   "city": "Stockholm, Sweden",
+   "summary": "Norrlands Guld is widely available at Systembolaget, with prices ranging from about 13.70 kr to 16.20 kr depending on the specific listing, plus a 1 kr deposit for bottles. No pub or bar prices were found in the current listings.",
+   "currency": "SEK",
+   "shop": {
+    "low": 13.7,
+    "high": 16.2,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Systembolaget",
+     "kind": "shop",
+     "price": 13.7,
+     "size": "33 cl bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Vinodino",
+     "kind": "shop",
+     "price": 16.2,
+     "size": "listing",
+     "when": "listing"
+    },
+    {
+     "place": "Systembolaget",
+     "kind": "shop",
+     "price": 13.9,
+     "size": "listing",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked at Systembolaget and major grocery stores in Sweden.",
+   "confidence": "medium",
+   "cc": "SE",
+   "sources": [
+    {
+     "title": "Vad kostar Norrlands guld 33 cl på Systembolaget?",
+     "url": "https://sv.phongnhaexplorer.com/fos/mat/vad-kostar-norrlands-guld-33-cl-pa-systembolaget.html"
+    },
+    {
+     "title": "Norrlands Guld Export - ljus lager, Sverige | 16.2 kr",
+     "url": "https://vinodino.se/sortiment/norrlands-guld-export-141212/"
+    },
+    {
+     "title": "Norrlands Guld Export - Spendrups Bryggeri @ Systembolaget | Beerizer",
+     "url": "https://beerizer.com/shop/systembolaget/norrlands-guld-export--1230"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:51:30.382Z"
+  },
+  "pripps bla|stockholm": {
+   "beer": "Pripps Blå",
+   "city": "Stockholm, Sweden",
+   "summary": "Standard Pripps Blå (5.0%) costs around 10.70 kr for a 33 cl can at Systembolaget, while a 6-pack of 3.5% (50 cl each) is priced at 58.95 kr at Coop. No pub or bar prices were found in the recent listings.",
+   "currency": "SEK",
+   "shop": {
+    "low": 10.7,
+    "high": 58.95,
+    "size": "33 cl can to 6 x 50 cl pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Systembolaget",
+     "kind": "shop",
+     "price": 10.7,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Coop",
+     "kind": "shop",
+     "price": 58.95,
+     "size": "6 x 50 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available at supermarkets like Coop (for 3.5% variants) and Systembolaget (for standard and stronger variants).",
+   "confidence": "high",
+   "cc": "SE",
+   "sources": [
+    {
+     "title": "Pripps Blå | Lager Pale",
+     "url": "https://untappdbolaget.se/beer/122335"
+    },
+    {
+     "title": "Öl 3.5% 6-pack - Pripps Blå - Coop",
+     "url": "https://www.coop.se/handla/varor/dryck/ol-cider-vin/ol-35/ol-35-6-pack-7310072001076/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:52:51.536Z"
+  },
+  "viking gylltur|reykjavik": {
+   "beer": "Viking Gylltur",
+   "city": "Reykjavik, Iceland",
+   "summary": "No recent prices found online yet for Viking Gylltur in shops or pubs in Reykjavik. The search results only mention general historical popularity and out-of-country listings.",
+   "currency": "ISK",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Widely available across Iceland historically, though no specific current Reykjavik shop or pub locations are provided.",
+   "confidence": "low",
+   "cc": "IS",
+   "sources": [
+    {
+     "title": "Viking Beer - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Viking_Beer"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:53:24.119Z"
+  },
+  "einstok icelandic white ale|reykjavik": {
+   "beer": "Einstök Icelandic White Ale",
+   "city": "Reykjavik, Iceland",
+   "summary": "No recent prices for Einstök Icelandic White Ale in pubs or bars in Reykjavik were found in the results. However, the state-run liquor monopoly Vínbúðin lists it at 519 ISK per unit.",
+   "currency": "ISK",
+   "shop": {
+    "low": 519,
+    "high": 519,
+    "size": "unit"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Vínbúðin",
+     "kind": "shop",
+     "price": 519,
+     "size": "unit",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available nationally at Vínbúðin stores in Iceland.",
+   "confidence": "medium",
+   "cc": "IS",
+   "sources": [
+    {
+     "title": "Stök vara - Vínbúðin - vinbudin.is",
+     "url": "https://www.vinbudin.is/english/home/products/stoek-vara.aspx/?productid=20102/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:54:05.115Z"
+  },
+  "brooklyn lager|new york": {
+   "beer": "Brooklyn Lager",
+   "city": "New York, USA",
+   "summary": "No recent prices found online yet.",
+   "currency": "USD",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Brooklyn Lager is commonly available at major retailers and local beverage centers across New York, such as Target, Total Wine, Walmart, and Whole Foods.",
+   "confidence": "high",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Brooklyn Brewery : Lagers - Target",
+     "url": "https://www.target.com/c/lagers-beer-wine-liquor-grocery/brooklyn-brewery/-/N-1vilrZjbq3g"
+    },
+    {
+     "title": "Brooklyn Lager - Total Wine & More",
+     "url": "https://www.totalwine.com/beer/lager/vienna-lager/brooklyn-lager/p/4942121"
+    },
+    {
+     "title": "Brooklyn Lager, 6 Pack, 12 fl oz - Walmart.com",
+     "url": "https://www.walmart.com/ip/Brooklyn-Lager-6-pack-12-fl-oz/174129145"
+    },
+    {
+     "title": "Brooklyn Lager Beer - 6pk/12 fl oz Cans - Target",
+     "url": "https://www.target.com/p/brooklyn-lager-beer-6pk-12-fl-oz-cans/-/A-54579514"
+    },
+    {
+     "title": "Brooklyn Lager 6 Pack, 12oz Bottles - Brooklyn Brewery - Buy Craft Beer ...",
+     "url": "https://halftimebeverage.com/brooklyn-lager-2101"
+    },
+    {
+     "title": "Brooklyn Brewery | Total Wine & More",
+     "url": "https://www.totalwine.com/beer-/brand/brooklyn"
+    },
+    {
+     "title": "Brooklyn Lager 12 Pack, 12oz Bottles - Brooklyn Brewery - Buy Craft ...",
+     "url": "https://halftimebeverage.com/brooklyn-lager-2555"
+    },
+    {
+     "title": "Order Brooklyn Brewery Beers Online Near You - GotoLiquorStore",
+     "url": "https://www.gotoliquorstore.com/b/beer/brooklyn/803"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:54:25.629Z"
+  },
+  "guinness draught|new york": {
+   "beer": "Guinness Draught",
+   "city": "New York, USA",
+   "summary": "Guinness Draught is available in US shops like Walmart and Lidl, with a 6-pack of 11.2 fl oz bottles priced around $8.94 to $12.12. No local pub or bar prices were found in the search results.",
+   "currency": "USD",
+   "shop": {
+    "low": 8.94,
+    "high": 12.12,
+    "size": "6 pack, 11.2 fl oz bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Walmart",
+     "kind": "shop",
+     "price": 12.12,
+     "size": "6 Pack, 11.2 fl oz Bottles",
+     "when": "listing"
+    },
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 8.94,
+     "size": "stout",
+     "when": "2026-12-17"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets and grocery stores.",
+   "confidence": "medium",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Guinness Beer in Shop by Category - Walmart.com",
+     "url": "https://www.walmart.com/browse/food/beer/guinness/976759_2975985_4538947_5110387/YnJhbmQ6R3Vpbm5lc3Mie"
+    },
+    {
+     "title": "Guinness™ draught stout - Lidl",
+     "url": "https://www.lidl.com/p/guinness-guinness-draught-stout/p11240793"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:56:58.925Z"
+  },
+  "blue moon belgian white|new york": {
+   "beer": "Blue Moon Belgian White",
+   "city": "New York, USA",
+   "summary": "Blue Moon Belgian White is available in shops like Walmart, where a 12-pack of 12 fl oz glass bottles is priced at $20.42. No specific pub prices or local bar listings were found in the recent search results. Evidence for individual pub prices is thin.",
+   "currency": "USD",
+   "shop": {
+    "low": 20.42,
+    "high": 20.42,
+    "size": "12 pack, 12 fl oz glass bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Walmart",
+     "kind": "shop",
+     "price": 20.42,
+     "size": "12 pack, 12 fl oz glass bottles",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found in major supermarkets and convenience stores across the US.",
+   "confidence": "medium",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Blue Moon Beer in Shop by Category - Walmart.com",
+     "url": "https://www.walmart.com/browse/food/beer/blue-moon/976759_2975985_4538947_5110387/YnJhbmQ6Qmx1ZSBNb29u"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:57:43.487Z"
+  },
+  "delirium tremens|new york": {
+   "beer": "Delirium Tremens",
+   "city": "New York, USA",
+   "summary": "Delirium Tremens Strong Blonde Ale is available in major stores like Target priced around $19.99 for a 4-pack. No specific pub prices were found in the local search results.",
+   "currency": "USD",
+   "shop": {
+    "low": 19.99,
+    "high": 19.99,
+    "size": "4pk/11.2 fl oz Bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Target",
+     "kind": "shop",
+     "price": 19.99,
+     "size": "4pk/11.2 fl oz Bottles",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly found at major national retailers and local beverage liquor stores.",
+   "confidence": "medium",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Delirium products at Target",
+     "url": "https://www.target.com/b/delirium/-/N-8w3pg"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:58:00.531Z"
+  },
+  "michelob ultra|las vegas": {
+   "beer": "Michelob Ultra",
+   "city": "Las Vegas, USA",
+   "summary": "Michelob Ultra is widely available at national supermarkets and warehouse stores, with prices ranging from about $17.39 for an 18-pack at Costco up to $20.99 for a 24-pack at Lidl. Pub and bar pricing was not found in the search results, and evidence for local Las Vegas venues is thin. Shop availability is common across major grocery and warehouse chains.",
+   "currency": "USD",
+   "shop": {
+    "low": 17.39,
+    "high": 20.99,
+    "size": "18-pack to 24-pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 20.99,
+     "size": "24 pack",
+     "when": "16.12.2026"
+    },
+    {
+     "place": "Costco",
+     "kind": "shop",
+     "price": 17.39,
+     "size": "18-Pack 12 oz Cans",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in national supermarkets, grocery delivery services, and warehouse clubs.",
+   "confidence": "medium",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "MICHELOB ULTRA® | Michelob Ultra®, 24 pack - Lidl",
+     "url": "https://www.lidl.com/p/michelob-ultra-michelob-ultra-24-pack/p11238917"
+    },
+    {
+     "title": "Michelob Ultra Superior Light American Lager Beer, 18-Pack 12 oz Cans",
+     "url": "https://app.warehouserunner.com/costco/33625-michelob-ultra-light-lager-18-12-oz-cans"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:59:22.522Z"
+  },
+  "coors light|las vegas": {
+   "beer": "Coors Light",
+   "city": "Las Vegas, USA",
+   "summary": "No specific prices for Coors Light were found in the provided search results, though it is widely stocked at major grocery stores, supermarkets, and discount stores like Walmart, Kroger, and Dollar General. Evidence for exact pricing is thin as no numeric prices are listed online.",
+   "currency": "USD",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Coors Light is widely available at major supermarkets, grocery stores, and discount retailers.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Coors Light Domestic Beer in Alcohol - Walmart.com",
+     "url": "https://www.walmart.com/browse/food/domestic-beer/coors-light/976759_2975985_2104158/YnJhbmQ6Q29vcnMgTGlnaHQie"
+    },
+    {
+     "title": "Coors Light All Beer in Alcohol - Walmart.com",
+     "url": "https://www.walmart.com/browse/food/all-beer/coors-light/976759_2975985_2647504/YnJhbmQ6Q29vcnMgTGlnaHQie"
+    },
+    {
+     "title": "Coors Light Beer, 30 cans / 12 fl oz - Fry's Food Stores",
+     "url": "https://www.frysfood.com/p/coors-light-beer/0000000001603"
+    },
+    {
+     "title": "Coors Light - Kroger",
+     "url": "https://www.kroger.com/q/coors+light"
+    },
+    {
+     "title": "Coors Light 1 Pack 24 fl oz 4.2% ABV - Dollar General",
+     "url": "https://www.dollargeneral.com/p/coors-light-beer-oz-can-abv/71990300654"
+    },
+    {
+     "title": "Coors Light American-style Light Lager Beer - Kroger",
+     "url": "https://www.kroger.com/p/coors-light-american-style-light-lager-beer/0007199031600"
+    },
+    {
+     "title": "Coors Light American Light Lager Beer, 4.2% ABV, 12-pack, 12 ... - Publix",
+     "url": "https://delivery.publix.com/store/publix/products/16774198-coors-pale-lager-beer-cans-12-fl-oz"
+    },
+    {
+     "title": "Coors Light 36 Pack 12 fl oz 4.2% ABV - Dollar General",
+     "url": "https://www.dollargeneral.com/p/coors-light-beer-12-fl-oz-cans-36-pk/71990300944"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T17:59:42.122Z"
+  },
+  "modelo especial|las vegas": {
+   "beer": "Modelo Especial",
+   "city": "Las Vegas, USA",
+   "summary": "No recent specific pub prices or comprehensive shop price ranges for Modelo Especial were found in the provided online listings, though it is widely stocked at major grocery and retail chains like Kroger, Target, and Walmart.",
+   "currency": "USD",
+   "shop": {
+    "low": 10.99,
+    "high": 11.99,
+    "size": "not specified"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Kroger",
+     "kind": "shop",
+     "price": 10.99,
+     "size": "not specified",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found at major supermarkets, grocery stores, and national retailers like Target, Walmart, and Kroger.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "modelo beer - Kroger",
+     "url": "https://www.kroger.com/q/modelo+beer"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T18:00:03.188Z"
+  },
+  "stella artois|las vegas": {
+   "beer": "Stella Artois",
+   "city": "Las Vegas, USA",
+   "summary": "Stella Artois is available at national supermarkets and major beverage stores such as Lidl, Target, Walmart, Kroger, and Total Wine. However, the search results do not provide specific local pub prices or exact numeric shop prices besides a Lidl listing, so evidence for current pricing is thin.",
+   "currency": "USD",
+   "shop": {
+    "low": 11.82,
+    "high": 11.82,
+    "size": "unspecified pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 11.82,
+     "size": "unspecified pack",
+     "when": "11.12.2026"
+    }
+   ],
+   "availability": "It is commonly stocked at national supermarkets, hypermarkets, and beverage chains.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "STELLA ARTOIS® | Stella Artois® - Lidl",
+     "url": "https://www.lidl.com/p/stella-artois-stella-artois/p11250688"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T18:02:36.373Z"
+  },
+  "bud light|orlando": {
+   "beer": "Bud Light",
+   "city": "Orlando, USA",
+   "summary": "Bud Light is commonly found in major grocery and warehouse stores like Costco and Meijer. Prices range from $12.99 for a 15-pack up to $19.99 for a 24-pack of 16oz cans. Pub prices are not available from the current listings.",
+   "currency": "USD",
+   "shop": {
+    "low": 12.99,
+    "high": 19.99,
+    "size": "15 pack to 24 pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Costco",
+     "kind": "shop",
+     "price": 19.99,
+     "size": "24/16oz Cans",
+     "when": "Dec 18, 2026"
+    },
+    {
+     "place": "Meijer",
+     "kind": "shop",
+     "price": 12.99,
+     "size": "15 Pack, 12 fl oz Cans",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked at major supermarkets, warehouse clubs, and regional retailers.",
+   "confidence": "medium",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Anheuser-Busch Bud Light Beer 24/16oz Cans",
+     "url": "https://app.warehouserunner.com/costco/951230-anheuser-busch-bud-light-beer-24-16oz-cans"
+    },
+    {
+     "title": "Budlight Beer - Meijer",
+     "url": "https://www.meijer.com/shopping/c/collections/budlight-beer.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T18:02:59.384Z"
+  },
+  "michelob ultra|orlando": {
+   "beer": "Michelob Ultra",
+   "city": "Orlando, USA",
+   "summary": "No recent prices for Michelob Ultra were found online in the provided sources, though it is widely listed at major national retailers like Walmart, Target, Walgreens, Kroger, and Dollar General. Evidence of specific pricing is thin as no numeric prices are shown in the search results.",
+   "currency": "USD",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various packs"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked at major national supermarkets, pharmacies, and discount stores such as Walmart, Target, Walgreens, Kroger, and Dollar General.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "ULTRA - Walmart.com",
+     "url": "https://www.walmart.com/cp/ultra/1744108"
+    },
+    {
+     "title": "Michelob Ultra - Walmart.com",
+     "url": "https://www.walmart.com/browse/michelob-ultra/YnJhbmQ6TWljaGVsb2IgVWx0cmEie"
+    },
+    {
+     "title": "Michelob Ultra American Light Lager Beer | Walgreens",
+     "url": "https://www.walgreens.com/store/c/michelob-ultra-american-light-lager-beer/ID=prod6074965-product"
+    },
+    {
+     "title": "Michelob ULTRA Superior Light American Lager Beer - Target",
+     "url": "https://www.target.com/p/michelob-ultra-superior-light-beer-30pk-12-fl-oz-cans/-/A-47135920"
+    },
+    {
+     "title": "Michelob Ultra Prices & Sizes | Find Your Best Option - Target",
+     "url": "https://www.target.com/s/michelob+ultra+cost"
+    },
+    {
+     "title": "Michelob Ultra - Kroger",
+     "url": "https://www.kroger.com/q/michelob+ultra"
+    },
+    {
+     "title": "Michelob Ultra Superior Light Lager Beer, 7 fl. oz. bottle, 24 pk.",
+     "url": "https://www.samsclub.com/ip/michelob-ultra-superior-light-lager-beer-7-fl-oz-bottle-24-pk/16948100485"
+    },
+    {
+     "title": "Michelob Ultra - Walgreens",
+     "url": "https://www.walgreens.com/q/michelob-ultra"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T18:04:51.757Z"
+  },
+  "yuengling traditional lager|orlando": {
+   "beer": "Yuengling Traditional Lager",
+   "city": "Orlando, USA",
+   "summary": "No recent specific prices for Yuengling Traditional Lager in or near Orlando were found in the search results, though it is widely stocked by regional supermarkets and major retailers like Publix. Specific numerical shop or pub prices are not available in the current data. Evidence for local pricing is thin.",
+   "currency": "USD",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "12-pack / 12 fl oz"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in regional supermarkets and liquor stores such as Publix, Kroger, and Dollar General.",
+   "confidence": "low",
+   "cc": "US",
+   "sources": [
+    {
+     "title": "Yuengling Traditional Lager Beer Same-Day Delivery or Pickup | Woods ...",
+     "url": "https://www.woodssupermarket.com/store/woods-supermarket/products/17327001-yuengling-beer-lager-traditional-12-pack-12-ea"
+    },
+    {
+     "title": "Yuengling Traditional Lager, 12 fl oz bottles, 6 pk",
+     "url": "https://www.dollargeneral.com/p/yuengling-traditional-lager-12-fl-oz-bottles-6-pk/89924278917"
+    },
+    {
+     "title": "Yuengling Traditional Lager Beer 12 - 12 fl oz Cans - Kroger",
+     "url": "https://www.kroger.com/p/yuengling-traditional-lager/0008992427898"
+    },
+    {
+     "title": "Yuengling Traditional Lager Bottles, 12 oz - 12 ct",
+     "url": "https://www.dollargeneral.com/p/yuengling-traditional-lager-bottles-12-oz-12-ct/89924278962"
+    },
+    {
+     "title": "Yuengling Beer, Traditional Lager Same-Day Delivery | Publix Liquors",
+     "url": "https://delivery.publix.com/store/publix-liquors/products/17327001-yuengling-beer-lager-traditional-12-pack-12-ea"
+    },
+    {
+     "title": "Yuengling Traditional Lager Same-Day Delivery or Pickup | Publix",
+     "url": "https://delivery.publix.com/store/publix/products/125857-yuengling-traditional-lager-12-oz"
+    },
+    {
+     "title": "Yuengling Traditional Lager Beer, 12 fl. oz. bottle, 28 pk.",
+     "url": "https://www.samsclub.com/ip/yuengling-traditional-lager-beer-12-fl-oz-bottle-28-pk/13629860437"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T18:06:19.033Z"
   }
  }
 }

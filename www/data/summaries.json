@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:13:46.698Z",
+ "updated": "2026-12-18T01:25:20.644Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -5596,6 +5596,2181 @@
    "sources": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T01:13:39.693Z"
+  },
+  "estrella damm|palma": {
+   "beer": "Estrella Damm",
+   "city": "Palma, Spain",
+   "summary": "No specific prices for Estrella Damm were found in the search results, only links to major supermarkets like Carrefour, DIA, El Corte Inglés, and Alcampo where it is commonly stocked. Evidence is thin for exact pricing.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked online and in major supermarkets across Spain.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza - Estrella Damm - Carrefour.es",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza-estrella-damm/F-13riwZ14t0/c"
+    },
+    {
+     "title": "Cerveza Estrella Damm Online | Precios Bajos - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza/todas-las-cervezas-estrella-damm/F-10pgZ14t0/c"
+    },
+    {
+     "title": "Comprar Cervezas estrella damm - Supermercados DIA",
+     "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/estrella-damm/c/13xuF12ci"
+    },
+    {
+     "title": "Estrella Damm · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/estrella-damm/"
+    },
+    {
+     "title": "ESTRELLA DAMM Cerveza pack 6 uds. x 25 cl. - Alcampo",
+     "url": "https://www.compraonline.alcampo.es/products/ESTRELLA-DAMM-Cerveza-pack-6-uds-x-25-cl/36331"
+    },
+    {
+     "title": "ESTRELLA DAMM Cerveza 50 cl - Alcampo Tu Supermercado Online",
+     "url": "https://www.compraonline.alcampo.es/products/estrella-damm-cerveza-50-cl/38088"
+    },
+    {
+     "title": "Estrella Damm · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/estrella-damm/offer_type%3A%3ATodas%20las%20ofertas/"
+    },
+    {
+     "title": "Cervezas · Estrella Damm · Supermercado El Corte Inglés",
+     "url": "https://www.hipercor.es/supermercado/marcas/estrella-damm/supermercado/bebidas/cervezas/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:14:52.208Z"
+  },
+  "dorada (canarias)|tenerife": {
+   "beer": "Dorada (Canarias)",
+   "city": "Tenerife, Spain",
+   "summary": "No recent prices found online yet for Dorada (Canarias) beer in the provided results. The search results only mention its existence and online listings without showing specific pricing numbers for shops or pubs.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "not specified"
+   },
+   "examples": [],
+   "availability": "It is widely regarded as the beer representing the lifestyle and pride of the Canary Islands.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Dorada Pilsen 33 cl Canarias",
+     "url": "https://www.tucanarias.com/es/cerveza-dorada-pilsen-33-cl.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:15:29.928Z"
+  },
+  "mahou cinco estrellas|tenerife": {
+   "beer": "Mahou Cinco Estrellas",
+   "city": "Tenerife, Spain",
+   "summary": "No recent specific prices for Mahou Cinco Estrellas were found in the online listings for Tenerife or its supermarkets. The search results only show availability across major Spanish supermarket chains like Carrefour, El Corte Inglés, Alcampo, and Eroski.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Spanish supermarket chains.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Mahou Cinco Estrellas pack 12 latas 33 cl. - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/cerveza-mahou-cinco-estrellas-pack-12-latas-33-cl/R-521013498/p"
+    },
+    {
+     "title": "Cerveza - Mahou - Carrefour.es",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza-mahou/F-13riwZ114o/c"
+    },
+    {
+     "title": "Cervezas · Mahou 5 Estrellas · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/mahou-5-estrellas/supermercado/bebidas/cervezas/"
+    },
+    {
+     "title": "Mahou 5 Estrellas · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/mahou-5-estrellas/"
+    },
+    {
+     "title": "Mahou 5 Estrellas · Supermercado El Corte Inglés - Hipercor.es",
+     "url": "https://www.hipercor.es/supermercado/marcas/mahou-5-estrellas/"
+    },
+    {
+     "title": "MAHOU 5 ESTRELLAS Cerveza pack de 24 botellas de 25 cl",
+     "url": "https://www.compraonline.alcampo.es/products/mahou-5-estrellas-cerveza-pack-de-24-botellas-de-25-cl/41438"
+    },
+    {
+     "title": "Cervezas · Mahou 5 Estrellas · Supermercado El Corte Inglés",
+     "url": "https://www.hipercor.es/supermercado/marcas/mahou-5-estrellas/supermercado/bebidas/cervezas/"
+    },
+    {
+     "title": "MAHOU 5 ESTRELLAS Cervezas pack de 6 botellas. 25 cl.",
+     "url": "https://www.compraonline.alcampo.es/products/mahou-5-estrellas-cervezas-pack-de-6-botellas-25-cl/32904"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:15:46.907Z"
+  },
+  "sagres|lisbon": {
+   "beer": "Sagres",
+   "city": "Lisbon, Portugal",
+   "summary": "Sagres is widely available in major Portuguese supermarkets like El Corte Inglés, Continente, and Auchan, but the provided search results do not list explicit current prices or pub/bar rates for standard alcoholic Sagres bottles or cans. Evidence for specific pricing is thin, though El Corte Inglés lists a 24-pack of 25 cl minis for 23,99 €.",
+   "currency": "EUR",
+   "shop": {
+    "low": 23.99,
+    "high": 23.99,
+    "size": "24 x 25 cl mini pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Supermercado El Corte Inglés",
+     "kind": "shop",
+     "price": 23.99,
+     "size": "Mini Pack 24 unidades 25 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets across Portugal such as El Corte Inglés, Continente, and Auchan.",
+   "confidence": "low",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "sagres · Supermercado El Corte Inglés · (5)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/sagres/offer_type%3A%3ATodas%20as%20ofertas/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:04.255Z"
+  },
+  "sagres|lisboa": {
+   "beer": "Sagres",
+   "city": "Lisbon, Portugal",
+   "summary": "Sagres is widely available in major Portuguese supermarkets like El Corte Inglés, Continente, and Auchan, but the provided search results do not list explicit current prices or pub/bar rates for standard alcoholic Sagres bottles or cans. Evidence for specific pricing is thin, though El Corte Inglés lists a 24-pack of 25 cl minis for 23,99 €.",
+   "currency": "EUR",
+   "shop": {
+    "low": 23.99,
+    "high": 23.99,
+    "size": "24 x 25 cl mini pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Supermercado El Corte Inglés",
+     "kind": "shop",
+     "price": 23.99,
+     "size": "Mini Pack 24 unidades 25 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets across Portugal such as El Corte Inglés, Continente, and Auchan.",
+   "confidence": "low",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "sagres · Supermercado El Corte Inglés · (5)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/sagres/offer_type%3A%3ATodas%20as%20ofertas/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:04.255Z"
+  },
+  "super bock|lisbon": {
+   "beer": "Super Bock",
+   "city": "Lisbon, Portugal",
+   "summary": "No recent specific prices for standard bottled or canned Super Bock were found in the results, as only packs and alternative variants like alcohol-free or stout were listed with prices. Super Bock is commonly available in major Portuguese supermarkets such as Auchan, Continente, Lidl, and El Corte Inglés. Evidence for exact current standalone pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 9.49,
+     "size": "3960 ml pack",
+     "when": "19/09/2026"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets and online grocery stores across Portugal.",
+   "confidence": "low",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Cerveja Super Bock 20x0.25l | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-20x0.25l/1011153.html"
+    },
+    {
+     "title": "Super Bock · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/super-bock/2/"
+    },
+    {
+     "title": "Cerveja Super Bock Pack 6x0.33 L | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-pack-6x0.33-l/42580.html"
+    },
+    {
+     "title": "Super Bock Cerveja Pack Económico Lidl: preço hoje",
+     "url": "https://radarsuper.com/pt/lidl/p/super-bock-cerveja-pack-economico-3960ml-lidl"
+    },
+    {
+     "title": "Super Bock - Continente Online",
+     "url": "https://www.continente.pt/marcas/super-bock/"
+    },
+    {
+     "title": "Cervejas | Sidras - Continente Online",
+     "url": "https://www.continente.pt/supermercado/bebidas-e-garrafeira/cervejas-e-sidras/"
+    },
+    {
+     "title": "CERVEJA SUPER BOCK 1 LT | Supermercado Guarita",
+     "url": "https://www.guarita-online.pt/product/10200023"
+    },
+    {
+     "title": "Cerveja Lata Super Bock 33 cl - Worten.pt",
+     "url": "https://www.worten.pt/produtos/cerveja-lata-super-bock-33-cl-mrkean-5601164114708"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:42.396Z"
+  },
+  "super bock|lisboa": {
+   "beer": "Super Bock",
+   "city": "Lisbon, Portugal",
+   "summary": "No recent specific prices for standard bottled or canned Super Bock were found in the results, as only packs and alternative variants like alcohol-free or stout were listed with prices. Super Bock is commonly available in major Portuguese supermarkets such as Auchan, Continente, Lidl, and El Corte Inglés. Evidence for exact current standalone pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 9.49,
+     "size": "3960 ml pack",
+     "when": "19/09/2026"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets and online grocery stores across Portugal.",
+   "confidence": "low",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Cerveja Super Bock 20x0.25l | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-20x0.25l/1011153.html"
+    },
+    {
+     "title": "Super Bock · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/super-bock/2/"
+    },
+    {
+     "title": "Cerveja Super Bock Pack 6x0.33 L | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-pack-6x0.33-l/42580.html"
+    },
+    {
+     "title": "Super Bock Cerveja Pack Económico Lidl: preço hoje",
+     "url": "https://radarsuper.com/pt/lidl/p/super-bock-cerveja-pack-economico-3960ml-lidl"
+    },
+    {
+     "title": "Super Bock - Continente Online",
+     "url": "https://www.continente.pt/marcas/super-bock/"
+    },
+    {
+     "title": "Cervejas | Sidras - Continente Online",
+     "url": "https://www.continente.pt/supermercado/bebidas-e-garrafeira/cervejas-e-sidras/"
+    },
+    {
+     "title": "CERVEJA SUPER BOCK 1 LT | Supermercado Guarita",
+     "url": "https://www.guarita-online.pt/product/10200023"
+    },
+    {
+     "title": "Cerveja Lata Super Bock 33 cl - Worten.pt",
+     "url": "https://www.worten.pt/produtos/cerveja-lata-super-bock-33-cl-mrkean-5601164114708"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:42.396Z"
+  },
+  "super bock stout|lisbon": {
+   "beer": "Super Bock Stout",
+   "city": "Lisbon, Portugal",
+   "summary": "Super Bock Stout is available in major Portuguese supermarkets like El Corte Inglés, where a 50 cl can costs around 0.89 € (plus a 0.10 € deposit), and in multi-packs such as 6x20 cl packs. No pub or bar prices were found in the current listings, so typical on-trade pricing remains unknown.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.89,
+    "high": 0.99,
+    "size": "50 cl can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "El Corte Inglés",
+     "kind": "shop",
+     "price": 0.89,
+     "size": "50 cl lata",
+     "when": "listing"
+    },
+    {
+     "place": "Auchan",
+     "kind": "shop",
+     "price": 7.45,
+     "size": "15x0.20l",
+     "when": "2026-09-30"
+    },
+    {
+     "place": "Preti.app",
+     "kind": "shop",
+     "price": 2.99,
+     "size": "6 x 20 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Portuguese supermarket chains and online grocery stores.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Super Bock · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/super-bock/2/"
+    },
+    {
+     "title": "Super Bock Stout e Abadia - Auchan Online",
+     "url": "https://www.auchan.pt/pt/campanhas/beer-fest/super-bock-stout-e-abadia/"
+    },
+    {
+     "title": "Cerveja Com Álcool Stout Super Bock Mini 6 X 20 cl",
+     "url": "https://www.preti.app/produto/000012e3-cerveja-com-alcool-stout-super-bock-mini-6-x-20-cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:59.521Z"
+  },
+  "super bock stout|lisboa": {
+   "beer": "Super Bock Stout",
+   "city": "Lisbon, Portugal",
+   "summary": "Super Bock Stout is available in major Portuguese supermarkets like El Corte Inglés, where a 50 cl can costs around 0.89 € (plus a 0.10 € deposit), and in multi-packs such as 6x20 cl packs. No pub or bar prices were found in the current listings, so typical on-trade pricing remains unknown.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.89,
+    "high": 0.99,
+    "size": "50 cl can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "El Corte Inglés",
+     "kind": "shop",
+     "price": 0.89,
+     "size": "50 cl lata",
+     "when": "listing"
+    },
+    {
+     "place": "Auchan",
+     "kind": "shop",
+     "price": 7.45,
+     "size": "15x0.20l",
+     "when": "2026-09-30"
+    },
+    {
+     "place": "Preti.app",
+     "kind": "shop",
+     "price": 2.99,
+     "size": "6 x 20 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Portuguese supermarket chains and online grocery stores.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Super Bock · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/super-bock/2/"
+    },
+    {
+     "title": "Super Bock Stout e Abadia - Auchan Online",
+     "url": "https://www.auchan.pt/pt/campanhas/beer-fest/super-bock-stout-e-abadia/"
+    },
+    {
+     "title": "Cerveja Com Álcool Stout Super Bock Mini 6 X 20 cl",
+     "url": "https://www.preti.app/produto/000012e3-cerveja-com-alcool-stout-super-bock-mini-6-x-20-cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:16:59.521Z"
+  },
+  "delirium tremens|lisbon": {
+   "beer": "Delirium Tremens",
+   "city": "Lisbon, Portugal",
+   "summary": "Delirium Tremens is available in 33 cl bottles at major Portuguese supermarkets like El Corte Inglés and Auchan, with prices ranging from about 5.25 € to 5.49 €. No pub or bar prices were found in the current listings. Evidence for shop prices is clear, but pub pricing data is entirely missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.25,
+    "high": 5.49,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Auchan Online",
+     "kind": "shop",
+     "price": 5.25,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "El Corte Inglés",
+     "kind": "shop",
+     "price": 5.49,
+     "size": "33 cl garrafa",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked online and in major supermarkets in 33 cl bottles.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Delirium - Auchan Online",
+     "url": "https://www.auchan.pt/pt/marcas/delirium/"
+    },
+    {
+     "title": "delirium · Supermercado El Corte Inglés · (10)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/delirium/1/?sorting=priceDesc"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:17:16.339Z"
+  },
+  "delirium tremens|lisboa": {
+   "beer": "Delirium Tremens",
+   "city": "Lisbon, Portugal",
+   "summary": "Delirium Tremens is available in 33 cl bottles at major Portuguese supermarkets like El Corte Inglés and Auchan, with prices ranging from about 5.25 € to 5.49 €. No pub or bar prices were found in the current listings. Evidence for shop prices is clear, but pub pricing data is entirely missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.25,
+    "high": 5.49,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Auchan Online",
+     "kind": "shop",
+     "price": 5.25,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "El Corte Inglés",
+     "kind": "shop",
+     "price": 5.49,
+     "size": "33 cl garrafa",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked online and in major supermarkets in 33 cl bottles.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Delirium - Auchan Online",
+     "url": "https://www.auchan.pt/pt/marcas/delirium/"
+    },
+    {
+     "title": "delirium · Supermercado El Corte Inglés · (10)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/delirium/1/?sorting=priceDesc"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:17:16.339Z"
+  },
+  "sagres|albufeira": {
+   "beer": "Sagres",
+   "city": "Albufeira, Portugal",
+   "summary": "Standard Sagres beer is widely available in Portuguese supermarkets like El Corte Inglés, where a 24-pack of 25 cl minis costs 23,99 €, though no specific pub prices were found in the results. Evidence for pub pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 7.49,
+    "high": 23.99,
+    "size": "24 x 25 cl or 15 x 25 cl mini pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Supermercado El Corte Inglés",
+     "kind": "shop",
+     "price": 23.99,
+     "size": "24 x 25 cl mini pack",
+     "when": "listing"
+    },
+    {
+     "place": "Supermercado El Corte Inglés",
+     "kind": "shop",
+     "price": 7.49,
+     "size": "15 x 25 cl mini pack",
+     "when": "listing"
+    },
+    {
+     "place": "Preti.app",
+     "kind": "shop",
+     "price": 9.99,
+     "size": "30 x 25 cl mini pack",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found in major national supermarkets across Portugal.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "sagres · Supermercado El Corte Inglés · (5)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/sagres/offer_type%3A%3ATodas%20as%20ofertas/"
+    },
+    {
+     "title": "sagres · Supermercado El Corte Inglés · (4)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/sagres/offer_type%3A%3ADesconto%20em%20vale/"
+    },
+    {
+     "title": "Cerveja Com Álcool Sagres Mini 30 X 25 cl",
+     "url": "https://www.preti.app/produto/0000006b-cerveja-com-alcool-sagres-mini-30-x-25-cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:17:33.213Z"
+  },
+  "super bock|albufeira": {
+   "beer": "Super Bock",
+   "city": "Albufeira, Portugal",
+   "summary": "No recent specific prices for standard Super Bock were found online in the search results, though it is widely stocked across national supermarkets and online shops in Portugal. Evidence of exact pub prices is thin or absent in the provided data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl / 1 L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "draft"
+   },
+   "examples": [],
+   "availability": "Super Bock is commonly stocked in major Portuguese supermarkets and online stores.",
+   "confidence": "low",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "Cerveja Super Bock 20x0.25l | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-20x0.25l/1011153.html"
+    },
+    {
+     "title": "Super Bock · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/super-bock/2/"
+    },
+    {
+     "title": "Cerveja Super Bock Pack 6x0.33 L | Auchan",
+     "url": "https://www.auchan.pt/pt/bebidas-e-garrafeira/cervejas-e-sidras/cerveja-nacional/cerveja-super-bock-pack-6x0.33-l/42580.html"
+    },
+    {
+     "title": "Super Bock Cerveja Pack Económico Lidl: preço hoje",
+     "url": "https://radarsuper.com/pt/lidl/p/super-bock-cerveja-pack-economico-3960ml-lidl"
+    },
+    {
+     "title": "Super Bock - Continente Online",
+     "url": "https://www.continente.pt/marcas/super-bock/"
+    },
+    {
+     "title": "CERVEJA SUPER BOCK 1 LT | Supermercado Guarita",
+     "url": "https://www.guarita-online.pt/product/10200023"
+    },
+    {
+     "title": "Cerveja Lata Super Bock 33 cl - Worten.pt",
+     "url": "https://www.worten.pt/produtos/cerveja-lata-super-bock-33-cl-mrkean-5601164114708"
+    },
+    {
+     "title": "CERVEJA SUPER BOCK 1L TP - Supermercado Lavrador",
+     "url": "https://supermercadolavrador.pt/loja/cerveja-super-bock-1l-tp/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:18:10.544Z"
+  },
+  "guinness draught|albufeira": {
+   "beer": "Guinness Draught",
+   "city": "Albufeira, Portugal",
+   "summary": "Guinness Draught is available in 44 cl cans at major Portuguese supermarkets like El Corte Inglés for €2.19, with prices also tracked across Auchan, Continente, Pingo Doce, and Apolónia in the Algarve. No specific pub or bar prices were found in the results. Evidence for shop pricing is clear, but pub pricing is missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.19,
+    "high": 2.19,
+    "size": "44 cl lata"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Supermercado El Corte Inglés",
+     "kind": "shop",
+     "price": 2.19,
+     "size": "44 cl lata",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available in 44 cl cans at major Portuguese supermarkets and regional Algarve stores like Apolónia.",
+   "confidence": "medium",
+   "cc": "PT",
+   "sources": [
+    {
+     "title": "guinness · Supermercado El Corte Inglés · (2)",
+     "url": "https://www.elcorteingles.pt/supermercado/marcas/guinness/1/?sorting=defaultAsc"
+    },
+    {
+     "title": "Cerveja Guinness Irlanda Lata 0.44 l (Sdr): compara preços em 4 ...",
+     "url": "https://www.preti.app/produto/01fe91d4-cerveja-guinness-irlanda-lata-0-44-l-sdr"
+    },
+    {
+     "title": "Cerveja Guinness Draught Stout Lata Volta 44cl",
+     "url": "https://www.apolonia.com/pt/catalogo/1421562/cerveja-guinness-draught-stout-lata-volta-44cl/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:18:27.477Z"
+  },
+  "peroni nastro azzurro|rome": {
+   "beer": "Peroni Nastro Azzurro",
+   "city": "Rome, Italy",
+   "summary": "Peroni Nastro Azzurro is widely available in Italian supermarkets in formats like 33 cl cans and 62 cl bottles, with prices ranging from roughly 1.58 € to 1.93 € depending on the retailer and size. No specific pub prices were found in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.58,
+    "high": 1.93,
+    "size": "33 cl can or 62 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Sole365",
+     "kind": "shop",
+     "price": 1.78,
+     "size": "33 cl can",
+     "when": "listing"
+    },
+    {
+     "place": "Pan",
+     "kind": "shop",
+     "price": 1.58,
+     "size": "62 cl bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery stores.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Peroni Nastro Azzurro Birra In Lattina 33 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/250262-peroni-nastro-azzurro-birra-in-lattina-33-cl.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Sardegna Birra 62 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/274437-peroni-nastro-azzurro-sardegna-birra-62-cl.html"
+    },
+    {
+     "title": "Peroni - Nastro Azzurro Birra Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/peroni-nastro-azzurro-birra"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531365/peroni-nastro-azzurro-birra-62-cl"
+    },
+    {
+     "title": "Birra Peroni Nastro Azzurro 62 cl online | Conad",
+     "url": "https://spesaonline.conad.it/p/peroni-nastro-azzurro-birra-62-cl--11444233"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-62-cl/8008440212702.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra Lattina 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-lattina-50-cl/8008440000309.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:18:44.475Z"
+  },
+  "peroni nastro azzurro|roma": {
+   "beer": "Peroni Nastro Azzurro",
+   "city": "Rome, Italy",
+   "summary": "Peroni Nastro Azzurro is widely available in Italian supermarkets in formats like 33 cl cans and 62 cl bottles, with prices ranging from roughly 1.58 € to 1.93 € depending on the retailer and size. No specific pub prices were found in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.58,
+    "high": 1.93,
+    "size": "33 cl can or 62 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Sole365",
+     "kind": "shop",
+     "price": 1.78,
+     "size": "33 cl can",
+     "when": "listing"
+    },
+    {
+     "place": "Pan",
+     "kind": "shop",
+     "price": 1.58,
+     "size": "62 cl bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery stores.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Peroni Nastro Azzurro Birra In Lattina 33 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/250262-peroni-nastro-azzurro-birra-in-lattina-33-cl.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Sardegna Birra 62 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/274437-peroni-nastro-azzurro-sardegna-birra-62-cl.html"
+    },
+    {
+     "title": "Peroni - Nastro Azzurro Birra Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/peroni-nastro-azzurro-birra"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531365/peroni-nastro-azzurro-birra-62-cl"
+    },
+    {
+     "title": "Birra Peroni Nastro Azzurro 62 cl online | Conad",
+     "url": "https://spesaonline.conad.it/p/peroni-nastro-azzurro-birra-62-cl--11444233"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-62-cl/8008440212702.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra Lattina 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-lattina-50-cl/8008440000309.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:18:44.475Z"
+  },
+  "moretti|rome": {
+   "beer": "Moretti",
+   "city": "Rome, Italy",
+   "summary": "No recent specific prices for Birra Moretti were found online in the search results, though it is commonly stocked in major Italian supermarkets like Esselunga, Carrefour, and Coop. Evidence for exact shop and pub prices is currently thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Widely available across major Italian supermarket chains such as Esselunga, Carrefour, and Coop.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Birra Moretti in offerta: prezzi e sconti di Dicembre 2026",
+     "url": "https://www.doveconviene.it/prodotti/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti offerta e prezzo Maxi Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/birra-moretti/maxi-supermercati"
+    },
+    {
+     "title": "Comprare Birra Moretti | Offerte e Promozioni | PromoQui",
+     "url": "https://www.promoqui.it/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra moretti in offerta - prezzi e sconti di 51 - kimbino.it",
+     "url": "https://www.kimbino.it/prodotti/birra-moretti/"
+    },
+    {
+     "title": "Birra Moretti da Coop - Promozioni24",
+     "url": "https://www.promozioni24.it/prezzo/coop/birra-moretti-da-coop"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 6 x 33 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531153/birra-moretti-birra-ricetta-originale-6x33-cl"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/birra-moretti-ricetta-originale-50-cl/8006890625295.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:19:21.910Z"
+  },
+  "moretti|roma": {
+   "beer": "Moretti",
+   "city": "Rome, Italy",
+   "summary": "No recent specific prices for Birra Moretti were found online in the search results, though it is commonly stocked in major Italian supermarkets like Esselunga, Carrefour, and Coop. Evidence for exact shop and pub prices is currently thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Widely available across major Italian supermarket chains such as Esselunga, Carrefour, and Coop.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Birra Moretti in offerta: prezzi e sconti di Dicembre 2026",
+     "url": "https://www.doveconviene.it/prodotti/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti offerta e prezzo Maxi Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/birra-moretti/maxi-supermercati"
+    },
+    {
+     "title": "Comprare Birra Moretti | Offerte e Promozioni | PromoQui",
+     "url": "https://www.promoqui.it/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra moretti in offerta - prezzi e sconti di 51 - kimbino.it",
+     "url": "https://www.kimbino.it/prodotti/birra-moretti/"
+    },
+    {
+     "title": "Birra Moretti da Coop - Promozioni24",
+     "url": "https://www.promozioni24.it/prezzo/coop/birra-moretti-da-coop"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 6 x 33 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531153/birra-moretti-birra-ricetta-originale-6x33-cl"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/birra-moretti-ricetta-originale-50-cl/8006890625295.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:19:21.910Z"
+  },
+  "ichnusa non filtrata|rome": {
+   "beer": "Ichnusa Non Filtrata",
+   "city": "Rome, Italy",
+   "summary": "In Italian shops and supermarkets, Ichnusa Non Filtrata is typically found in 400 ml to 50 cl bottles priced from about 0,99 € up to 1,49 €. Evidence for specific pub prices or venues in Rome is not present in the results, but the beer is commonly stocked in major supermarket chains like Lidl, Carrefour, and Conad. The available price data relies on online listings and flyers from supermarkets.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.99,
+    "high": 1.49,
+    "size": "400 ml to 50 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 0.99,
+     "size": "400 ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Supermarket flyer",
+     "kind": "shop",
+     "price": 1.29,
+     "size": "50 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery stores.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Ichnusa Non Filtrata 50 Cl: prezzo e dove trovarlo su Pan, Emisfero ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/ichnusa/274224-ichnusa-non-filtrata-50-cl.html"
+    },
+    {
+     "title": "Birra non filtrata Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/birra-non-filtrata"
+    },
+    {
+     "title": "Ichnusa Birra Non Filtrata 5% Vol. 400ml - PrezzoDB",
+     "url": "https://prezzodb.it/prodotti/birra/ichnusa-birra-non-filtrata-5-vol-400ml/"
+    },
+    {
+     "title": "Birra Ichnusa Non Filtrata 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/ichnusa-non-filtrata-50-cl/8006890681543.html"
+    },
+    {
+     "title": "Ichnusa Non Filtrata 50 cl in vendita online | Conad",
+     "url": "https://spesaonline.conad.it/p/ichnusa-non-filtrata-50-cl--10908443"
+    },
+    {
+     "title": "ICHNUSA in offerta • A partire da 0,99 - Tutti Sconti",
+     "url": "https://tutti-sconti.it/prodotti/ichnusa"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:19:40.277Z"
+  },
+  "ichnusa non filtrata|roma": {
+   "beer": "Ichnusa Non Filtrata",
+   "city": "Rome, Italy",
+   "summary": "In Italian shops and supermarkets, Ichnusa Non Filtrata is typically found in 400 ml to 50 cl bottles priced from about 0,99 € up to 1,49 €. Evidence for specific pub prices or venues in Rome is not present in the results, but the beer is commonly stocked in major supermarket chains like Lidl, Carrefour, and Conad. The available price data relies on online listings and flyers from supermarkets.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.99,
+    "high": 1.49,
+    "size": "400 ml to 50 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 0.99,
+     "size": "400 ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Supermarket flyer",
+     "kind": "shop",
+     "price": 1.29,
+     "size": "50 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery stores.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Ichnusa Non Filtrata 50 Cl: prezzo e dove trovarlo su Pan, Emisfero ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/ichnusa/274224-ichnusa-non-filtrata-50-cl.html"
+    },
+    {
+     "title": "Birra non filtrata Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/birra-non-filtrata"
+    },
+    {
+     "title": "Ichnusa Birra Non Filtrata 5% Vol. 400ml - PrezzoDB",
+     "url": "https://prezzodb.it/prodotti/birra/ichnusa-birra-non-filtrata-5-vol-400ml/"
+    },
+    {
+     "title": "Birra Ichnusa Non Filtrata 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/ichnusa-non-filtrata-50-cl/8006890681543.html"
+    },
+    {
+     "title": "Ichnusa Non Filtrata 50 cl in vendita online | Conad",
+     "url": "https://spesaonline.conad.it/p/ichnusa-non-filtrata-50-cl--10908443"
+    },
+    {
+     "title": "ICHNUSA in offerta • A partire da 0,99 - Tutti Sconti",
+     "url": "https://tutti-sconti.it/prodotti/ichnusa"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:19:40.277Z"
+  },
+  "menabrea bionda|rome": {
+   "beer": "Menabrea Bionda",
+   "city": "Rome, Italy",
+   "summary": "No recent specific prices found online yet for Menabrea Bionda in shops or pubs near Rome. The beer is widely listed online through major Italian supermarkets and beverage shops like Esselunga, Coop, and Bernabei, but exact pricing was not provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Menabrea Bionda is commonly available in Italian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Menabrea La 150° Bionda | Confronta prezzi | Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/birra/prezzi-scheda-prodotto/menabrea_bionda"
+    },
+    {
+     "title": "Menabrea La 150° Bionda 24 x 33 cl | Confronta prezzi - Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/birra/prezzi-scheda-prodotto/menabrea_la_150_bionda_24_x_33_cl-v"
+    },
+    {
+     "title": "Menabrea Premium Lager Bionda 660 ml | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531122/menabrea-premium-lager-bionda-660-ml"
+    },
+    {
+     "title": "Birra bionda MENABREA 660 ML - Coop Shop",
+     "url": "https://www.coopshop.it/product/birra-bionda-660-ml-menabrea-anniversa"
+    },
+    {
+     "title": "Menabrea Bionda vendita al prezzo €1,30 - shop.rivoldrink.it",
+     "url": "https://shop.rivoldrink.it/menabrea-bionda"
+    },
+    {
+     "title": "Menabrea La 150° Bionda 33cl | Bernabei",
+     "url": "https://www.bernabei.it/menabrea-la-150-bionda-33cl"
+    },
+    {
+     "title": "Birra Bionda Menabrea, 24 bottiglie da cl.33, alc. 4,8% vol.",
+     "url": "https://www.cattaneoserafino.it/negozio/prezzi/2000-2999/birra-bionda-menabrea-24-bottiglie-cl-33-alc-48-vol/"
+    },
+    {
+     "title": "Menabrea - Bevingrosso.it",
+     "url": "https://bevingrosso.it/categoria/birre/tradizionali/menabrea/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:20:18.560Z"
+  },
+  "menabrea bionda|roma": {
+   "beer": "Menabrea Bionda",
+   "city": "Rome, Italy",
+   "summary": "No recent specific prices found online yet for Menabrea Bionda in shops or pubs near Rome. The beer is widely listed online through major Italian supermarkets and beverage shops like Esselunga, Coop, and Bernabei, but exact pricing was not provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Menabrea Bionda is commonly available in Italian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Menabrea La 150° Bionda | Confronta prezzi | Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/birra/prezzi-scheda-prodotto/menabrea_bionda"
+    },
+    {
+     "title": "Menabrea La 150° Bionda 24 x 33 cl | Confronta prezzi - Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/birra/prezzi-scheda-prodotto/menabrea_la_150_bionda_24_x_33_cl-v"
+    },
+    {
+     "title": "Menabrea Premium Lager Bionda 660 ml | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531122/menabrea-premium-lager-bionda-660-ml"
+    },
+    {
+     "title": "Birra bionda MENABREA 660 ML - Coop Shop",
+     "url": "https://www.coopshop.it/product/birra-bionda-660-ml-menabrea-anniversa"
+    },
+    {
+     "title": "Menabrea Bionda vendita al prezzo €1,30 - shop.rivoldrink.it",
+     "url": "https://shop.rivoldrink.it/menabrea-bionda"
+    },
+    {
+     "title": "Menabrea La 150° Bionda 33cl | Bernabei",
+     "url": "https://www.bernabei.it/menabrea-la-150-bionda-33cl"
+    },
+    {
+     "title": "Birra Bionda Menabrea, 24 bottiglie da cl.33, alc. 4,8% vol.",
+     "url": "https://www.cattaneoserafino.it/negozio/prezzi/2000-2999/birra-bionda-menabrea-24-bottiglie-cl-33-alc-48-vol/"
+    },
+    {
+     "title": "Menabrea - Bevingrosso.it",
+     "url": "https://bevingrosso.it/categoria/birre/tradizionali/menabrea/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:20:18.560Z"
+  },
+  "moretti|milan": {
+   "beer": "Moretti",
+   "city": "Milan, Italy",
+   "summary": "No specific prices for Birra Moretti are mentioned in the current search results, though it is widely listed across supermarkets like Esselunga and Coop. Evidence for exact shop and pub prices is thin since numeric costs are not provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Italian supermarkets such as Esselunga and Coop.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Birra moretti - Coop Shop",
+     "url": "https://www.coopshop.it/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti in offerta: prezzi e sconti di Dicembre 2026",
+     "url": "https://www.doveconviene.it/prodotti/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti offerta e prezzo Maxi Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/birra-moretti/maxi-supermercati"
+    },
+    {
+     "title": "Comprare Birra Moretti | Offerte e Promozioni | PromoQui",
+     "url": "https://www.promoqui.it/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti | Confronta prezzi | Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/prezzo_birra_birra_moretti.aspx"
+    },
+    {
+     "title": "Birra moretti in offerta - prezzi e sconti di 51 - kimbino.it",
+     "url": "https://www.kimbino.it/prodotti/birra-moretti/"
+    },
+    {
+     "title": "Offerte Birra Moretti a Calcio nel volantino di iper supermercati ...",
+     "url": "https://www.promoqui.it/calcio/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 6 x 33 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531153/birra-moretti-birra-ricetta-originale-6x33-cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:21:36.618Z"
+  },
+  "moretti|milano": {
+   "beer": "Moretti",
+   "city": "Milan, Italy",
+   "summary": "No specific prices for Birra Moretti are mentioned in the current search results, though it is widely listed across supermarkets like Esselunga and Coop. Evidence for exact shop and pub prices is thin since numeric costs are not provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Italian supermarkets such as Esselunga and Coop.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Birra moretti - Coop Shop",
+     "url": "https://www.coopshop.it/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti in offerta: prezzi e sconti di Dicembre 2026",
+     "url": "https://www.doveconviene.it/prodotti/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti offerta e prezzo Maxi Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/birra-moretti/maxi-supermercati"
+    },
+    {
+     "title": "Comprare Birra Moretti | Offerte e Promozioni | PromoQui",
+     "url": "https://www.promoqui.it/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti | Confronta prezzi | Trovaprezzi.it",
+     "url": "https://www.trovaprezzi.it/prezzo_birra_birra_moretti.aspx"
+    },
+    {
+     "title": "Birra moretti in offerta - prezzi e sconti di 51 - kimbino.it",
+     "url": "https://www.kimbino.it/prodotti/birra-moretti/"
+    },
+    {
+     "title": "Offerte Birra Moretti a Calcio nel volantino di iper supermercati ...",
+     "url": "https://www.promoqui.it/calcio/offerte/birra-moretti"
+    },
+    {
+     "title": "Birra Moretti Ricetta Originale 6 x 33 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531153/birra-moretti-birra-ricetta-originale-6x33-cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:21:36.618Z"
+  },
+  "peroni nastro azzurro|milan": {
+   "beer": "Peroni Nastro Azzurro",
+   "city": "Milan, Italy",
+   "summary": "No recent direct pub prices were found online, and shop pricing details lack specific numerical values for local Milan supermarkets in the current results, making evidence thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various formats like 33 cl and 62 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery platforms.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Peroni Nastro Azzurro Birra In Lattina 33 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/250262-peroni-nastro-azzurro-birra-in-lattina-33-cl.html"
+    },
+    {
+     "title": "Peroni - Nastro Azzurro Birra Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/peroni-nastro-azzurro-birra"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Sardegna Birra 62 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/274437-peroni-nastro-azzurro-sardegna-birra-62-cl.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531365/peroni-nastro-azzurro-birra-62-cl"
+    },
+    {
+     "title": "Birra Peroni Nastro Azzurro 62 cl online | Conad",
+     "url": "https://spesaonline.conad.it/p/peroni-nastro-azzurro-birra-62-cl--11444233"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra Lattina 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-lattina-50-cl/8008440000309.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-62-cl/8008440212702.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:21:53.868Z"
+  },
+  "peroni nastro azzurro|milano": {
+   "beer": "Peroni Nastro Azzurro",
+   "city": "Milan, Italy",
+   "summary": "No recent direct pub prices were found online, and shop pricing details lack specific numerical values for local Milan supermarkets in the current results, making evidence thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various formats like 33 cl and 62 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Commonly stocked in major Italian supermarkets and online grocery platforms.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "Peroni Nastro Azzurro Birra In Lattina 33 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/250262-peroni-nastro-azzurro-birra-in-lattina-33-cl.html"
+    },
+    {
+     "title": "Peroni - Nastro Azzurro Birra Lidl - VolantinoLidl.it",
+     "url": "https://volantinolidl.it/prodotto/peroni-nastro-azzurro-birra"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Sardegna Birra 62 Cl: prezzo e dove trovarlo su ...",
+     "url": "https://www.miaspesa.it/spesa/vino-birra-alcolici/peroni/274437-peroni-nastro-azzurro-sardegna-birra-62-cl.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Esselunga Spesa Online",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531365/peroni-nastro-azzurro-birra-62-cl"
+    },
+    {
+     "title": "Birra Peroni Nastro Azzurro 62 cl online | Conad",
+     "url": "https://spesaonline.conad.it/p/peroni-nastro-azzurro-birra-62-cl--11444233"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra Lattina 50 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-lattina-50-cl/8008440000309.html"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Birra 62 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/peroni-nastro-azzurro-birra-62-cl/8008440212702.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:21:53.868Z"
+  },
+  "poretti 4 luppoli|milan": {
+   "beer": "Poretti 4 Luppoli",
+   "city": "Milan, Italy",
+   "summary": "No specific prices for Poretti 4 Luppoli were listed in the available search results, though it is stocked online and in major supermarkets like Esselunga and Carrefour. Evidence for exact pricing and pub availability is currently thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "66 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint, 0.5 l"
+   },
+   "examples": [],
+   "availability": "Available online and in major Italian supermarkets such as Esselunga and Carrefour.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "BIRRA PORETTI 4 LUPPOLI - Godina Supermercato",
+     "url": "https://www.spesagodina.it/web/prodotto/birra-poretti-4-luppoli/"
+    },
+    {
+     "title": "Birrificio Angelo Poretti Non Filtrata 4 Luppoli 66 cl - Esselunga",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531082/birrificio-angelo-poretti-birra-4-luppoli-non-filtrata-da-66-cl"
+    },
+    {
+     "title": "Birrificio Angelo Poretti l'Originale 4 Luppoli 66 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/birrificio-angelo-poretti-l-originale-4-luppoli-66-cl/8007950015247.html"
+    },
+    {
+     "title": "Birra Poretti 4 Luppoli Cl 66 | Birra | Birre Premium E Super Premium ...",
+     "url": "https://www.verdecchiastore.com/birra-poretti-4-luppoli-cl-66"
+    },
+    {
+     "title": "Birrificio Angelo Poretti l'Originale 4 Luppoli 66 cl - Esselunga",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531112/birrificio-angelo-poretti-loriginale-4-luppoli-66-cl"
+    },
+    {
+     "title": "Poretti 4 Luppoli Originale 66cl | Bernabei",
+     "url": "https://www.bernabei.it/poretti-4-luppoli-originale-66cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:10.907Z"
+  },
+  "poretti 4 luppoli|milano": {
+   "beer": "Poretti 4 Luppoli",
+   "city": "Milan, Italy",
+   "summary": "No specific prices for Poretti 4 Luppoli were listed in the available search results, though it is stocked online and in major supermarkets like Esselunga and Carrefour. Evidence for exact pricing and pub availability is currently thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "66 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint, 0.5 l"
+   },
+   "examples": [],
+   "availability": "Available online and in major Italian supermarkets such as Esselunga and Carrefour.",
+   "confidence": "low",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "BIRRA PORETTI 4 LUPPOLI - Godina Supermercato",
+     "url": "https://www.spesagodina.it/web/prodotto/birra-poretti-4-luppoli/"
+    },
+    {
+     "title": "Birrificio Angelo Poretti Non Filtrata 4 Luppoli 66 cl - Esselunga",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531082/birrificio-angelo-poretti-birra-4-luppoli-non-filtrata-da-66-cl"
+    },
+    {
+     "title": "Birrificio Angelo Poretti l'Originale 4 Luppoli 66 cl | Carrefour",
+     "url": "https://www.carrefour.it/p/birrificio-angelo-poretti-l-originale-4-luppoli-66-cl/8007950015247.html"
+    },
+    {
+     "title": "Birra Poretti 4 Luppoli Cl 66 | Birra | Birre Premium E Super Premium ...",
+     "url": "https://www.verdecchiastore.com/birra-poretti-4-luppoli-cl-66"
+    },
+    {
+     "title": "Birrificio Angelo Poretti l'Originale 4 Luppoli 66 cl - Esselunga",
+     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/531112/birrificio-angelo-poretti-loriginale-4-luppoli-66-cl"
+    },
+    {
+     "title": "Poretti 4 Luppoli Originale 66cl | Bernabei",
+     "url": "https://www.bernabei.it/poretti-4-luppoli-originale-66cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:10.907Z"
+  },
+  "ichnusa|milan": {
+   "beer": "Ichnusa",
+   "city": "Milan, Italy",
+   "summary": "You can find Ichnusa on sale in shops starting around 0.95 EUR to 0.99 EUR at supermarkets like Coop and Eurospar, while other stores like Pim Supermercati list offers up to 2.49 EUR. Evidence for pub prices is not available, but shop offers are widely found in major Italian supermarket chains. The price data is based on current December 2026 promotional flyers.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.95,
+    "high": 2.49,
+    "size": "33 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Coop, Eurospar",
+     "kind": "shop",
+     "price": 0.99,
+     "size": "33 cl",
+     "when": "16/12 to 24/12/2026"
+    },
+    {
+     "place": "Pim Supermercati",
+     "kind": "shop",
+     "price": 2.49,
+     "size": "33 cl",
+     "when": "December 2026"
+    },
+    {
+     "place": "Coop Superstore",
+     "kind": "shop",
+     "price": 0.95,
+     "size": "33 cl",
+     "when": "September 2026"
+    }
+   ],
+   "availability": "It is commonly stocked in major national supermarket chains across Italy such as Coop, Eurospar, and Carrefour.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "ICHNUSA in offerta • A partire da 0,99 - Tutti Sconti",
+     "url": "https://tutti-sconti.it/prodotti/ichnusa"
+    },
+    {
+     "title": "Ichnusa offerta e prezzo Pim Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/ichnusa/pim-supermercati"
+    },
+    {
+     "title": "Birra Ichnusa, ultime offerte e promozioni - Promozioni24",
+     "url": "https://www.promozioni24.it/offerte/birra-ichnusa"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:28.092Z"
+  },
+  "ichnusa|milano": {
+   "beer": "Ichnusa",
+   "city": "Milan, Italy",
+   "summary": "You can find Ichnusa on sale in shops starting around 0.95 EUR to 0.99 EUR at supermarkets like Coop and Eurospar, while other stores like Pim Supermercati list offers up to 2.49 EUR. Evidence for pub prices is not available, but shop offers are widely found in major Italian supermarket chains. The price data is based on current December 2026 promotional flyers.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.95,
+    "high": 2.49,
+    "size": "33 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Coop, Eurospar",
+     "kind": "shop",
+     "price": 0.99,
+     "size": "33 cl",
+     "when": "16/12 to 24/12/2026"
+    },
+    {
+     "place": "Pim Supermercati",
+     "kind": "shop",
+     "price": 2.49,
+     "size": "33 cl",
+     "when": "December 2026"
+    },
+    {
+     "place": "Coop Superstore",
+     "kind": "shop",
+     "price": 0.95,
+     "size": "33 cl",
+     "when": "September 2026"
+    }
+   ],
+   "availability": "It is commonly stocked in major national supermarket chains across Italy such as Coop, Eurospar, and Carrefour.",
+   "confidence": "medium",
+   "cc": "IT",
+   "sources": [
+    {
+     "title": "ICHNUSA in offerta • A partire da 0,99 - Tutti Sconti",
+     "url": "https://tutti-sconti.it/prodotti/ichnusa"
+    },
+    {
+     "title": "Ichnusa offerta e prezzo Pim Supermercati - dic 2026",
+     "url": "https://www.offertevolantini.it/offerte/ichnusa/pim-supermercati"
+    },
+    {
+     "title": "Birra Ichnusa, ultime offerte e promozioni - Promozioni24",
+     "url": "https://www.promozioni24.it/offerte/birra-ichnusa"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:28.092Z"
+  },
+  "pilsner urquell|prague": {
+   "beer": "Pilsner Urquell",
+   "city": "Prague, Czechia",
+   "summary": "Pilsner Urquell is widely available in Czech shops, with promotional prices found starting around 24.90 to 28.90 CZK for a 0.5l can or bottle at stores like JIP, Kaufland, and COOP. Pub prices were not mentioned in the search results, and evidence for on-premise drinking is absent.",
+   "currency": "CZK",
+   "shop": {
+    "low": 24.9,
+    "high": 28.9,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "JIP",
+     "kind": "shop",
+     "price": 24.9,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Kaufland",
+     "kind": "shop",
+     "price": 28.9,
+     "size": "plech (can)",
+     "when": "listing"
+    },
+    {
+     "place": "COOP JEDNOTA",
+     "kind": "shop",
+     "price": 28.9,
+     "size": "0.5 l",
+     "when": "16.12.2026 - 3.1.2027"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets, hypermarkets, and local Czech grocery stores.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Pilsner Urquell v akci: 8 produktů, až −24 % | Cenito",
+     "url": "https://cenito.cz/znacka/pilsner-urquell"
+    },
+    {
+     "title": "Pivo Pilsner Urquell v akci levně | Kupi.cz",
+     "url": "https://www.kupi.cz/sleva/pivo-pilsner-urquell"
+    },
+    {
+     "title": "28,90 Kč • PILSNER URQUELL v akci - COOP JEDNOTA - Kompas Slev",
+     "url": "https://kompasslev.cz/produkty/pilsner-urquell?store=coop-jednota"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:45.231Z"
+  },
+  "pilsner urquell|praha": {
+   "beer": "Pilsner Urquell",
+   "city": "Prague, Czechia",
+   "summary": "Pilsner Urquell is widely available in Czech shops, with promotional prices found starting around 24.90 to 28.90 CZK for a 0.5l can or bottle at stores like JIP, Kaufland, and COOP. Pub prices were not mentioned in the search results, and evidence for on-premise drinking is absent.",
+   "currency": "CZK",
+   "shop": {
+    "low": 24.9,
+    "high": 28.9,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "JIP",
+     "kind": "shop",
+     "price": 24.9,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Kaufland",
+     "kind": "shop",
+     "price": 28.9,
+     "size": "plech (can)",
+     "when": "listing"
+    },
+    {
+     "place": "COOP JEDNOTA",
+     "kind": "shop",
+     "price": 28.9,
+     "size": "0.5 l",
+     "when": "16.12.2026 - 3.1.2027"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets, hypermarkets, and local Czech grocery stores.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Pilsner Urquell v akci: 8 produktů, až −24 % | Cenito",
+     "url": "https://cenito.cz/znacka/pilsner-urquell"
+    },
+    {
+     "title": "Pivo Pilsner Urquell v akci levně | Kupi.cz",
+     "url": "https://www.kupi.cz/sleva/pivo-pilsner-urquell"
+    },
+    {
+     "title": "28,90 Kč • PILSNER URQUELL v akci - COOP JEDNOTA - Kompas Slev",
+     "url": "https://kompasslev.cz/produkty/pilsner-urquell?store=coop-jednota"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:22:45.231Z"
+  },
+  "kozel dark|prague": {
+   "beer": "Kozel Dark",
+   "city": "Prague, Czechia",
+   "summary": "No recent prices in CZK for Kozel Dark were found online in the provided sources, as the available Tesco listings use foreign currency. It is commonly available in supermarkets and in kegs for pubs.",
+   "currency": "CZK",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "It is widely stocked in supermarkets and available in kegs.",
+   "confidence": "low",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Velkopopovický Kozel Dark Tap Beer 500ml - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/en-CZ/products/120823497"
+    },
+    {
+     "title": "Velkopopovický Kozel Dark Tap Beer 500ml - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/en-CZ/products/2001120823497"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:02.202Z"
+  },
+  "kozel dark|praha": {
+   "beer": "Kozel Dark",
+   "city": "Prague, Czechia",
+   "summary": "No recent prices in CZK for Kozel Dark were found online in the provided sources, as the available Tesco listings use foreign currency. It is commonly available in supermarkets and in kegs for pubs.",
+   "currency": "CZK",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "It is widely stocked in supermarkets and available in kegs.",
+   "confidence": "low",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Velkopopovický Kozel Dark Tap Beer 500ml - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/en-CZ/products/120823497"
+    },
+    {
+     "title": "Velkopopovický Kozel Dark Tap Beer 500ml - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/en-CZ/products/2001120823497"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:02.202Z"
+  },
+  "budweiser budvar|prague": {
+   "beer": "Budweiser Budvar",
+   "city": "Prague, Czechia",
+   "summary": "Budweiser Budvar is widely available in Czech supermarkets and shops, with typical prices ranging from around 12 to 32 CZK for a 0.5L bottle or can, depending on promotions and the specific variant. For instance, Tesco lists the 0.5L Original lager at a regular price of 31.90 CZK and a promotional Clubcard price of 19.90 CZK, while promotional prices can drop as low as 11.90 CZK for the výčepní version at COOP. No pub or bar prices were found in the current listings.",
+   "currency": "CZK",
+   "shop": {
+    "low": 11.9,
+    "high": 31.9,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "COOP",
+     "kind": "shop",
+     "price": 11.9,
+     "size": "0.5 l",
+     "when": "2026-12-16"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 19.9,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 31.9,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major supermarkets and grocery stores across Czechia such as Albert, Penny Market, COOP, and Tesco.",
+   "confidence": "high",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Budweiser Budvar Budvar výčepní · ojeb.cz",
+     "url": "https://www.ojeb.cz/akce/coop-2026-12-16/budweiser-budvar-budvar-vycepni-0-5l"
+    },
+    {
+     "title": "Pivo světlé výčepní Budweiser Budvar v akci levně | Kupi.cz",
+     "url": "https://www.kupi.cz/sleva/pivo-svetle-vycepni-budweiser-budvar"
+    },
+    {
+     "title": "Budweiser Budvar Original pivo ležák světlé 0,5l - Tesco",
+     "url": "https://nakup.itesco.cz/shop/cs-CZ/products/2001005109000"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:40.613Z"
+  },
+  "budweiser budvar|praha": {
+   "beer": "Budweiser Budvar",
+   "city": "Prague, Czechia",
+   "summary": "Budweiser Budvar is widely available in Czech supermarkets and shops, with typical prices ranging from around 12 to 32 CZK for a 0.5L bottle or can, depending on promotions and the specific variant. For instance, Tesco lists the 0.5L Original lager at a regular price of 31.90 CZK and a promotional Clubcard price of 19.90 CZK, while promotional prices can drop as low as 11.90 CZK for the výčepní version at COOP. No pub or bar prices were found in the current listings.",
+   "currency": "CZK",
+   "shop": {
+    "low": 11.9,
+    "high": 31.9,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "COOP",
+     "kind": "shop",
+     "price": 11.9,
+     "size": "0.5 l",
+     "when": "2026-12-16"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 19.9,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 31.9,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major supermarkets and grocery stores across Czechia such as Albert, Penny Market, COOP, and Tesco.",
+   "confidence": "high",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Budweiser Budvar Budvar výčepní · ojeb.cz",
+     "url": "https://www.ojeb.cz/akce/coop-2026-12-16/budweiser-budvar-budvar-vycepni-0-5l"
+    },
+    {
+     "title": "Pivo světlé výčepní Budweiser Budvar v akci levně | Kupi.cz",
+     "url": "https://www.kupi.cz/sleva/pivo-svetle-vycepni-budweiser-budvar"
+    },
+    {
+     "title": "Budweiser Budvar Original pivo ležák světlé 0,5l - Tesco",
+     "url": "https://nakup.itesco.cz/shop/cs-CZ/products/2001005109000"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:40.613Z"
+  },
+  "staropramen|prague": {
+   "beer": "Staropramen",
+   "city": "Prague, Czechia",
+   "summary": "Staropramen 10 is available in Czech supermarkets like Tesco, where a 0.5l bottle lists for a regular price of 21.90 CZK (with a promotional Clubcard price of 15.90 CZK). Evidence of specific pub prices is not available in the current listings. Overall price data is thin.",
+   "currency": "CZK",
+   "shop": {
+    "low": 15.9,
+    "high": 21.9,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 15.9,
+     "size": "0.5 l",
+     "when": "2026-12-08"
+    },
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 21.9,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Staropramen is widely stocked in major supermarkets and online grocery shops in Czechia, as well as in pubs and bars.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Staropramen 10 pivo výčepní světlé 0,5l - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/cs-CZ/products/200112203"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:59.190Z"
+  },
+  "staropramen|praha": {
+   "beer": "Staropramen",
+   "city": "Prague, Czechia",
+   "summary": "Staropramen 10 is available in Czech supermarkets like Tesco, where a 0.5l bottle lists for a regular price of 21.90 CZK (with a promotional Clubcard price of 15.90 CZK). Evidence of specific pub prices is not available in the current listings. Overall price data is thin.",
+   "currency": "CZK",
+   "shop": {
+    "low": 15.9,
+    "high": 21.9,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 15.9,
+     "size": "0.5 l",
+     "when": "2026-12-08"
+    },
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 21.9,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Staropramen is widely stocked in major supermarkets and online grocery shops in Czechia, as well as in pubs and bars.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Staropramen 10 pivo výčepní světlé 0,5l - Tesco Groceries",
+     "url": "https://nakup.itesco.cz/shop/cs-CZ/products/200112203"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:23:59.190Z"
+  },
+  "bernard svatecni lezak|prague": {
+   "beer": "Bernard Sváteční Ležák",
+   "city": "Prague, Czechia",
+   "summary": "Bernard Sváteční Ležák is available in 0.5l bottles starting from 26 CZK online and in specialty shops, though specific pub pricing is not mentioned in current listings. Evidence on exact current prices is thin beyond starting web prices. It is commonly found via online beverage shops and supermarkets like Globus.",
+   "currency": "CZK",
+   "shop": {
+    "low": 26,
+    "high": 27,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Zbozi.cz listings",
+     "kind": "shop",
+     "price": 26,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Svět-piva.cz",
+     "kind": "shop",
+     "price": 27,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is usually stocked in online supermarkets, beverage warehouses, and specialized beer shops.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Bernard Sváteční ležák 12° 0,5 l od 26 Kč - Zbozi.cz - Zboží.cz",
+     "url": "https://www.zbozi.cz/vyrobek/bernard-svatecni-lezak-12-0-5-l/"
+    },
+    {
+     "title": "Bernard Sváteční ležák | Světlá piva lahvová česká | Obchod ...",
+     "url": "https://obchod.svet-piva.cz/zbozi/bernard-svatecni-lezak"
+    },
+    {
+     "title": "Obchod Svět-piva.cz",
+     "url": "https://obchod.svet-piva.cz/hledat/tagy/id/21/value/Rodinn%C3%BD+pivovar+Bernard+a.s."
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:24:37.016Z"
+  },
+  "bernard svatecni lezak|praha": {
+   "beer": "Bernard Sváteční Ležák",
+   "city": "Prague, Czechia",
+   "summary": "Bernard Sváteční Ležák is available in 0.5l bottles starting from 26 CZK online and in specialty shops, though specific pub pricing is not mentioned in current listings. Evidence on exact current prices is thin beyond starting web prices. It is commonly found via online beverage shops and supermarkets like Globus.",
+   "currency": "CZK",
+   "shop": {
+    "low": 26,
+    "high": 27,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Zbozi.cz listings",
+     "kind": "shop",
+     "price": 26,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Svět-piva.cz",
+     "kind": "shop",
+     "price": 27,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is usually stocked in online supermarkets, beverage warehouses, and specialized beer shops.",
+   "confidence": "medium",
+   "cc": "CZ",
+   "sources": [
+    {
+     "title": "Bernard Sváteční ležák 12° 0,5 l od 26 Kč - Zbozi.cz - Zboží.cz",
+     "url": "https://www.zbozi.cz/vyrobek/bernard-svatecni-lezak-12-0-5-l/"
+    },
+    {
+     "title": "Bernard Sváteční ležák | Světlá piva lahvová česká | Obchod ...",
+     "url": "https://obchod.svet-piva.cz/zbozi/bernard-svatecni-lezak"
+    },
+    {
+     "title": "Obchod Svět-piva.cz",
+     "url": "https://obchod.svet-piva.cz/hledat/tagy/id/21/value/Rodinn%C3%BD+pivovar+Bernard+a.s."
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:24:37.016Z"
+  },
+  "zywiec|krakow": {
+   "beer": "Żywiec",
+   "city": "Krakow, Poland",
+   "summary": "You can find Żywiec beer in supermarkets and local shops with promotional prices starting around 2.69 PLN to 3.59 PLN for a 500 ml format. No specific pub prices were found in the results. The beer is widely stocked across major retail chains in Poland.",
+   "currency": "PLN",
+   "shop": {
+    "low": 2.69,
+    "high": 3.59,
+    "size": "500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "delikatesy.pl",
+     "kind": "shop",
+     "price": 2.69,
+     "size": "500 ml",
+     "when": "listing"
+    },
+    {
+     "place": "Blix.pl",
+     "kind": "shop",
+     "price": 3.59,
+     "size": "500 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets like Biedronka, Lidl, Kaufland, and Auchan.",
+   "confidence": "medium",
+   "cc": "PL",
+   "sources": [
+    {
+     "title": "Piwo Żywiec jasne pełne - cena - promocje - opinie - sklep - Blix.pl",
+     "url": "https://blix.pl/produkt/piwo-zywiec-jasne-pelne,42f3ac464"
+    },
+    {
+     "title": "Piwo Żywiec za jedyne 2.69 zł za 500 ml - delikatesy.pl",
+     "url": "https://www.delikatesy.pl/produkt/203505-piwo-ywiec"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:24:54.337Z"
+  },
+  "tyskie|krakow": {
+   "beer": "Tyskie",
+   "city": "Krakow, Poland",
+   "summary": "Tyskie is widely available in major supermarkets and grocery stores across Poland, with promotional shop prices starting around 2.29 PLN for a 500 ml bottle or can, and standard network prices ranging up to 4.99 PLN. No specific pub prices or examples were found in the current search results, making the pub data thin.",
+   "currency": "PLN",
+   "shop": {
+    "low": 2.29,
+    "high": 4.99,
+    "size": "500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "Commonly stocked in major supermarket chains such as Biedronka, Lidl, Netto, POLOmarket, and Stokrotka.",
+   "confidence": "medium",
+   "cc": "PL",
+   "sources": [
+    {
+     "title": "Tyskie - promocje i gazetki grudzień 2026 | Blix.pl",
+     "url": "https://blix.pl/produkty/alkohol/piwo/tyskie"
+    },
+    {
+     "title": "Tyskie Netto - promocje i gazetki grudzień 2026 | Blix.pl",
+     "url": "https://blix.pl/produkty/alkohol/piwo/tyskie/netto"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:25:13.638Z"
   }
  }
 }

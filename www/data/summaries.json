@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:18:08.230Z",
+ "updated": "2026-12-18T01:03:23.165Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -1810,6 +1810,2115 @@
    "sources": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T00:18:01.229Z"
+  },
+  "leffe blonde|ljubljana": {
+   "beer": "Leffe Blonde",
+   "city": "Ljubljana, Slovenia",
+   "summary": "In shops in and around Ljubljana, Leffe Blonde typically ranges in price from about 1.59 € to 2.99 € depending on the bottle size and retailer, such as Spar, Mercator, Tuš, and E.Leclerc. The search results contain no specific pricing data for pubs or bars. Evidence for retail shops is strong, while pub pricing is completely absent.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.59,
+    "high": 2.99,
+    "size": "0.33 l to 0.5 l bottle/can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "SPAR Online",
+     "kind": "shop",
+     "price": 1.59,
+     "size": "0.33 l",
+     "when": "listing"
+    },
+    {
+     "place": "Mercator Online",
+     "kind": "shop",
+     "price": 1.99,
+     "size": "0.33 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tuš",
+     "kind": "shop",
+     "price": 1.99,
+     "size": "0.33 l",
+     "when": "listing"
+    },
+    {
+     "place": "Drinx.si",
+     "kind": "shop",
+     "price": 2.31,
+     "size": "0.33 l",
+     "when": "listing"
+    },
+    {
+     "place": "E.Leclerc",
+     "kind": "shop",
+     "price": 2.39,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major Slovenian supermarkets and online beverage shops such as Spar, Mercator, Tuš, and E.Leclerc.",
+   "confidence": "high",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "PIVO BLONDE LEFFE, 0,33L - online.spar.si",
+     "url": "https://online.spar.si/p/pivo-blonde-leffe-033l-293854"
+    },
+    {
+     "title": "Pivo Leffe Blond, 6,6 % alkohola, 0,33 l - mercatoronline.si",
+     "url": "https://mercatoronline.si/izdelek/10957184/pivo-leffe-blond-6-6-alkohola-0-33-l"
+    },
+    {
+     "title": "Sledilnik cen živilskih in neživilskih izdelkov | Leffe | Leffe blonde ...",
+     "url": "https://sledilnik-cen.com/product/66125"
+    },
+    {
+     "title": "Pivo Leffe Blond, 6,6 % alkohola, 0,33 l — cena in primerjava | Polna ...",
+     "url": "https://polnakosarica.si/izdelek/4790"
+    },
+    {
+     "title": "Pivo Blonde svetlo Leffe 0,33 l - Drinx.si",
+     "url": "https://www.drinx.si/pivo-blonde-svetlo-leffe-0-33-l"
+    },
+    {
+     "title": "Leffe Blonde, svetlo pivo, 330 ml | Odpiralni Časi",
+     "url": "https://odpiralnicasi.com/catalogue/leffe-blonde-svetlo-pivo-330-ml-VfWJ0sbQF90oyZm_"
+    },
+    {
+     "title": "Pivo Leffe Blonde ali Ruby 0,5 l: Akcija (E.Leclerc) 21.10.",
+     "url": "https://najcena.si/akcija/pivo-leffe-blonde-ali-235888"
+    },
+    {
+     "title": "Pivo Leffe Blond, 6,6 % alkohola, 0,33 l | Odpiralni Časi",
+     "url": "https://odpiralnicasi.com/catalogue/pivo-leffe-blond-66-alkohola-033-l-BYmDT4W2Rx7Ko-Z5"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:19:40.010Z"
+  },
+  "delirium tremens|london": {
+   "beer": "Delirium Tremens",
+   "city": "London, UK",
+   "summary": "Evidence for specific current prices of Delirium Tremens in London shops and pubs is very thin in the search results, as no exact pricing figures are listed for UK venues. Online merchants like Amazon.co.uk and DrinkSupermarket stock it in formats such as 330ml bottles, but price numbers are omitted from the snippets.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "330 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is available online through UK merchants and specialty beer sites.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Delirium Tremens Belgian Blonde Strong | Compare Prices",
+     "url": "https://www.winesdirect.com/products/delirium_tremens_blonde_beer.aspx"
+    },
+    {
+     "title": "Delirium Tremens - The Belgian Beer Company",
+     "url": "https://www.thebelgianbeercompany.com/p/belgian-beers/delirium-tremens/"
+    },
+    {
+     "title": "Amazon.co.uk: Delirium Tremens",
+     "url": "https://www.amazon.co.uk/delirium-tremens/s?k=delirium%20tremens"
+    },
+    {
+     "title": "Delirium Tremens Ale 24x 330ml - DrinkSupermarket",
+     "url": "https://www.drinksupermarket.com/delirium-tremens-ale-24x-330ml-case"
+    },
+    {
+     "title": "Delirium Tremens Beer, 6 x 330 ml : Amazon.co.uk: Grocery",
+     "url": "https://www.amazon.co.uk/Delirium-Tremens-Beer-330/dp/B00YOWE4YI"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:19:57.985Z"
+  },
+  "beavertown neck oil|london": {
+   "beer": "Beavertown Neck Oil",
+   "city": "London, UK",
+   "summary": "Beavertown Neck Oil is widely available in major UK supermarkets like Tesco, Asda, Morrisons, and Sainsbury's, typically ranging from £5.50 to £8.50 for a 4-pack of 330ml cans or £12.00 to £16.75 for a 10-pack. Promotional discounts are frequently available via loyalty schemes like Tesco Clubcard or Sainsbury's Nectar. There is no pub or bar pricing data included in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 5.5,
+    "high": 16.75,
+    "size": "4 x 330 ml or 10 x 330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 5.5,
+     "size": "4 x 330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 12,
+     "size": "10 x 330ml",
+     "when": "2026-12-17"
+    },
+    {
+     "place": "Trolley.co.uk price comparison",
+     "kind": "shop",
+     "price": 5.5,
+     "size": "4 x 330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk price comparison",
+     "kind": "shop",
+     "price": 12,
+     "size": "10 x 330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets including Tesco, Asda, Morrisons, Sainsbury's, and Waitrose.",
+   "confidence": "high",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Beavertown Neck Oil Session IPA (10 x 330ml) - Compare Prices & Where ...",
+     "url": "https://www.trolley.co.uk/product/beavertown-neck-oil-session-ipa/UXW341"
+    },
+    {
+     "title": "Beavertown Neck Oil Session Ipa 4X330ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/308838966"
+    },
+    {
+     "title": "Neck Oil Price UK — Tesco, Morrisons & Asda | Beer Sniper",
+     "url": "https://beersniper.co.uk/neck-oil"
+    },
+    {
+     "title": "Beavertown Neck Oil Session IPA 4.3% (4 x 330ml) - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/beavertown-neck-oil-session-ipa-4-3/UCV953"
+    },
+    {
+     "title": "Beavertown Neck Oil Session IPA 4 x 330ml - ASDA Groceries",
+     "url": "https://www.asda.com/groceries/product/ipas/beavertown-neck-oil-session-ipa-4-x-330ml/9064096"
+    },
+    {
+     "title": "Beavertown Neck Oil Session IPA 4x330ml - Sainsbury's",
+     "url": "https://www.sainsburys.co.uk/groceries/product/beavertown-neck-oil-session-ipa-4x330ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:20:16.484Z"
+  },
+  "guinness draught|dublin": {
+   "beer": "Guinness Draught",
+   "city": "Dublin, Ireland",
+   "summary": "Guinness Draught is widely available in Irish supermarkets such as SuperValu, Dunnes Stores, and Carry Out Off Licence, with multican packs generally priced between roughly €19.88 and €30.00. No pub prices are provided in the search results, so pub pricing is unavailable. Evidence is solid for national supermarket multi-packs but lacks bar listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 19.88,
+    "high": 30,
+    "size": "12 x 500 ml or 15 x 500 ml cans"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "SuperValu",
+     "kind": "shop",
+     "price": 24.85,
+     "size": "15 x 500 ml cans",
+     "when": "listing"
+    },
+    {
+     "place": "Dunnes Stores",
+     "kind": "shop",
+     "price": 19.88,
+     "size": "12 x 500 ml cans",
+     "when": "listing"
+    },
+    {
+     "place": "Carry Out Off Licence",
+     "kind": "shop",
+     "price": 9.99,
+     "size": "4 x 500 ml cans",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Irish supermarkets and off-licences.",
+   "confidence": "medium",
+   "cc": "IE",
+   "sources": [
+    {
+     "title": "Guinness Draught Can 15 Pack (500 ml) - Storefront EN - SuperValu",
+     "url": "https://shop.supervalu.ie/product/guinness-draught-can-15-pack-500-ml-id-1765383001"
+    },
+    {
+     "title": "Guinness Draught Cold and Smooth 12 x 500ml Cans",
+     "url": "https://www.dunnesstoresgrocery.com/product/guinness-draught-cold-and-smooth-12-x-500ml-cans-id-100301109"
+    },
+    {
+     "title": "Guinness | Carry Out Off Licence",
+     "url": "https://www.carryout.ie/c/guinness/329"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:20:34.829Z"
+  },
+  "smithwick's|dublin": {
+   "beer": "Smithwick's",
+   "city": "Dublin, Ireland",
+   "summary": "Evidence for specific shop prices in Dublin is thin, but pub prices average €6.63 across Dublin pubs according to recent data. Tesco lists 500ml bottles at £3.50 (regular) and 4-packs for £9. Smithwick's is commonly found in Irish supermarkets and pubs.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": 5.8,
+    "high": 7,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Dublin Pubs",
+     "kind": "bar",
+     "price": 6.63,
+     "size": "pint",
+     "when": "2026-06-26"
+    },
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 3.5,
+     "size": "500 ml bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available in supermarkets and pubs across Dublin and Ireland.",
+   "confidence": "medium",
+   "cc": "IE",
+   "sources": [
+    {
+     "title": "Smithwick's Irish Red Ale 4 X 500Ml - Tesco Groceries",
+     "url": "https://www.tesco.ie/shop/en-IE/products/315964949"
+    },
+    {
+     "title": "Smithwicks Bottle 500Ml - Tesco Groceries",
+     "url": "https://www.tesco.ie/shop/en-IE/products/275931525"
+    },
+    {
+     "title": "How much is Smithwick's in Dublin? - GetPint",
+     "url": "https://www.getpint.ie/how-much-is-a-pint/county-dublin/smithwicks"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:20:52.714Z"
+  },
+  "heineken|dublin": {
+   "beer": "Heineken",
+   "city": "Dublin, Ireland",
+   "summary": "Evidence for specific shop prices is present via SuperValu with a 650ml bottle priced at €3.25, while Tesco and other supermarkets stock various multi-packs though explicit numerical prices in Euros for those packs are not provided in the snippets. No pub or bar pricing data is available in the search results. Heineken is commonly found in major supermarkets and off-licences across Ireland.",
+   "currency": "EUR",
+   "shop": {
+    "low": 3.25,
+    "high": 3.25,
+    "size": "650 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "SuperValu",
+     "kind": "shop",
+     "price": 3.25,
+     "size": "650 ml bottle",
+     "when": "2026-12-16"
+    }
+   ],
+   "availability": "Heineken is widely stocked in major Irish supermarkets such as Tesco, SuperValu, and Dunnes Stores, as well as off-licences like Carry Out.",
+   "confidence": "medium",
+   "cc": "IE",
+   "sources": [
+    {
+     "title": "Heineken 20 X 330Ml Bottle - Tesco Groceries",
+     "url": "https://www.tesco.ie/shop/en-IE/products/262159388"
+    },
+    {
+     "title": "Heineken Bottles 6 X 330Ml - Tesco Groceries",
+     "url": "https://www.tesco.ie/shop/en-IE/products/250059110"
+    },
+    {
+     "title": "Heineken Lager Bottle (650 ml) - Storefront EN",
+     "url": "https://shop.supervalu.ie/product/heineken-lager-bottle-650-ml-id-1500362000"
+    },
+    {
+     "title": "Heineken Lager Bottles 12 Pack (330 ml) - Storefront EN - SuperValu",
+     "url": "https://shop.supervalu.ie/product/heineken-lager-bottles-12-pack-330-ml-id-1021867000"
+    },
+    {
+     "title": "Heineken prices: which shop is cheapest | FairPrice",
+     "url": "https://fairprice.ie/brands/heineken"
+    },
+    {
+     "title": "Heineken Original Pure Malt Lager 20 x 330ml - Dunnes Stores",
+     "url": "https://www.dunnesstoresgrocery.com/product/heineken-lager-beer-20-x-330ml-id-100714272"
+    },
+    {
+     "title": "Heineken Premium Lager beer 6 x 330 ml bottle - Dunnes Stores",
+     "url": "https://www.dunnesstoresgrocery.com/product/heineken-lager-beer-6-x-330ml-100512963"
+    },
+    {
+     "title": "Heineken Price Comparison Ireland | TrolleySpy",
+     "url": "https://trolleyspy.ie/compare/heineken/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:21:10.738Z"
+  },
+  "augustiner lagerbier hell|munich": {
+   "beer": "Augustiner Lagerbier Hell",
+   "city": "Munich, Germany",
+   "summary": "Augustiner Lagerbier Hell is available in shops starting from around 19,99 EUR for a 20 x 0,5l crate, or about 2,00 EUR to 2,99 EUR for individual 0,5l bottles. It is commonly found in beverage markets and supermarkets like REWE and Globus. Evidence for pub and bar prices is thin as no specific gastropub prices were provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 19.99,
+    "high": 24.99,
+    "size": "20 x 0,5l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis (Deals)",
+     "kind": "shop",
+     "price": 19.99,
+     "size": "20 x 0,5l Kiste",
+     "when": "listing"
+    },
+    {
+     "place": "Aktionspreis (Deals)",
+     "kind": "shop",
+     "price": 2,
+     "size": "0,5l bottle",
+     "when": "listing"
+    },
+    {
+     "place": "gls-eberlein.de",
+     "kind": "shop",
+     "price": 23.79,
+     "size": "20 x 0,5l crate",
+     "when": "listing"
+    },
+    {
+     "place": "idealo.de",
+     "kind": "shop",
+     "price": 2.99,
+     "size": "0,5l bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely stocked in beverage markets, online shops, and supermarkets across Germany and Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Augustiner Lagerbier Hell Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-lagerbier-hell-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Bier Lagerbier Hell 0,5l Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-bier-lagerbier-hell-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Hell Lagerbier (20x0,5l) - gls-eberlein.de",
+     "url": "https://www.gls-eberlein.de/Getraenke/Bier/Pils/Augustiner-Hell-Lagerbier-20x0-5l::4072.html"
+    },
+    {
+     "title": "Augustiner Hell | Preisvergleich bei idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/Liste/124569540/augustiner-hell.html"
+    },
+    {
+     "title": "Augustiner Lagerbier Hell 0,5l ab 2,99 - idealo",
+     "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/5609268_-lagerbier-hell-0-5l-augustiner.html"
+    },
+    {
+     "title": "Augustiner Lager Hell 20x0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/augustiner-lager-hell-20x0-5l/5244382"
+    },
+    {
+     "title": "Lagerbier, hell 5,2 % von Augustiner ⮞ Ansehen | Globus",
+     "url": "https://produkte.globus.de/getraenke/bier/bier/4105250220010/lagerbier-hell-5-2-20x-0-500-liter"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:21:36.429Z"
+  },
+  "augustiner lagerbier hell|munchen": {
+   "beer": "Augustiner Lagerbier Hell",
+   "city": "Munich, Germany",
+   "summary": "Augustiner Lagerbier Hell is available in shops starting from around 19,99 EUR for a 20 x 0,5l crate, or about 2,00 EUR to 2,99 EUR for individual 0,5l bottles. It is commonly found in beverage markets and supermarkets like REWE and Globus. Evidence for pub and bar prices is thin as no specific gastropub prices were provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 19.99,
+    "high": 24.99,
+    "size": "20 x 0,5l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis (Deals)",
+     "kind": "shop",
+     "price": 19.99,
+     "size": "20 x 0,5l Kiste",
+     "when": "listing"
+    },
+    {
+     "place": "Aktionspreis (Deals)",
+     "kind": "shop",
+     "price": 2,
+     "size": "0,5l bottle",
+     "when": "listing"
+    },
+    {
+     "place": "gls-eberlein.de",
+     "kind": "shop",
+     "price": 23.79,
+     "size": "20 x 0,5l crate",
+     "when": "listing"
+    },
+    {
+     "place": "idealo.de",
+     "kind": "shop",
+     "price": 2.99,
+     "size": "0,5l bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely stocked in beverage markets, online shops, and supermarkets across Germany and Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Augustiner Lagerbier Hell Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-lagerbier-hell-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Bier Lagerbier Hell 0,5l Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-bier-lagerbier-hell-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Hell Lagerbier (20x0,5l) - gls-eberlein.de",
+     "url": "https://www.gls-eberlein.de/Getraenke/Bier/Pils/Augustiner-Hell-Lagerbier-20x0-5l::4072.html"
+    },
+    {
+     "title": "Augustiner Hell | Preisvergleich bei idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/Liste/124569540/augustiner-hell.html"
+    },
+    {
+     "title": "Augustiner Lagerbier Hell 0,5l ab 2,99 - idealo",
+     "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/5609268_-lagerbier-hell-0-5l-augustiner.html"
+    },
+    {
+     "title": "Augustiner Lager Hell 20x0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/augustiner-lager-hell-20x0-5l/5244382"
+    },
+    {
+     "title": "Lagerbier, hell 5,2 % von Augustiner ⮞ Ansehen | Globus",
+     "url": "https://produkte.globus.de/getraenke/bier/bier/4105250220010/lagerbier-hell-5-2-20x-0-500-liter"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:21:36.429Z"
+  },
+  "erdinger weissbier|munich": {
+   "beer": "Erdinger Weißbier",
+   "city": "Munich, Germany",
+   "summary": "Erdinger Weißbier is widely available in supermarkets and beverage markets in and around Munich, with crate deals starting from 12.49 EUR for a 20 x 0.5l case. Specific exact pub or bar prices for the classic variant are not explicitly detailed in the text, though some related variants or locations mention specific menu pricing like 3.50 EUR. Evidence for precise individual bottle or pub prices for the classic beer is relatively thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 12.49,
+    "high": null,
+    "size": "20 x 0,5l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis / Supermarkets",
+     "kind": "shop",
+     "price": 12.49,
+     "size": "20 x 0,5l Kiste",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in supermarkets and beverage markets like REWE, EDEKA, and trinkgut, and served in traditional pubs and beer gardens.",
+   "confidence": "low",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Erdinger Weißbier | Bier | Aktuelle Angebote | trinkgut",
+     "url": "https://www.trinkgut.de/aktuelle-angebote/erdinger-weissbier"
+    },
+    {
+     "title": "Erdinger Weissbier 6x0,33l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/erdinger-weissbier-6x0-33l/5724058"
+    },
+    {
+     "title": "Erdinger Weißbier Kasten Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/erdinger-weissbier-kasten-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Erdinger Weißbier (Mehrweg) (20 x 0,50 l) - combi.de",
+     "url": "https://www.combi.de/erdinger_weissbier_%28mehrweg%29_4504012533.html"
+    },
+    {
+     "title": "Brauerei Erdinger Weißbier: Speisekarte & Preise - Kompass",
+     "url": "https://kompass.gastrorocket.de/lokal/brauerei-erdinger-weissbier-erding-275181"
+    },
+    {
+     "title": "Erdinger Bier (2026) zum Bestpreis | idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/ProductCategory/16615F3479263.html"
+    },
+    {
+     "title": "Erdinger Weizenbier (2026) zum Bestpreis | idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/ProductCategory/16615F3479263-3482185.html"
+    },
+    {
+     "title": "Erdinger Weißbier 24x0,5L - EDEKA24",
+     "url": "https://www.edeka24.de/vorrat/Erdinger-Weissbier-24x0-5L.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:02.199Z"
+  },
+  "erdinger weissbier|munchen": {
+   "beer": "Erdinger Weißbier",
+   "city": "Munich, Germany",
+   "summary": "Erdinger Weißbier is widely available in supermarkets and beverage markets in and around Munich, with crate deals starting from 12.49 EUR for a 20 x 0.5l case. Specific exact pub or bar prices for the classic variant are not explicitly detailed in the text, though some related variants or locations mention specific menu pricing like 3.50 EUR. Evidence for precise individual bottle or pub prices for the classic beer is relatively thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 12.49,
+    "high": null,
+    "size": "20 x 0,5l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis / Supermarkets",
+     "kind": "shop",
+     "price": 12.49,
+     "size": "20 x 0,5l Kiste",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in supermarkets and beverage markets like REWE, EDEKA, and trinkgut, and served in traditional pubs and beer gardens.",
+   "confidence": "low",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Erdinger Weißbier | Bier | Aktuelle Angebote | trinkgut",
+     "url": "https://www.trinkgut.de/aktuelle-angebote/erdinger-weissbier"
+    },
+    {
+     "title": "Erdinger Weissbier 6x0,33l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/erdinger-weissbier-6x0-33l/5724058"
+    },
+    {
+     "title": "Erdinger Weißbier Kasten Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/erdinger-weissbier-kasten-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Erdinger Weißbier (Mehrweg) (20 x 0,50 l) - combi.de",
+     "url": "https://www.combi.de/erdinger_weissbier_%28mehrweg%29_4504012533.html"
+    },
+    {
+     "title": "Brauerei Erdinger Weißbier: Speisekarte & Preise - Kompass",
+     "url": "https://kompass.gastrorocket.de/lokal/brauerei-erdinger-weissbier-erding-275181"
+    },
+    {
+     "title": "Erdinger Bier (2026) zum Bestpreis | idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/ProductCategory/16615F3479263.html"
+    },
+    {
+     "title": "Erdinger Weizenbier (2026) zum Bestpreis | idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/ProductCategory/16615F3479263-3482185.html"
+    },
+    {
+     "title": "Erdinger Weißbier 24x0,5L - EDEKA24",
+     "url": "https://www.edeka24.de/vorrat/Erdinger-Weissbier-24x0-5L.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:02.199Z"
+  },
+  "paulaner hefe-weissbier|munich": {
+   "beer": "Paulaner Hefe-Weißbier",
+   "city": "Munich, Germany",
+   "summary": "The provided search results do not state specific pub or bar prices for Paulaner Hefe-Weißbier in or near Munich. For shops, crate deals of 20 x 0.5l are available starting around 13.99 € up to 16.99 €, and individual promotional bottles can be found around 1.29 € to 1.40 €. It is commonly stocked in national supermarkets, beverage stores (Getränkemärkte), and online delivery services.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.29,
+    "high": 16.99,
+    "size": "0.5 l bottle or 20 x 0.5 l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis / Supermarkets",
+     "kind": "shop",
+     "price": 13.99,
+     "size": "20 x 0,5l Kasten",
+     "when": "listing"
+    },
+    {
+     "place": "Getränke Quelle",
+     "kind": "shop",
+     "price": 16.99,
+     "size": "20 x 0,5l Kiste",
+     "when": "30.11. - 12.12.2026"
+    },
+    {
+     "place": "Aktionspreis",
+     "kind": "shop",
+     "price": 1.4,
+     "size": "0,5l bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Alkoholpreis",
+     "kind": "shop",
+     "price": 1.29,
+     "size": "0,5l bottle",
+     "when": "2026"
+    }
+   ],
+   "availability": "Commonly stocked in supermarkets, beverage markets (Getränkemärkte), and online beverage delivery services across Germany.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Paulaner Kasten Angebote 20 x 0,5l | Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/angebote/paulaner-kasten-20-x-0-5l"
+    },
+    {
+     "title": "Paulaner Hefe-Weißbier versch. Sorten… - Getränke Quelle",
+     "url": "https://getraenke-quelle.net/angebote/paulaner-hefe-weissbier-versch-sorten-20-x-0-5-glas-kiste"
+    },
+    {
+     "title": "Paulaner Hefe-Weißbier Dunkel 0,5l Angebote | Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/paulaner-hefe-weissbier-dunkel-0-5l-angebote"
+    },
+    {
+     "title": "Paulaner Hefeweizen Angebot diese Woche: 1,29 € 2026",
+     "url": "https://alkoholpreis.de/paulaner-hefeweizen-angebot-diese-woche/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:28.001Z"
+  },
+  "paulaner hefe-weissbier|munchen": {
+   "beer": "Paulaner Hefe-Weißbier",
+   "city": "Munich, Germany",
+   "summary": "The provided search results do not state specific pub or bar prices for Paulaner Hefe-Weißbier in or near Munich. For shops, crate deals of 20 x 0.5l are available starting around 13.99 € up to 16.99 €, and individual promotional bottles can be found around 1.29 € to 1.40 €. It is commonly stocked in national supermarkets, beverage stores (Getränkemärkte), and online delivery services.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.29,
+    "high": 16.99,
+    "size": "0.5 l bottle or 20 x 0.5 l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis / Supermarkets",
+     "kind": "shop",
+     "price": 13.99,
+     "size": "20 x 0,5l Kasten",
+     "when": "listing"
+    },
+    {
+     "place": "Getränke Quelle",
+     "kind": "shop",
+     "price": 16.99,
+     "size": "20 x 0,5l Kiste",
+     "when": "30.11. - 12.12.2026"
+    },
+    {
+     "place": "Aktionspreis",
+     "kind": "shop",
+     "price": 1.4,
+     "size": "0,5l bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Alkoholpreis",
+     "kind": "shop",
+     "price": 1.29,
+     "size": "0,5l bottle",
+     "when": "2026"
+    }
+   ],
+   "availability": "Commonly stocked in supermarkets, beverage markets (Getränkemärkte), and online beverage delivery services across Germany.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Paulaner Kasten Angebote 20 x 0,5l | Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/angebote/paulaner-kasten-20-x-0-5l"
+    },
+    {
+     "title": "Paulaner Hefe-Weißbier versch. Sorten… - Getränke Quelle",
+     "url": "https://getraenke-quelle.net/angebote/paulaner-hefe-weissbier-versch-sorten-20-x-0-5-glas-kiste"
+    },
+    {
+     "title": "Paulaner Hefe-Weißbier Dunkel 0,5l Angebote | Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/paulaner-hefe-weissbier-dunkel-0-5l-angebote"
+    },
+    {
+     "title": "Paulaner Hefeweizen Angebot diese Woche: 1,29 € 2026",
+     "url": "https://alkoholpreis.de/paulaner-hefeweizen-angebot-diese-woche/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:28.001Z"
+  },
+  "hofbrau original|munich": {
+   "beer": "Hofbräu Original",
+   "city": "Munich, Germany",
+   "summary": "Hofbräu Original is available online and in supermarkets like REWE as well as at the Hofbräuhaus in Munich. A 0.5-liter bottle is available online for 2.09 EUR, while a Maß (1 liter) at the Hofbräuhaus costs 11.60 EUR. Exact numerical pricing for standard supermarket shelves is not explicitly detailed with specific numbers beyond online listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.09,
+    "high": 2.09,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": 11.6,
+    "high": 11.6,
+    "size": "Maß (1 l)"
+   },
+   "examples": [
+    {
+     "place": "BierSelect.de",
+     "kind": "shop",
+     "price": 2.09,
+     "size": "0.5 Liter",
+     "when": "listing"
+    },
+    {
+     "place": "Hofbräuhaus am Platzl",
+     "kind": "bar",
+     "price": 11.6,
+     "size": "Maß (1 l)",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly found online, in supermarkets like REWE, and poured at the Hofbräuhaus in Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Hofbräuhaus München: Öffnungszeiten, Preise, Reservierung",
+     "url": "https://muenchner.info/hofbraeuhaus/"
+    },
+    {
+     "title": "Hofbräu München Original 0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/hofbraeu-muenchen-original-0-5l/2326728"
+    },
+    {
+     "title": "Hofbräu Original 0,5 Liter | Hofbräu München bei BierSelect.de, 2,09 €",
+     "url": "https://bierselect.de/Hofbraeu-Original-05-Liter"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:53.354Z"
+  },
+  "hofbrau original|munchen": {
+   "beer": "Hofbräu Original",
+   "city": "Munich, Germany",
+   "summary": "Hofbräu Original is available online and in supermarkets like REWE as well as at the Hofbräuhaus in Munich. A 0.5-liter bottle is available online for 2.09 EUR, while a Maß (1 liter) at the Hofbräuhaus costs 11.60 EUR. Exact numerical pricing for standard supermarket shelves is not explicitly detailed with specific numbers beyond online listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.09,
+    "high": 2.09,
+    "size": "0.5 l bottle"
+   },
+   "pub": {
+    "low": 11.6,
+    "high": 11.6,
+    "size": "Maß (1 l)"
+   },
+   "examples": [
+    {
+     "place": "BierSelect.de",
+     "kind": "shop",
+     "price": 2.09,
+     "size": "0.5 Liter",
+     "when": "listing"
+    },
+    {
+     "place": "Hofbräuhaus am Platzl",
+     "kind": "bar",
+     "price": 11.6,
+     "size": "Maß (1 l)",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly found online, in supermarkets like REWE, and poured at the Hofbräuhaus in Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Hofbräuhaus München: Öffnungszeiten, Preise, Reservierung",
+     "url": "https://muenchner.info/hofbraeuhaus/"
+    },
+    {
+     "title": "Hofbräu München Original 0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/hofbraeu-muenchen-original-0-5l/2326728"
+    },
+    {
+     "title": "Hofbräu Original 0,5 Liter | Hofbräu München bei BierSelect.de, 2,09 €",
+     "url": "https://bierselect.de/Hofbraeu-Original-05-Liter"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:22:53.354Z"
+  },
+  "erdinger dunkel|munich": {
+   "beer": "Erdinger Dunkel",
+   "city": "Munich, Germany",
+   "summary": "Erdinger Dunkel is commonly available in shops and beverage delivery services in the Munich area, typically sold in crates of 20 x 0.5l bottles or as individual 0.5l bottles. Promotional crate prices start around 12.49 EUR, with standard or delivery service prices ranging up to 24.45 EUR, and individual 0.5l bottles reported at around 1.49 EUR at EDEKA. There is no reliable pricing data available for pubs and bars in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.49,
+    "high": 24.45,
+    "size": "0.5 l bottle or 20 x 0.5 l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "null"
+   },
+   "examples": [
+    {
+     "place": "EDEKA Center",
+     "kind": "shop",
+     "price": 17.89,
+     "size": "Kasten 10 L (20 x 0.5 l)",
+     "when": "listing"
+    },
+    {
+     "place": "EDEKA",
+     "kind": "shop",
+     "price": 1.49,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Getränke Singh München",
+     "kind": "shop",
+     "price": 24.45,
+     "size": "Kasten 20 x 0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in supermarkets (such as EDEKA and REWE) and local beverage delivery services in and around Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Erdinger Dunkel Kasten Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/erdinger-dunkel-kasten-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Erdinger Weißbier Dunkel: Preis, Angebote, Kalorien & Nutri-Score",
+     "url": "https://www.supermarktcheck.de/product/4455-erdinger-weissbier-"
+    },
+    {
+     "title": "ERDINGER WEISSBRÄU Dunkel 0,5 l: Preis, Angebote, Kalorien & Nutri-Score",
+     "url": "https://www.supermarktcheck.de/product/277419-erdinger-weissbrAEu-dunkel-05-l"
+    },
+    {
+     "title": "Erdinger Dunkel Weißbier Kasten 20×0,5 - Getränke Singh München",
+     "url": "https://www.getraenke-singh.de/produkt/erdinger-dunkel-weissbier-kasten-20x05/"
+    },
+    {
+     "title": "Erdinger Weißbier Dunkel 20x0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/erdinger-weissbier-dunkel-20x0-5l/6185860"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:23:19.435Z"
+  },
+  "erdinger dunkel|munchen": {
+   "beer": "Erdinger Dunkel",
+   "city": "Munich, Germany",
+   "summary": "Erdinger Dunkel is commonly available in shops and beverage delivery services in the Munich area, typically sold in crates of 20 x 0.5l bottles or as individual 0.5l bottles. Promotional crate prices start around 12.49 EUR, with standard or delivery service prices ranging up to 24.45 EUR, and individual 0.5l bottles reported at around 1.49 EUR at EDEKA. There is no reliable pricing data available for pubs and bars in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.49,
+    "high": 24.45,
+    "size": "0.5 l bottle or 20 x 0.5 l crate"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "null"
+   },
+   "examples": [
+    {
+     "place": "EDEKA Center",
+     "kind": "shop",
+     "price": 17.89,
+     "size": "Kasten 10 L (20 x 0.5 l)",
+     "when": "listing"
+    },
+    {
+     "place": "EDEKA",
+     "kind": "shop",
+     "price": 1.49,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Getränke Singh München",
+     "kind": "shop",
+     "price": 24.45,
+     "size": "Kasten 20 x 0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in supermarkets (such as EDEKA and REWE) and local beverage delivery services in and around Munich.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Erdinger Dunkel Kasten Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/erdinger-dunkel-kasten-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Erdinger Weißbier Dunkel: Preis, Angebote, Kalorien & Nutri-Score",
+     "url": "https://www.supermarktcheck.de/product/4455-erdinger-weissbier-"
+    },
+    {
+     "title": "ERDINGER WEISSBRÄU Dunkel 0,5 l: Preis, Angebote, Kalorien & Nutri-Score",
+     "url": "https://www.supermarktcheck.de/product/277419-erdinger-weissbrAEu-dunkel-05-l"
+    },
+    {
+     "title": "Erdinger Dunkel Weißbier Kasten 20×0,5 - Getränke Singh München",
+     "url": "https://www.getraenke-singh.de/produkt/erdinger-dunkel-weissbier-kasten-20x05/"
+    },
+    {
+     "title": "Erdinger Weißbier Dunkel 20x0,5l bei REWE online bestellen!",
+     "url": "https://www.rewe.de/shop/p/erdinger-weissbier-dunkel-20x0-5l/6185860"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:23:19.435Z"
+  },
+  "erdinger weissbier|berlin": {
+   "beer": "Erdinger Weißbier",
+   "city": "Berlin, Germany",
+   "summary": "Erdinger Weißbier is widely available in shops and pubs across Berlin, with crate prices in supermarkets typically ranging from about 12.49 EUR to 13.49 EUR for a 20 x 0.5l crate. In a specialized Berlin pub (ERDINGER am Gendarmenmarkt), a 0.5l glass is priced at 5.90 EUR.",
+   "currency": "EUR",
+   "shop": {
+    "low": 12.49,
+    "high": 13.49,
+    "size": "20 x 0.5 l crate"
+   },
+   "pub": {
+    "low": 5.9,
+    "high": 5.9,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis.de listing",
+     "kind": "shop",
+     "price": 12.49,
+     "size": "20 x 0,5l Kiste",
+     "when": "listing"
+    },
+    {
+     "place": "alkoholpreis.de listing",
+     "kind": "shop",
+     "price": 13.49,
+     "size": "20 x 0,5l Kasten",
+     "when": "2026"
+    },
+    {
+     "place": "ERDINGER am Gendarmenmarkt",
+     "kind": "bar",
+     "price": 5.9,
+     "size": "0,50 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major German supermarkets and specialty beverage markets, and poured at dedicated venues like ERDINGER am Gendarmenmarkt in Berlin.",
+   "confidence": "high",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Erdinger Weißbier Kasten Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/erdinger-weissbier-kasten-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Erdinger Weißbier Angebot diese Woche: 1,09 € (2026)",
+     "url": "https://alkoholpreis.de/erdinger-weisbier-angebot-diese-woche/"
+    },
+    {
+     "title": "ERDINGER am Gendarmenmarkt",
+     "url": "https://erdingerberlin.de/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:24:05.775Z"
+  },
+  "berliner kindl berliner weisse|berlin": {
+   "beer": "Berliner Kindl Berliner Weisse",
+   "city": "Berlin, Germany",
+   "summary": "The provided search results do not contain specific numeric prices for Berliner Kindl Berliner Weisse in shops or pubs, so pricing details cannot be determined. The beer is available through online delivery and local supermarkets such as REWE, Edeka, and Trinkgut, as well as online beverage shops in Berlin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "6 x 0,33 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in supermarkets and beverage markets like REWE, Edeka, and Trinkgut in Berlin.",
+   "confidence": "high",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Berlinder Kindl Weisse Das Original 0,33l - REWE.de",
+     "url": "https://www.rewe.de/shop/p/berlinder-kindl-weisse-das-original-0-33l/399617"
+    },
+    {
+     "title": "Berliner Kindl Weisse 6-er mit Schuss Himbeere, 6 x 0,33 L",
+     "url": "https://www.supermarktcheck.de/product/55154-berliner-kindl-weisse-6-er"
+    },
+    {
+     "title": "Berliner Kindl Weisse Waldmeister 6x0,33l - REWE.de",
+     "url": "https://www.rewe.de/shop/p/berliner-kindl-weisse-waldmeister-6x0-33l/5991099"
+    },
+    {
+     "title": "Berliner Kindl online kaufen | REWE.de",
+     "url": "https://www.rewe.de/shop/productList?brand=Berliner%20Kindl"
+    },
+    {
+     "title": "Berliner Kindl Weisse Das Original 6x0,33l - REWE.de",
+     "url": "https://www.rewe.de/shop/p/berliner-kindl-weisse-das-original-6x0-33l/378786"
+    },
+    {
+     "title": "Berliner Kindl Weisse Angebote Edeka - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/angebote/edeka/berliner-kindl-weisse-6-x-0-33l"
+    },
+    {
+     "title": "Berliner Kindl Weisse trinkgut Angebote - 6 x 0,33l Sixpack ...",
+     "url": "https://www.aktionspreis.de/angebote/trinkgut/berliner-kindl-weisse-6-x-0-33l"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:24:31.233Z"
+  },
+  "augustiner lagerbier hell|berlin": {
+   "beer": "Augustiner Lagerbier Hell",
+   "city": "Berlin, Germany",
+   "summary": "Augustiner Lagerbier Hell is available in shops and online services in Germany and Berlin, with crate prices starting around 19.99 EUR for 20 x 0.5l and individual 0.5l bottles starting at 2.00 EUR. The provided search results do not contain specific pub or bar pricing. It is commonly stocked in supermarkets, beverage markets, and online delivery services.",
+   "currency": "EUR",
+   "shop": {
+    "low": 19.99,
+    "high": 24.99,
+    "size": "20 x 0,5l kiste"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Aktionspreis overview",
+     "kind": "shop",
+     "price": 19.99,
+     "size": "20 x 0,5l",
+     "when": "listing"
+    },
+    {
+     "place": "GLS Eberlein",
+     "kind": "shop",
+     "price": 23.79,
+     "size": "20 x 0,5l",
+     "when": "listing"
+    },
+    {
+     "place": "Aktionspreis single bottle",
+     "kind": "shop",
+     "price": 2,
+     "size": "0,5l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in supermarkets, beverage markets, and online delivery services in Germany and Berlin.",
+   "confidence": "medium",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Augustiner Lagerbier Hell Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-lagerbier-hell-20-x-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Bier Lagerbier Hell 0,5l Angebote - Aktionspreis.de",
+     "url": "https://www.aktionspreis.de/sorte/augustiner-bier-lagerbier-hell-0-5l-angebote"
+    },
+    {
+     "title": "Augustiner Hell Lagerbier (20x0,5l) - gls-eberlein.de",
+     "url": "https://www.gls-eberlein.de/Getraenke/Bier/Pils/Augustiner-Hell-Lagerbier-20x0-5l::4072.html"
+    },
+    {
+     "title": "Augustiner Lagerbier Hell Berlin | KosherMarket",
+     "url": "https://koshermarket.eu/de-de/products/augustiner-brau-munchen-lagerbier-hell-500-ml-germany"
+    },
+    {
+     "title": "Wir liefern Ihnen in Berlin Augustiner Hell | GRIHED, Ihr ...",
+     "url": "https://www.grihed.de/unser-sortiment/getraenke/bier/pils-export-lager/78/augustiner-hell-0-50l"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:24:56.787Z"
+  },
+  "delirium tremens|berlin": {
+   "beer": "Delirium Tremens",
+   "city": "Berlin, Germany",
+   "summary": "The provided search results do not state specific pub or shop prices for Delirium Tremens in or near Berlin, Germany, though online price comparisons list individual 0,33l bottles starting from 3.59 EUR. Evidence for exact local pricing is thin, with no explicit pub prices mentioned.",
+   "currency": "EUR",
+   "shop": {
+    "low": 3.59,
+    "high": null,
+    "size": "0,33l bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "idealo.de price comparison",
+     "kind": "shop",
+     "price": 3.59,
+     "size": "0,33l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available online and through specialized Berlin beverage delivery services and shops.",
+   "confidence": "low",
+   "cc": "DE",
+   "sources": [
+    {
+     "title": "Deirium Tremens 0,33l ab 3,59 € | Preisvergleich bei idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/201206594_-tremens-0-33l-huyghe-delirium.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:25:22.302Z"
+  },
+  "ottakringer helles|vienna": {
+   "beer": "Ottakringer Helles",
+   "city": "Vienna, Austria",
+   "summary": "In Austrian supermarkets like Billa and Billa Plus, Ottakringer Helles typically costs around €1.39 standard price, with promotional deals bringing it down to €0.69. In local eateries such as Schile Imbiss, a 0.5-liter bottle is priced at €3.00. It is widely available across major Austrian supermarkets and beverage outlets.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.69,
+    "high": 1.39,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": 3,
+    "high": 3,
+    "size": "0.5 l bottle"
+   },
+   "examples": [
+    {
+     "place": "Billa Plus",
+     "kind": "shop",
+     "price": 0.69,
+     "size": "500 ml bottle",
+     "when": "2026-11-25"
+    },
+    {
+     "place": "Billa",
+     "kind": "shop",
+     "price": 1.39,
+     "size": "500 ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Schile Imbiss",
+     "kind": "bar",
+     "price": 3,
+     "size": "0.5 l bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets like Billa, Billa Plus, Interspar, and Spar, as well as local eateries.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Ottakringer Helles um € 0,69 bei Billa Plus · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/billa-plus-central-20261119-billaplus47-p04-04-v0-t0"
+    },
+    {
+     "title": "Ottakringer Helles 0,45€ bei BILLA | Preisjäger",
+     "url": "https://www.preisjaeger.at/deals/billa-plus-ottakringer-helles-zum-suffigen-preis-372453"
+    },
+    {
+     "title": "OTTAKRINGER HELLES 0,5 L FLASCHE - Schile Imbiss",
+     "url": "https://schile1060.at/product/ottakringer-helles-0-5-l-flasche/"
+    },
+    {
+     "title": "Ottakringer Helles bei BILLA kaufen",
+     "url": "https://preisrunter.at/detail/6492/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:25:48.084Z"
+  },
+  "ottakringer helles|wien": {
+   "beer": "Ottakringer Helles",
+   "city": "Vienna, Austria",
+   "summary": "In Austrian supermarkets like Billa and Billa Plus, Ottakringer Helles typically costs around €1.39 standard price, with promotional deals bringing it down to €0.69. In local eateries such as Schile Imbiss, a 0.5-liter bottle is priced at €3.00. It is widely available across major Austrian supermarkets and beverage outlets.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.69,
+    "high": 1.39,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": 3,
+    "high": 3,
+    "size": "0.5 l bottle"
+   },
+   "examples": [
+    {
+     "place": "Billa Plus",
+     "kind": "shop",
+     "price": 0.69,
+     "size": "500 ml bottle",
+     "when": "2026-11-25"
+    },
+    {
+     "place": "Billa",
+     "kind": "shop",
+     "price": 1.39,
+     "size": "500 ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Schile Imbiss",
+     "kind": "bar",
+     "price": 3,
+     "size": "0.5 l bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets like Billa, Billa Plus, Interspar, and Spar, as well as local eateries.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Ottakringer Helles um € 0,69 bei Billa Plus · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/billa-plus-central-20261119-billaplus47-p04-04-v0-t0"
+    },
+    {
+     "title": "Ottakringer Helles 0,45€ bei BILLA | Preisjäger",
+     "url": "https://www.preisjaeger.at/deals/billa-plus-ottakringer-helles-zum-suffigen-preis-372453"
+    },
+    {
+     "title": "OTTAKRINGER HELLES 0,5 L FLASCHE - Schile Imbiss",
+     "url": "https://schile1060.at/product/ottakringer-helles-0-5-l-flasche/"
+    },
+    {
+     "title": "Ottakringer Helles bei BILLA kaufen",
+     "url": "https://preisrunter.at/detail/6492/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:25:48.084Z"
+  },
+  "stiegl goldbrau|vienna": {
+   "beer": "Stiegl Goldbräu",
+   "city": "Vienna, Austria",
+   "summary": "Stiegl Goldbräu is widely available in Austrian supermarkets and online delivery services in or near Vienna, such as Billa, Penny, and Hofer. Typical shop prices range from about 13.80 € to 14.40 € for a 20 x 0.5l crate. The search results contain no explicit pricing data for pubs or bars.",
+   "currency": "EUR",
+   "shop": {
+    "low": 13.8,
+    "high": 14.4,
+    "size": "20 x 0,5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Hofer",
+     "kind": "shop",
+     "price": 13.8,
+     "size": "20 x 0,5 l",
+     "when": "28.11.2026"
+    },
+    {
+     "place": "Penny",
+     "kind": "shop",
+     "price": 14.4,
+     "size": "20 x 0,5 l",
+     "when": "21. Nov. 2026"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets like Billa, Penny, and Hofer, as well as online delivery services.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Stiegl Goldbräu 20 x 0,5 l im Angebot bei Hofer: 13,80 €",
+     "url": "https://aktionsradar.at/angebot/stiegl-goldbraeu-20-x-68986"
+    },
+    {
+     "title": "Goldbräu • Stiegl Preis & Preisverlauf | PreisSchlau",
+     "url": "https://preisschlau.at/produkt/goldbraeu-stiegl-384"
+    },
+    {
+     "title": "Stiegl Goldbräu um € 14,40 bei Penny · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/penny-central-20261119-78-674131"
+    },
+    {
+     "title": "Stiegl Goldbräu oder Hell Kiste um € 13,80 bei Billa",
+     "url": "https://www.billiga.at/at/angebot/billa-central-20261217-billa51-p17-07-v0-t1"
+    },
+    {
+     "title": "Stiegl Goldbräu | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-00769535"
+    },
+    {
+     "title": "Stiegl Goldbräu | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-0021982"
+    },
+    {
+     "title": "Stiegl Goldbräu 12er | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-12er-00623778"
+    },
+    {
+     "title": "Stiegl Goldbräu 20er Kiste (0,5l Mehrweg) - Gurkerl.at",
+     "url": "https://www.gurkerl.at/18100-stiegl-goldbraeu-20er-kiste-0-5l-mehrweg"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:26:34.765Z"
+  },
+  "stiegl goldbrau|wien": {
+   "beer": "Stiegl Goldbräu",
+   "city": "Vienna, Austria",
+   "summary": "Stiegl Goldbräu is widely available in Austrian supermarkets and online delivery services in or near Vienna, such as Billa, Penny, and Hofer. Typical shop prices range from about 13.80 € to 14.40 € for a 20 x 0.5l crate. The search results contain no explicit pricing data for pubs or bars.",
+   "currency": "EUR",
+   "shop": {
+    "low": 13.8,
+    "high": 14.4,
+    "size": "20 x 0,5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Hofer",
+     "kind": "shop",
+     "price": 13.8,
+     "size": "20 x 0,5 l",
+     "when": "28.11.2026"
+    },
+    {
+     "place": "Penny",
+     "kind": "shop",
+     "price": 14.4,
+     "size": "20 x 0,5 l",
+     "when": "21. Nov. 2026"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets like Billa, Penny, and Hofer, as well as online delivery services.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Stiegl Goldbräu 20 x 0,5 l im Angebot bei Hofer: 13,80 €",
+     "url": "https://aktionsradar.at/angebot/stiegl-goldbraeu-20-x-68986"
+    },
+    {
+     "title": "Goldbräu • Stiegl Preis & Preisverlauf | PreisSchlau",
+     "url": "https://preisschlau.at/produkt/goldbraeu-stiegl-384"
+    },
+    {
+     "title": "Stiegl Goldbräu um € 14,40 bei Penny · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/penny-central-20261119-78-674131"
+    },
+    {
+     "title": "Stiegl Goldbräu oder Hell Kiste um € 13,80 bei Billa",
+     "url": "https://www.billiga.at/at/angebot/billa-central-20261217-billa51-p17-07-v0-t1"
+    },
+    {
+     "title": "Stiegl Goldbräu | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-00769535"
+    },
+    {
+     "title": "Stiegl Goldbräu | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-0021982"
+    },
+    {
+     "title": "Stiegl Goldbräu 12er | BILLA Online Shop",
+     "url": "https://shop.billa.at/produkte/stiegl-goldbraeu-12er-00623778"
+    },
+    {
+     "title": "Stiegl Goldbräu 20er Kiste (0,5l Mehrweg) - Gurkerl.at",
+     "url": "https://www.gurkerl.at/18100-stiegl-goldbraeu-20er-kiste-0-5l-mehrweg"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:26:34.765Z"
+  },
+  "gosser marzen|vienna": {
+   "beer": "Gösser Märzen",
+   "city": "Vienna, Austria",
+   "summary": "Gösser Märzen is widely available in major Austrian supermarkets like Billa, Spar, Interspar, and Mpreis, with promotional crate or multi-pack prices often around 13.80 to 15.80 EUR for 20 bottles (or lower individual sale prices down to about 0.77 EUR). In local dining establishments or pubs near Vienna, a 0.5-liter bottle typically costs around 4.90 EUR.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.77,
+    "high": 1.49,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": 4.9,
+    "high": 4.9,
+    "size": "0.5 l bottle"
+   },
+   "examples": [
+    {
+     "place": "Gasthaus Nachbarn",
+     "kind": "bar",
+     "price": 4.9,
+     "size": "0,5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Penny",
+     "kind": "shop",
+     "price": 13.8,
+     "size": "Kiste (20 x 0,5l)",
+     "when": "2026-12-17"
+    },
+    {
+     "place": "Billa",
+     "kind": "shop",
+     "price": 14.9,
+     "size": "Kiste (20 x 0,5l)",
+     "when": "2026-12-17"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets and served in local gasthouses and pubs.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Gösser Märzen (Flasche) 0,5 l",
+     "url": "https://www.gasthaus-nachbarn.at/speisen-und-getraenken/g%C3%B6sser-m%C3%A4rzen-(flasche)-0%2C5-l"
+    },
+    {
+     "title": "Gösser Märzen Kiste um € 14,90 bei Billa · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/billa-central-20261217-billa51-p02-04-v0-t1"
+    },
+    {
+     "title": "Gösser Märzen um € 13,80 bei Penny · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/penny-central-20261217-78-674108"
+    },
+    {
+     "title": "Gösser Märzen Aktion ab € 0,77 · Penny · KW 48 · billiga.at",
+     "url": "https://www.billiga.at/at/produkt/gosser-marzen"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:27:00.660Z"
+  },
+  "gosser marzen|wien": {
+   "beer": "Gösser Märzen",
+   "city": "Vienna, Austria",
+   "summary": "Gösser Märzen is widely available in major Austrian supermarkets like Billa, Spar, Interspar, and Mpreis, with promotional crate or multi-pack prices often around 13.80 to 15.80 EUR for 20 bottles (or lower individual sale prices down to about 0.77 EUR). In local dining establishments or pubs near Vienna, a 0.5-liter bottle typically costs around 4.90 EUR.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.77,
+    "high": 1.49,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": 4.9,
+    "high": 4.9,
+    "size": "0.5 l bottle"
+   },
+   "examples": [
+    {
+     "place": "Gasthaus Nachbarn",
+     "kind": "bar",
+     "price": 4.9,
+     "size": "0,5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Penny",
+     "kind": "shop",
+     "price": 13.8,
+     "size": "Kiste (20 x 0,5l)",
+     "when": "2026-12-17"
+    },
+    {
+     "place": "Billa",
+     "kind": "shop",
+     "price": 14.9,
+     "size": "Kiste (20 x 0,5l)",
+     "when": "2026-12-17"
+    }
+   ],
+   "availability": "Commonly stocked in major Austrian supermarkets and served in local gasthouses and pubs.",
+   "confidence": "high",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Gösser Märzen (Flasche) 0,5 l",
+     "url": "https://www.gasthaus-nachbarn.at/speisen-und-getraenken/g%C3%B6sser-m%C3%A4rzen-(flasche)-0%2C5-l"
+    },
+    {
+     "title": "Gösser Märzen Kiste um € 14,90 bei Billa · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/billa-central-20261217-billa51-p02-04-v0-t1"
+    },
+    {
+     "title": "Gösser Märzen um € 13,80 bei Penny · billiga.at",
+     "url": "https://www.billiga.at/at/angebot/penny-central-20261217-78-674108"
+    },
+    {
+     "title": "Gösser Märzen Aktion ab € 0,77 · Penny · KW 48 · billiga.at",
+     "url": "https://www.billiga.at/at/produkt/gosser-marzen"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:27:00.660Z"
+  },
+  "erdinger weissbier|vienna": {
+   "beer": "Erdinger Weißbier",
+   "city": "Vienna, Austria",
+   "summary": "Evidence for specific local prices of Erdinger Weißbier in Vienna, Austria is thin, as the search results primarily show German supermarket listings and general availability. While Austrian supermarkets like SPAR and MPREIS list the product, specific prices are not detailed in the provided text. Therefore, shop and pub price ranges cannot be reliably determined from the results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "It is available in Austrian supermarkets such as SPAR and MPREIS.",
+   "confidence": "low",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Erdinger Weißbier 6x0,5l | SPAR Produktwelt",
+     "url": "https://www.spar.at/produktwelt/erdinger-weissbier-6-x-0-5l-p2020000834502"
+    },
+    {
+     "title": "Erdinger in deiner MPREIS Filiale einkaufen",
+     "url": "https://www.mpreis.at/shop/marken/erdinger"
+    },
+    {
+     "title": "Erdinger Weißbier Feine Hefe 0,5 Liter | Weißbier… | MPREIS",
+     "url": "https://www.mpreis.at/shop/p/erdinger-weissbier-feine-hefe-05-liter-105542"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:27:25.975Z"
+  },
+  "erdinger weissbier|wien": {
+   "beer": "Erdinger Weißbier",
+   "city": "Vienna, Austria",
+   "summary": "Evidence for specific local prices of Erdinger Weißbier in Vienna, Austria is thin, as the search results primarily show German supermarket listings and general availability. While Austrian supermarkets like SPAR and MPREIS list the product, specific prices are not detailed in the provided text. Therefore, shop and pub price ranges cannot be reliably determined from the results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "It is available in Austrian supermarkets such as SPAR and MPREIS.",
+   "confidence": "low",
+   "cc": "AT",
+   "sources": [
+    {
+     "title": "Erdinger Weißbier 6x0,5l | SPAR Produktwelt",
+     "url": "https://www.spar.at/produktwelt/erdinger-weissbier-6-x-0-5l-p2020000834502"
+    },
+    {
+     "title": "Erdinger in deiner MPREIS Filiale einkaufen",
+     "url": "https://www.mpreis.at/shop/marken/erdinger"
+    },
+    {
+     "title": "Erdinger Weißbier Feine Hefe 0,5 Liter | Weißbier… | MPREIS",
+     "url": "https://www.mpreis.at/shop/p/erdinger-weissbier-feine-hefe-05-liter-105542"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:27:25.975Z"
+  },
+  "feldschlosschen original|zurich": {
+   "beer": "Feldschlösschen Original",
+   "city": "Zurich, Switzerland",
+   "summary": "The provided search results confirm that Feldschlösschen Original is widely available in various Swiss shops and online stores such as Volg, Landi, Otto's, Migros, Brack, and Denner, but they do not list specific numerical prices or any pub/bar pricing.",
+   "currency": "CHF",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various pack sizes"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely stocked in major Swiss supermarkets, online shops, and beverage stores.",
+   "confidence": "high",
+   "cc": "CH",
+   "sources": [
+    {
+     "title": "Feldschlösschen Biere - Feldschlösschen - feldschloesschen.ch",
+     "url": "https://feldschloesschen.ch/shop/collections/feldschloesschen_biere"
+    },
+    {
+     "title": "Feldschlösschen Original 10x33cl - Volg online Shop",
+     "url": "https://www.volgshop.ch/product/feldschloesschen-original-10x33cl/"
+    },
+    {
+     "title": "Feldschlösschen Original Bier 33cl 24-Harasse",
+     "url": "https://feldschloesschen.ch/shop/products/feldschlosschen-original-33cl-2"
+    },
+    {
+     "title": "Lagerbier Feld. Original 8×56,5cl - LANDI",
+     "url": "https://www.landi.ch/shop/biere-mit-alkohol_200201/lagerbier-feld-original-856-5cl_104238"
+    },
+    {
+     "title": "Feldschlösschen Original Bier - Aktuelle Preise und Aktionen | Denner",
+     "url": "https://www.denner.ch/de/aktionen/feldschloesschen-original-bier~p1133772"
+    },
+    {
+     "title": "Lagerbier Feld. Original 24 × 50 cl - LANDI",
+     "url": "https://www.landi.ch/shop/biere-mit-alkohol_200201/lagerbier-feld-original-24-50-cl_46003"
+    },
+    {
+     "title": "Feldschlösschen Original Bier 24 x 50 cl - OTTO'S",
+     "url": "https://www.ottos.ch/de/supermarkt-weine/bier/feldschloesschen-original-bier-24-x-50-cl/p/264519"
+    },
+    {
+     "title": "Feldschlösschen Original 12 x 50 cl - OTTO'S",
+     "url": "https://www.ottos.ch/de/supermarkt-weine/bier/feldschloesschen-original-12-x-50-cl/p/349987"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:27:51.308Z"
+  },
+  "calanda edelbrau|zurich": {
+   "beer": "Calanda Edelbräu",
+   "city": "Zurich, Switzerland",
+   "summary": "Calanda Edelbräu is available online and in specialty shops in Switzerland, priced around CHF 1.42 to CHF 2.80 per 33 cl bottle or can, though specific pub pricing is not mentioned in the results. Evidence for pub prices is absent, and shop availability is limited to online beverage and specialty retailers in the search results.",
+   "currency": "CHF",
+   "shop": {
+    "low": 1.42,
+    "high": 2.8,
+    "size": "33 cl bottle or can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint, 0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Prodega",
+     "kind": "shop",
+     "price": 1.42,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Getränke Weibel",
+     "kind": "shop",
+     "price": 2.05,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Drinks of the World",
+     "kind": "shop",
+     "price": 2.8,
+     "size": "33 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available through online Swiss beverage shops and specialty retailers in 33 cl bottles or cans.",
+   "confidence": "medium",
+   "cc": "CH",
+   "sources": [
+    {
+     "title": "Calanda Bier Edelbräu 5,2% MW, 33 cl, Ha à 24 Fl - bei Prodega kaufen",
+     "url": "https://web.transgourmet.ch/de/prodega-easy/catalog/article/684810"
+    },
+    {
+     "title": "Calanda Edelbräu - Drinks of the World",
+     "url": "https://beerworld.ch/produkt/calanda-edelbraeu/"
+    },
+    {
+     "title": "Heineken Switzerland Calanda Edelbräu - getraenkeweibel.ch",
+     "url": "https://www.getraenkeweibel.ch/de/shop/calanda-biere/calanda-edelbraeu"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:28:16.742Z"
+  },
+  "erdinger weissbier|zurich": {
+   "beer": "Erdinger Weißbier",
+   "city": "Zurich, Switzerland",
+   "summary": "Evidence for specific numerical prices of Erdinger Weißbier in Zurich shops and pubs is thin, as the provided search results list online availability (such as Bieronlineshop.ch and Brauereibaar-shop.ch) without explicit price figures for the standard bottled product, except for a dark variant crate priced at CHF 48.50. Pub prices are entirely absent from the results, and no exact shop price range can be reliably determined.",
+   "currency": "CHF",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "20 x 50 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Bieronlineshop.ch",
+     "kind": "shop",
+     "price": 48.5,
+     "size": "20 x 50 cl (Dunkel)",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available online through various Swiss beverage shops and online retailers.",
+   "confidence": "low",
+   "cc": "CH",
+   "sources": [
+    {
+     "title": "Erdinger - Bieronlineshop.ch",
+     "url": "https://bieronlineshop.ch/erdinger"
+    },
+    {
+     "title": "Erdinger Weissbier 5.3% 24 x 0.5 l - BRACK.CH",
+     "url": "https://www.brack.ch/erdinger-weissbier-5-3-24-x-0-5-l-2053344"
+    },
+    {
+     "title": "Erdinger | Paul Ullrich AG",
+     "url": "https://ullrich.ch/de/produzenten-p/erdinger/"
+    },
+    {
+     "title": "Erdinger · Weissbier • Migros Online",
+     "url": "https://www.migros.ch/de/product/mo/3098133?context=ecommerce"
+    },
+    {
+     "title": "Erdinger Weissbier (24 x 50 cl) - kaufen bei Galaxus",
+     "url": "https://www.galaxus.ch/de/s7/product/erdinger-weissbier-24-x-50-cl-bier-23634989"
+    },
+    {
+     "title": "Buy Erdinger Weissbier Dose 24x50CL (1200cl) online | coop.ch",
+     "url": "https://www.coop.ch/en/food/drinks/beer/multipacks-more-than-12x50cl/erdinger-weissbier-dose-24x50cl/p/6714917?rdeServiceContext=HOME_PAGE"
+    },
+    {
+     "title": "Erdinger Weissbier 20 x 0,5l - lieferteam",
+     "url": "https://lieferteam.ch/products/erdinger-weissbier-br-20-x-0-5l-glas-br-gratis-lieferung"
+    },
+    {
+     "title": "Erdinger Weissbier 50cl 20er MW | 225010",
+     "url": "https://www.brauereibaar-shop.ch/Erdinger-Weissbier-50cl-20er-MW/225010"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:28:42.745Z"
+  },
+  "kronenbourg 1664|paris": {
+   "beer": "Kronenbourg 1664",
+   "city": "Paris, France",
+   "summary": "Specific individual retail and pub prices for Kronenbourg 1664 in Paris are not detailed with explicit numeric pricing in the search results, though online beverage sellers like Charlemagne Boissons list individual 33 cl bottles at 1.90 EUR and wholesale suppliers price 24-packs around 30.18 EUR to 44.40 EUR. Evidence for exact individual pub prices in Paris is thin as menus do not show exact figures. It is commonly found in French supermarkets, beverage wholesalers, and cafes.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.9,
+    "high": 44.4,
+    "size": "33 cl bottle or 24 x 33 cl pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pression 50cl"
+   },
+   "examples": [
+    {
+     "place": "Charlemagne Boissons",
+     "kind": "shop",
+     "price": 1.9,
+     "size": "33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "Centrale Boissons",
+     "kind": "shop",
+     "price": 30.18,
+     "size": "Pack de 24 x 33 cl",
+     "when": "listing"
+    },
+    {
+     "place": "La Big Boutique",
+     "kind": "shop",
+     "price": 44.4,
+     "size": "33 cl x 24",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available in French supermarkets, hypermarkets, and beverage supplier networks serving bars and cafes.",
+   "confidence": "low",
+   "cc": "FR",
+   "sources": [
+    {
+     "title": "1664 Kronenbourg, Pack de 24 × 33 cl, verre consigné | Centrale Boissons",
+     "url": "https://centraleboissons.com/fr/accueil/15731-1664-kronenbourg-55-vc33-x24.html"
+    },
+    {
+     "title": "1664 33 cl | Le meilleur de la bière en bouteilles",
+     "url": "https://www.charlemagne-boissons.com/bieres-bouteilles/32041-1664.html"
+    },
+    {
+     "title": "BIERE KRONENBOURG 1664 33cl X 24 5,5°, caisse consignée",
+     "url": "https://www.labigboutique.com/kronenbourg/69394-biere-kronenbourg-1664-33cl-x-24-55-caisse-consignee-3700462038777.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:29:08.981Z"
+  },
+  "leffe blonde|paris": {
+   "beer": "Leffe Blonde",
+   "city": "Paris, France",
+   "summary": "The provided search results mention Leffe Blonde availability in shops like Charlemagne Boissons and various supermarkets (such as Carrefour, Auchan, Franprix, and Intermarché) as well as numerous bars via Schlouk Map, but specific numerical prices and pub prices are not explicitly stated in the text. Therefore, exact price ranges for shops and pubs cannot be determined from the evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Charlemagne Boissons",
+     "kind": "shop",
+     "price": 1.75,
+     "size": "33cl bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available in French supermarkets, specialty beverage shops, and numerous bars listed on mapping services.",
+   "confidence": "low",
+   "cc": "FR",
+   "sources": [
+    {
+     "title": "Leffe Blonde 33cl | Le meilleur de la bière en bouteilles",
+     "url": "https://www.charlemagne-boissons.com/bieres-bouteilles/30778-leffe-blonde-33cl.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:31:37.085Z"
+  },
+  "delirium tremens|paris": {
+   "beer": "Delirium Tremens",
+   "city": "Paris, France",
+   "summary": "The provided search results do not contain any pricing information for shops or pubs in or near Paris, France for Delirium Tremens. Therefore, price ranges and examples cannot be provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Available at French supermarkets and online shops, though specific local availability in Paris is not detailed.",
+   "confidence": "low",
+   "cc": "FR",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:32:02.590Z"
+  },
+  "heineken|amsterdam": {
+   "beer": "Heineken",
+   "city": "Amsterdam, Netherlands",
+   "summary": "The search results only mention the Heineken Experience and general cafés in Amsterdam, but contain no pricing information for shops or pubs. Therefore, no useful price data is available from these sources.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not available from the search results.",
+   "confidence": "low",
+   "cc": "NL",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:37:04.506Z"
+  },
+  "alhambra reserva 1925|madrid": {
+   "beer": "Alhambra Reserva 1925",
+   "city": "Madrid, Spain",
+   "summary": "The provided search results contain no information regarding the prices or availability of Alhambra Reserva 1925 beer in shops or pubs in or near Madrid, Spain. All results pertain strictly to tourist visits, tickets, and history related to the Alhambra monument in Granada.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No availability data found in the search results.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:46:59.098Z"
+  },
+  "san miguel especial|palma": {
+   "beer": "San Miguel Especial",
+   "city": "Palma, Spain",
+   "summary": "The provided search results contain no information about San Miguel Especial, its prices in shops or pubs, or its availability in Palma, Spain.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No availability information found in the search results.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:55:45.308Z"
+  },
+  "mahou cinco estrellas|palma": {
+   "beer": "Mahou Cinco Estrellas",
+   "city": "Palma, Spain",
+   "summary": "The provided search results contain no information about Mahou Cinco Estrellas, its prices in shops or pubs, or its availability in or near Palma, Spain. Therefore, all price and availability data must be null, and confidence is low based on the lack of relevant evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:57:01.024Z"
   }
  }
 }

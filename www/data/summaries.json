@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:25:20.644Z",
+ "updated": "2026-12-18T09:54:00.590Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -7771,6 +7771,1181 @@
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T01:25:13.638Z"
+  },
+  "lech premium|krakow": {
+   "beer": "Lech Premium",
+   "city": "Krakow, Poland",
+   "summary": "No specific price figures for Lech Premium were found in the provided results, though it is commonly stocked in online grocery stores and local beverage shops like Duży Ben and Groszek. Evidence for current pricing is thin as no numeric prices are listed.",
+   "currency": "PLN",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available in supermarkets, online grocery shops, and beverage stores across Poland.",
+   "confidence": "low",
+   "cc": "PL",
+   "sources": [
+    {
+     "title": "PIWO LECH PREMIUM 330ML BUT BZW - taniahurtownia.pl",
+     "url": "https://www.taniahurtownia.pl/pl/p/PIWO-LECH-PREMIUM-330ML-BUT-BZW-/1723"
+    },
+    {
+     "title": "'Piwo Lech Premium puszka 4x500ml, 5901359174419 • Cena - Allegro",
+     "url": "https://allegro.pl/produkt/piwo-lech-premium-puszka-4x500ml-65f40088-9beb-4f85-99a7-1b6ea876be92"
+    },
+    {
+     "title": "Lech Premium - Piwo jasne pełne 500ml - Frisco.pl",
+     "url": "https://www.frisco.pl/pid,3283/n,lech-premium-piwo-jasne-pelne-(cena-zawiera-1-zl-kaucji-za-butelke)/stn,product"
+    },
+    {
+     "title": "Piwo Lech Premium - Niska cena na Allegro",
+     "url": "https://allegro.pl/listing?string=piwo%20lech%20premium"
+    },
+    {
+     "title": "Lech - promocje i gazetki grudzień 2026 | Blix.pl",
+     "url": "https://blix.pl/produkty/alkohol/piwo/lech"
+    },
+    {
+     "title": "Piwo Lech Premium za jedyne 15.56 zł za opak. - delikatesy.pl",
+     "url": "https://www.delikatesy.pl/produkt/145506-piwo-lech-premium"
+    },
+    {
+     "title": "PIWO LECH PREMIUM 0,5L 4PACK PUSZ. - dobra cena - sklep Duży Ben",
+     "url": "https://duzyben.pl/pl/products/piwo-lech-premium-0-5l-4pack-pusz-558.html"
+    },
+    {
+     "title": "Lech Premium 500ml Butelka Zw Sklep Internetowy Groszek",
+     "url": "https://groszekdt.pl/pl/p/LECH-PREMIUM-500ML-BUTELKA-ZW/6955"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:43:14.279Z"
+  },
+  "okocim|krakow": {
+   "beer": "Okocim",
+   "city": "Krakow, Poland",
+   "summary": "Okocim beer prices start at 3.49 zł in supermarkets, with available promotional offers tracked across major stores. It is commonly stocked in large retail chains like Biedronka, Lidl, Kaufland, and Dino, as well as online via Frisco.pl which delivers to Krakow. Evidence on specific pub prices is absent from the current data.",
+   "currency": "PLN",
+   "shop": {
+    "low": 3.49,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Blix.pl (Supermarket listings)",
+     "kind": "shop",
+     "price": 3.49,
+     "size": "500 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarket chains, convenience stores, and online grocers across Poland.",
+   "confidence": "medium",
+   "cc": "PL",
+   "sources": [
+    {
+     "title": "Piwo Okocim o.k. beer - cena - promocje - opinie - sklep | Blix.pl",
+     "url": "https://blix.pl/produkt/piwo-okocim-o-k-beer,c362706dd"
+    },
+    {
+     "title": "Piwo Okocim - promocja, aktualne gazetki grudzień 2026",
+     "url": "https://www.gazetkowo.pl/produkty/alkohol/piwo/okocim"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:43:31.601Z"
+  },
+  "dreher|budapest": {
+   "beer": "Dreher",
+   "city": "Budapest, Hungary",
+   "summary": "No specific numerical prices for standard Dreher were found in the current online listings, as only general product pages and comparison links are available. Evidence of prices is thin, with no explicit shop or pub prices reported for the standard beer.",
+   "currency": "HUF",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "0.5 L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "Dreher is commonly stocked in major supermarkets and online drink shops across Hungary.",
+   "confidence": "low",
+   "cc": "HU",
+   "sources": [
+    {
+     "title": "Dreher 4.0 világos üveges sör, 4%, + 50 ft betétdíj, 0,33 L",
+     "url": "https://cashmap.hu/termekek/415155/dreher-40-vilagos-uveges-sor-4-50-ft-betetdij-033-l"
+    },
+    {
+     "title": "Dreher 24 alkoholmentes sör, alk.max 0,5%, dobozos, + 50 ft betétdíj, 0,5 L",
+     "url": "https://cashmap.hu/termekek/374138/dreher-24-alkoholmentes-sor-alkmax-05-dobozos-50-ft-betetdij-05-l"
+    },
+    {
+     "title": "Dreher Bak 0,5L Dobozos Sör - vásárlás Italkereső.hu",
+     "url": "https://italkereso.hu/dreher-bak-0.5l-dobozos-sor"
+    },
+    {
+     "title": "Vásárlás: Dreher Sör - Árak összehasonlítása, Dreher Sör boltok, olcsó ...",
+     "url": "https://www.arukereso.hu/sor-c1060/dreher/"
+    },
+    {
+     "title": "Dreher sör »-› ÁrGép",
+     "url": "https://www.argep.hu/trend/DREH/Dreher-soer.html"
+    },
+    {
+     "title": "Vásárlás: Dreher Bak barna 0,5 l 7,3% - dobozos Sör árak ...",
+     "url": "https://www.arukereso.hu/sor-c1060/dreher/bak-barna-0-5-l-7-3-dobozos-p396023433/"
+    },
+    {
+     "title": "Dreher akció és ár Spar - dec. 2026",
+     "url": "https://www.ajanlatok.hu/akciok/dreher/spar"
+    },
+    {
+     "title": "Új dreher sör »-› ÁrGép",
+     "url": "https://www.argep.hu/trend/UJDR/Uj-dreher-soer.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:43:48.238Z"
+  },
+  "soproni|budapest": {
+   "beer": "Soproni",
+   "city": "Budapest, Hungary",
+   "summary": "Soproni Klasszikus 0.5L glass bottle is available at Auchan for 399 Ft (plus a 25 Ft bottle deposit). Overall price evidence for shops and pubs is thin as specific price figures are limited in the search results.",
+   "currency": "HUF",
+   "shop": {
+    "low": 399,
+    "high": 399,
+    "size": "0.5 l üveg"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Auchan",
+     "kind": "shop",
+     "price": 399,
+     "size": "0.5 l üveg",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found in major Hungarian supermarkets and online grocery listings.",
+   "confidence": "low",
+   "cc": "HU",
+   "sources": [
+    {
+     "title": "Soproni Klasszikus világos sör 4,5% 0,5 l üveg - Auchan",
+     "url": "https://www.auchan.hu/shop/soproni-klasszikus-vilagos-sor-45percent-05-l-uveg.p-13112"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:44:05.016Z"
+  },
+  "borsodi|budapest": {
+   "beer": "Borsodi",
+   "city": "Budapest, Hungary",
+   "summary": "No specific current itemised prices for the standard Borsodi pale lager are detailed in the search results, though online stores like GRoby list Borsodi beers starting from 379 Ft. Evidence for exact shop and pub prices is thin.",
+   "currency": "HUF",
+   "shop": {
+    "low": 379,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "GRoby On-Line Shop",
+     "kind": "shop",
+     "price": 379,
+     "size": "Borsodi sör range starting price",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found in online drink shops and major supermarkets across Hungary.",
+   "confidence": "low",
+   "cc": "HU",
+   "sources": [
+    {
+     "title": "Borsodi sör Rendelés, Webáruház » 8 termék 379 Ft-tól - Borsodi sör ...",
+     "url": "https://www.groby.hu/brands/borsodi-sor"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:44:21.739Z"
+  },
+  "pilsner urquell|budapest": {
+   "beer": "Pilsner Urquell",
+   "city": "Budapest, Hungary",
+   "summary": "Pilsner Urquell is widely available in Hungarian supermarkets like Tesco, Auchan, and Penny, typically sold in multipacks or individual 0.5-liter bottles and cans. Shop prices generally range around 429 Ft for a single unit or roughly 2,789 to 3,799 Ft for multipacks (like 5x or 6x packs), often with club discounts. No pub or bar prices were found in the search results.",
+   "currency": "Ft",
+   "shop": {
+    "low": 429,
+    "high": 3799,
+    "size": "0.5 l single or 5x/6x multipacks"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Tesco Online",
+     "kind": "shop",
+     "price": 3699,
+     "size": "5 x 0,5 l + korsó",
+     "when": "2026-12-26-ig"
+    },
+    {
+     "place": "Tesco Online",
+     "kind": "shop",
+     "price": 2789,
+     "size": "6 x 0,5 l",
+     "when": "2026-12-16-ig"
+    },
+    {
+     "place": "Auchan",
+     "kind": "shop",
+     "price": 2999,
+     "size": "6 x 0,5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Penny",
+     "kind": "shop",
+     "price": 429,
+     "size": "0,5 liter",
+     "when": "2026"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarket chains across Hungary in bottles, cans, and multipacks.",
+   "confidence": "high",
+   "cc": "HU",
+   "sources": [
+    {
+     "title": "Pilsner Urquell minőségi világos sör 4,4% 5 x 0,5 l + korsó",
+     "url": "https://bevasarlas.tesco.hu/shop/hu-HU/products/121281064"
+    },
+    {
+     "title": "Pilsner Urquell minőségi világos sör 4,4% 6 x 0,5 l - Tesco Online",
+     "url": "https://bevasarlas.tesco.hu/shop/hu-HU/products/121228031"
+    },
+    {
+     "title": "Pilsner Urquell Multipack minőségi világos sör 4,4% 6 x 0,5 l",
+     "url": "https://www.auchan.hu/shop/pilsner-urquell-multipack-minosegi-vilagos-sor-44percent-6-x-05-l.p-836630"
+    },
+    {
+     "title": "Pilsner Urquell sör ár (429 Ft, 0,5 liter) - Ártörténet és akciók 2026 ...",
+     "url": "https://kosarklub.hu/arfigyelo/pilsner-urquell-sor"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:44:38.922Z"
+  },
+  "karlovacko|split": {
+   "beer": "Karlovačko",
+   "city": "Split, Croatia",
+   "summary": "No specific numeric prices for Karlovačko in shops or pubs were provided in the search results, so online price data is limited. However, Karlovačko is widely stocked in major supermarkets and webshops across Croatia like Konzum, Lidl, and Plodine.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "Karlovačko is commonly found in major Croatian supermarket chains and beverage webshops.",
+   "confidence": "low",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "Cijena Karlovačkog piva danas: 0,90 €/L u Kauflandu | CroCart",
+     "url": "https://www.cro-cart.hr/cijene/karlovacko"
+    },
+    {
+     "title": "Karlovačko proizvodi - Cijene i Akcije - Cjenoteka",
+     "url": "https://cjenoteka.hr/b/karlovacko/"
+    },
+    {
+     "title": "Karlovačko Svijetlo pivo 0,5 l - Konzum",
+     "url": "https://www.konzum.hr/web/products/karlovacko-svijetlo-pivo-0-5-l"
+    },
+    {
+     "title": "Karlovačko akcija: 8 ponuda u 7 trgovina | Katalozi.com.hr",
+     "url": "https://katalozi.com.hr/akcije/karlovacko/"
+    },
+    {
+     "title": "Karlovacko Svijetlo Pivo - pivo | Roto webshop",
+     "url": "https://webshop.rotodinamic.hr/karlovacko-svijetlo-pivo-1"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:44:55.573Z"
+  },
+  "ozujsko|split": {
+   "beer": "Ožujsko",
+   "city": "Split, Croatia",
+   "summary": "Ožujsko beer is widely available across major supermarkets and stores in Croatia, including Tommy where promotional prices start around 1.19 €. However, specific pub prices and standard non-promotional retail prices were not detailed in the available listings, indicating thin overall price evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.19,
+    "high": null,
+    "size": "not specified"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tommy",
+     "kind": "shop",
+     "price": 1.19,
+     "size": "not specified",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarket chains such as Tommy, Konzum, Kaufland, Spar, and Lidl.",
+   "confidence": "low",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "OŽUJSKO akcija ᐅ Cijena od ️ 1,19 - Moj Katalog",
+     "url": "https://mojkatalog.hr/proizvodi/ozujsko"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:45:12.301Z"
+  },
+  "pan zlatni|split": {
+   "beer": "Pan Zlatni",
+   "city": "Split, Croatia",
+   "summary": "Pan Zlatni is commonly found in major supermarkets across Croatia, such as Plodine and Tommy, where a 0.5-liter size is typically priced around 1.19 €. No specific pub or bar pricing was found in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.19,
+    "high": 1.19,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Plodine",
+     "kind": "shop",
+     "price": 1.19,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tommy",
+     "kind": "shop",
+     "price": 1.19,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely stocked in major supermarkets and online beverage shops across Croatia.",
+   "confidence": "medium",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "Pivo Pan Zlatni - usporedi cijene u 2 trgovina | Moj Marketino",
+     "url": "https://moj-marketino.com/hr/pica/pan-pivo-pan-zlatni-05l-834a1359"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:46:31.176Z"
+  },
+  "karlovacko|dubrovnik": {
+   "beer": "Karlovačko",
+   "city": "Dubrovnik, Croatia",
+   "summary": "No specific pub prices were found in the results, but Karlovačko is widely available in major supermarkets across Croatia such as Kaufland, Konzum, Lidl, and Plodine. Evidence on exact current monetary prices for individual units is thin in the provided sources.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major national supermarket chains throughout Croatia.",
+   "confidence": "low",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "Cijena Karlovačkog piva danas: 0,90 €/L u Kauflandu | CroCart",
+     "url": "https://www.cro-cart.hr/cijene/karlovacko"
+    },
+    {
+     "title": "Karlovačko proizvodi - Cijene i Akcije - Cjenoteka",
+     "url": "https://cjenoteka.hr/b/karlovacko/"
+    },
+    {
+     "title": "Karlovačko Svijetlo pivo 0,5 l - Konzum",
+     "url": "https://www.konzum.hr/web/products/karlovacko-svijetlo-pivo-0-5-l"
+    },
+    {
+     "title": "Karlovačko akcija: 8 ponuda u 7 trgovina | Katalozi.com.hr",
+     "url": "https://katalozi.com.hr/akcije/karlovacko/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:46:50.781Z"
+  },
+  "ozujsko|dubrovnik": {
+   "beer": "Ožujsko",
+   "city": "Dubrovnik, Croatia",
+   "summary": "Ožujsko is widely available across major Croatian supermarkets like Konzum, Tommy, and Kaufland, with promotional prices starting around 1.19 € for a 0.5 l can or bottle. Pub and bar prices are not detailed in the available listings. Evidence for specific local venues in Dubrovnik is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.19,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Tommy",
+     "kind": "shop",
+     "price": 1.19,
+     "size": "0.5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarket chains across Croatia.",
+   "confidence": "medium",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "Ožujsko pivo cijena - 45 proizvoda u 19 lanaca | Škrtica",
+     "url": "https://www.skrtica.hr/cijene/pivo/ozujsko"
+    },
+    {
+     "title": "Ožujsko - cijene i akcije u 20 lanaca | Škrtica",
+     "url": "https://www.skrtica.hr/brendovi/ozujsko"
+    },
+    {
+     "title": "PIVO OŽUJSKO 6x0.50l LIM - cijene.hr",
+     "url": "https://www.cijene.hr/piva/pivo-ozujsko-6x050l-lim-cijena-1072892691"
+    },
+    {
+     "title": "OŽUJSKO akcija ᐅ Cijena od ️ 1,19 - Moj Katalog",
+     "url": "https://mojkatalog.hr/proizvodi/ozujsko"
+    },
+    {
+     "title": "Ožujsko proizvodi - Cijene i Akcije - Cjenoteka",
+     "url": "https://cjenoteka.hr/b/ozujsko/"
+    },
+    {
+     "title": "Ožujsko Svijetlo pivo 0,5 l - Konzum",
+     "url": "https://www.konzum.hr/web/products/ozujsko-svijetlo-pivo-0-5-l"
+    },
+    {
+     "title": "Ožujsko Svijetlo pivo 6x0,5 l - Konzum",
+     "url": "https://www.konzum.hr/web/products/ozujsko-pivo-6x0-5-l-lim"
+    },
+    {
+     "title": "OŽUJSKO pivo bačva 30l - Cjenoteka",
+     "url": "https://cjenoteka.hr/p/ozujsko-pivo-bacva-30l/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:47:30.852Z"
+  },
+  "heineken|dubrovnik": {
+   "beer": "Heineken",
+   "city": "Dubrovnik, Croatia",
+   "summary": "No recent pub or bar prices were found in the results. In Croatian supermarkets and shops, standard Heineken is widely available with promotional or base prices shown across major chains like Lidl, Spar, Interspar, and Ribola, though specific container sizes are often omitted in the general price listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.83,
+    "high": 3.07,
+    "size": "per liter (calculated from listings)"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 2.83,
+     "size": "per liter",
+     "when": "listing"
+    },
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 2.83,
+     "size": "per liter",
+     "when": "listing"
+    },
+    {
+     "place": "Ribola",
+     "kind": "shop",
+     "price": 1.55,
+     "size": "unspecified package",
+     "when": "listing"
+    },
+    {
+     "place": "KTC",
+     "kind": "shop",
+     "price": 2.9,
+     "size": "per liter",
+     "when": "listing"
+    },
+    {
+     "place": "Metro",
+     "kind": "shop",
+     "price": 3.07,
+     "size": "per liter",
+     "when": "listing"
+    }
+   ],
+   "availability": "Heineken is commonly stocked in major national supermarket chains across Croatia including Lidl, Spar, Interspar, Konzum, and Studenac.",
+   "confidence": "medium",
+   "cc": "HR",
+   "sources": [
+    {
+     "title": "HEINEKEN - Konzum",
+     "url": "https://www.konzum.hr/web/o/HEINEKEN"
+    },
+    {
+     "title": "Heineken: akcija i cijena danas, najniže cijene | akcijedanas.com",
+     "url": "https://akcijedanas.com/hr/proizvodi/heineken/"
+    },
+    {
+     "title": "Heineken Pivo: Akcija i Cijena (Ribola) od 06.05. | NajCijena.hr",
+     "url": "https://najcijena.hr/akcija/heineken-pivo-358749"
+    },
+    {
+     "title": "Heineken pivo akcija - najbolje ponude i popusti⚡",
+     "url": "https://www.kimbino.hr/proizvodi/heineken-pivo/"
+    },
+    {
+     "title": "Usporedi cijene",
+     "url": "https://usporedicijene.info/?value=heineken&type=name"
+    },
+    {
+     "title": "Heineken svijetlo pivo 5% 0,4 l - cijene.hr",
+     "url": "https://www.cijene.hr/piva/heineken-svijetlo-pivo-5-0-cijena4-l-748969451"
+    },
+    {
+     "title": "Heineken pivo 400 ml - cijene.hr",
+     "url": "https://www.cijene.hr/piva/heineken-pivo-400-ml-cijena-756896201"
+    },
+    {
+     "title": "Heineken proizvodi - Cijene i Akcije - Cjenoteka",
+     "url": "https://cjenoteka.hr/b/heineken/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:47:50.099Z"
+  },
+  "mythos|athens": {
+   "beer": "Mythos",
+   "city": "Athens, Greece",
+   "summary": "Mythos beer is widely available in Greek supermarkets such as Lidl, with prices starting from around 0.91 EUR to 1.08 EUR for a 330ml size. Pub and bar prices are not mentioned in the search results, so data for on-trade locations is currently unavailable.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.91,
+    "high": 1.08,
+    "size": "330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 1.08,
+     "size": "330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Greek supermarkets like Lidl and other national chains.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μύθος Μπύρα Μύθος 330ml — τιμές σε σούπερ μάρκετ | Agorasmart",
+     "url": "https://agorasmart.gr/product/mythos-330ml"
+    },
+    {
+     "title": "MYTHOS τιμές 2026 από 0,91 € — 35 προϊόντα σε σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/brand/mythos"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:08.249Z"
+  },
+  "mythos|athina": {
+   "beer": "Mythos",
+   "city": "Athens, Greece",
+   "summary": "Mythos beer is widely available in Greek supermarkets such as Lidl, with prices starting from around 0.91 EUR to 1.08 EUR for a 330ml size. Pub and bar prices are not mentioned in the search results, so data for on-trade locations is currently unavailable.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.91,
+    "high": 1.08,
+    "size": "330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 1.08,
+     "size": "330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Greek supermarkets like Lidl and other national chains.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μύθος Μπύρα Μύθος 330ml — τιμές σε σούπερ μάρκετ | Agorasmart",
+     "url": "https://agorasmart.gr/product/mythos-330ml"
+    },
+    {
+     "title": "MYTHOS τιμές 2026 από 0,91 € — 35 προϊόντα σε σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/brand/mythos"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:08.249Z"
+  },
+  "alfa|athens": {
+   "beer": "Alfa",
+   "city": "Athens, Greece",
+   "summary": "Alfa beer is widely available in supermarkets across Greece, with a 6-pack of 330ml bottles starting from 5,31 € at Lidl. Pub and bar prices are not mentioned in the current listings, and evidence for on-trade prices is thin. It is commonly stocked in major Greek supermarket chains like Lidl and Sklavenitis.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.31,
+    "high": 5.31,
+    "size": "6 x 330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 5.31,
+     "size": "6 x 330 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets across Greece.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μπύρα Alfa 6-πακ 6x330ml — τιμή από 5,31 € σε 12 σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/product/bira-alfa-6x330ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:33.676Z"
+  },
+  "alfa|athina": {
+   "beer": "Alfa",
+   "city": "Athens, Greece",
+   "summary": "Alfa beer is widely available in supermarkets across Greece, with a 6-pack of 330ml bottles starting from 5,31 € at Lidl. Pub and bar prices are not mentioned in the current listings, and evidence for on-trade prices is thin. It is commonly stocked in major Greek supermarket chains like Lidl and Sklavenitis.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.31,
+    "high": 5.31,
+    "size": "6 x 330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 5.31,
+     "size": "6 x 330 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets across Greece.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μπύρα Alfa 6-πακ 6x330ml — τιμή από 5,31 € σε 12 σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/product/bira-alfa-6x330ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:33.676Z"
+  },
+  "fix hellas|athens": {
+   "beer": "Fix Hellas",
+   "city": "Athens, Greece",
+   "summary": "No specific prices for Fix Hellas were found in the provided results, as listings require logging in or checking price comparison platforms directly. It is commonly stocked in major Greek supermarkets and online shops, but evidence of current pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "330 ml or 500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Widely available in Greek supermarkets and online grocery stores.",
+   "confidence": "low",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μπύρα FIX HELLAS 5+1ΔΩΡΟ (6x330ml) | The Mart",
+     "url": "https://www.themart.gr/fix-hellas-mpura-kouti-5-1-doro-6x330ml-2115391200019.html"
+    },
+    {
+     "title": "FIX HELLAS | The Mart",
+     "url": "https://www.themart.gr/brand/fix-hellas-75249/"
+    },
+    {
+     "title": "FIX | Μπύρα Lager Φιάλη 500ml - ab.gr",
+     "url": "https://www.ab.gr/el/eshop/Kava-anapsyktika-nera-xiroi-karpoi/Mpyres/Mpyres-Lager/Mpyra-Lager-Fiali-500ml/p/7088277"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:50.318Z"
+  },
+  "fix hellas|athina": {
+   "beer": "Fix Hellas",
+   "city": "Athens, Greece",
+   "summary": "No specific prices for Fix Hellas were found in the provided results, as listings require logging in or checking price comparison platforms directly. It is commonly stocked in major Greek supermarkets and online shops, but evidence of current pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "330 ml or 500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Widely available in Greek supermarkets and online grocery stores.",
+   "confidence": "low",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μπύρα FIX HELLAS 5+1ΔΩΡΟ (6x330ml) | The Mart",
+     "url": "https://www.themart.gr/fix-hellas-mpura-kouti-5-1-doro-6x330ml-2115391200019.html"
+    },
+    {
+     "title": "FIX HELLAS | The Mart",
+     "url": "https://www.themart.gr/brand/fix-hellas-75249/"
+    },
+    {
+     "title": "FIX | Μπύρα Lager Φιάλη 500ml - ab.gr",
+     "url": "https://www.ab.gr/el/eshop/Kava-anapsyktika-nera-xiroi-karpoi/Mpyres/Mpyres-Lager/Mpyra-Lager-Fiali-500ml/p/7088277"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:48:50.318Z"
+  },
+  "vergina lager|athens": {
+   "beer": "Vergina Lager",
+   "city": "Athens, Greece",
+   "summary": "Vergina Lager is available in Greek supermarkets such as Sklavenitis, where a 500 ml bottle is priced at 1.62 € and a 9x330ml multipack is listed at 7.47 €. No pub prices or specific bar listings were found in the results. Evidence for shop pricing is solid, but pub pricing is missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.62,
+    "high": 7.47,
+    "size": "500 ml bottle / 9x330ml pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "ΣΚΛΑΒΕΝΙΤΗΣ",
+     "kind": "shop",
+     "price": 1.62,
+     "size": "500ml",
+     "when": "listing"
+    },
+    {
+     "place": "ΣΚΛΑΒΕΝΙΤΗΣ",
+     "kind": "shop",
+     "price": 7.47,
+     "size": "9x330ml +3 Δώρο",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available in major Greek supermarkets like Sklavenitis and AB Vassilopoulos.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "ΒΕΡΓΙΝΑ Μπίρα Lager 9x330ml +3 Δώρο | ΣΚΛΑΒΕΝΙΤΗΣ",
+     "url": "https://www.sklavenitis.gr/kava/mpires-milites/mpires-lager/vergina-mpira-lager-9x330ml-3-doro-1562580/"
+    },
+    {
+     "title": "ΒΕΡΓΙΝΑ Μπίρα Lager 500ml - SKLAVENITIS",
+     "url": "https://www.sklavenitis.gr/kava/mpires-milites/mpires-lager/vergina-mpira-500ml-230249/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:49:31.666Z"
+  },
+  "vergina lager|athina": {
+   "beer": "Vergina Lager",
+   "city": "Athens, Greece",
+   "summary": "Vergina Lager is available in Greek supermarkets such as Sklavenitis, where a 500 ml bottle is priced at 1.62 € and a 9x330ml multipack is listed at 7.47 €. No pub prices or specific bar listings were found in the results. Evidence for shop pricing is solid, but pub pricing is missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.62,
+    "high": 7.47,
+    "size": "500 ml bottle / 9x330ml pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "ΣΚΛΑΒΕΝΙΤΗΣ",
+     "kind": "shop",
+     "price": 1.62,
+     "size": "500ml",
+     "when": "listing"
+    },
+    {
+     "place": "ΣΚΛΑΒΕΝΙΤΗΣ",
+     "kind": "shop",
+     "price": 7.47,
+     "size": "9x330ml +3 Δώρο",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available in major Greek supermarkets like Sklavenitis and AB Vassilopoulos.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "ΒΕΡΓΙΝΑ Μπίρα Lager 9x330ml +3 Δώρο | ΣΚΛΑΒΕΝΙΤΗΣ",
+     "url": "https://www.sklavenitis.gr/kava/mpires-milites/mpires-lager/vergina-mpira-lager-9x330ml-3-doro-1562580/"
+    },
+    {
+     "title": "ΒΕΡΓΙΝΑ Μπίρα Lager 500ml - SKLAVENITIS",
+     "url": "https://www.sklavenitis.gr/kava/mpires-milites/mpires-lager/vergina-mpira-500ml-230249/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:49:31.666Z"
+  },
+  "mythos|crete": {
+   "beer": "Mythos",
+   "city": "Crete, Greece",
+   "summary": "Mythos beer is widely available in supermarkets across Greece, with Lidl offering a 330ml bottle starting at 1.08 € and overall brand prices starting from 0.91 €. Pub and bar prices are not mentioned in the current listings. Evidence for shop prices is clear, while pub pricing is absent.",
+   "currency": "EUR",
+   "shop": {
+    "low": 0.91,
+    "high": 1.08,
+    "size": "330ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 1.08,
+     "size": "330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Greek supermarkets like Lidl, Sklavenitis, and AB Vassilopoulos.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μύθος Μπύρα Μύθος 330ml — τιμές σε σούπερ μάρκετ | Agorasmart",
+     "url": "https://agorasmart.gr/product/mythos-330ml"
+    },
+    {
+     "title": "MYTHOS τιμές 2026 από 0,91 € — 35 προϊόντα σε σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/brand/mythos"
+    },
+    {
+     "title": "MYTHOS Μπίρα Lager 330ml - SKLAVENITIS",
+     "url": "https://www.sklavenitis.gr/kava/mpires-milites/mpires-lager/-5464516/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:49:48.429Z"
+  },
+  "alfa|crete": {
+   "beer": "Alfa",
+   "city": "Crete, Greece",
+   "summary": "No recent pub prices found online yet. Alfa beer 6x330ml is available in Greek supermarkets starting from 5.31 EUR at Lidl, and is also stocked at chains like Sklavenitis and The Mart.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.31,
+    "high": null,
+    "size": "6 x 330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Lidl",
+     "kind": "shop",
+     "price": 5.31,
+     "size": "6x330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly found in Greek supermarkets and wholesale stores.",
+   "confidence": "medium",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Μπύρα Alfa 6-πακ 6x330ml — τιμή από 5,31 € σε 12 σούπερ μάρκετ | AgoraSmart",
+     "url": "https://agorasmart.gr/product/bira-alfa-6x330ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:50:07.553Z"
+  },
+  "fix hellas|crete": {
+   "beer": "Fix Hellas",
+   "city": "Crete, Greece",
+   "summary": "No specific prices for Fix Hellas were found in the current search results, though it is widely listed across Greek supermarkets and online catalogues. Evidence for exact shop or pub prices is currently missing.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "330 ml or 500 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint or bottle"
+   },
+   "examples": [],
+   "availability": "Commonly stocked in Greek supermarkets such as My Market, AB Vassilopoulos, and The Mart.",
+   "confidence": "low",
+   "cc": "GR",
+   "sources": [
+    {
+     "title": "Σύγκρινε τιμές: Μπύρα FIX 8x330ml | MarketScout",
+     "url": "https://www.marketscout.gr/products/111630"
+    },
+    {
+     "title": "Μπύρα FIX HELLAS 5+1ΔΩΡΟ (6x330ml) | The Mart",
+     "url": "https://www.themart.gr/fix-hellas-mpura-kouti-5-1-doro-6x330ml-2115391200019.html"
+    },
+    {
+     "title": "Μπύρες Fix - BestPrice.gr",
+     "url": "https://www.bestprice.gr/cat/3188/beers/f/1_28925/fix.html"
+    },
+    {
+     "title": "Fix Μπίρα Κουτί 330ml | mymarket.gr",
+     "url": "https://www.mymarket.gr/fix-mpira-kouti-330ml"
+    },
+    {
+     "title": "FIX HELLAS | The Mart",
+     "url": "https://www.themart.gr/brand/fix-hellas-75249/"
+    },
+    {
+     "title": "Fix Μπύρα Φιάλη 500ml - mymarket.gr",
+     "url": "https://www.mymarket.gr/fix-mpyra-fiali-500ml"
+    },
+    {
+     "title": "FIX | Μπύρα Lager Φιάλη 500ml - ab.gr",
+     "url": "https://www.ab.gr/el/eshop/Kava-anapsyktika-nera-xiroi-karpoi/Mpyres/Mpyres-Lager/Mpyra-Lager-Fiali-500ml/p/7088277"
+    },
+    {
+     "title": "FIX HELLAS lager μπύρα 500ml - MrPanda.gr",
+     "url": "https://mrpanda.gr/p/2671-fix-hellas-lager-mpyra-500ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:51:25.837Z"
+  },
+  "carlsberg danish pilsner|paphos": {
+   "beer": "Carlsberg Danish Pilsner",
+   "city": "Paphos, Cyprus",
+   "summary": "No recent prices found online yet for Carlsberg Danish Pilsner in or near Paphos, Cyprus, as the available results only mention international or US stores.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not available from the current search results for Cyprus.",
+   "confidence": "low",
+   "cc": "CY",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:52:13.513Z"
+  },
+  "cisk lager|valletta": {
+   "beer": "Cisk Lager",
+   "city": "Valletta, Malta",
+   "summary": "No recent local shop or pub prices for Cisk Lager in Valletta, Malta, were found in the search results, as the available listings are from UK-based merchants. Evidence is thin for actual prices in Malta.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not specified in local Valletta results.",
+   "confidence": "low",
+   "cc": "MT",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:52:55.688Z"
+  },
+  "hopleaf pale ale|valletta": {
+   "beer": "Hopleaf Pale Ale",
+   "city": "Valletta, Malta",
+   "summary": "No recent prices found online yet for Hopleaf Pale Ale in shops or pubs, though the search results confirm it is widely stocked by local supermarkets like Welbee's and online beverage specialists like Farsonsdirect and Hansa in Malta. Evidence for exact pricing is thin as no specific numerical prices were provided in the listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "250 ml bottle / 330 ml can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available across Malta through major supermarket chains like Welbee's and online beverage distributors such as Farsonsdirect and Hansa.",
+   "confidence": "low",
+   "cc": "MT",
+   "sources": [
+    {
+     "title": "Hopleaf Pale Ale Can - Pack of 4 — Farsonsdirect Malta",
+     "url": "https://farsonsdirect.com/products/hopleaf-pale-ale-can-pack-of-4"
+    },
+    {
+     "title": "Welbee's Supermarkets - Shop online or in-store - Best prices!",
+     "url": "https://welbees.mt/item/hopleaf-pale-ale-bottle-250ml/0000043220"
+    },
+    {
+     "title": "Hopleaf Cans - Hansa",
+     "url": "https://www.hansa.com.mt/product/hopleaf-cans/"
+    },
+    {
+     "title": "Hopleaf Pale Ale Beer 25cl - Guido Vella",
+     "url": "https://guidovella.com/product/hopleaf-bottle-25cl/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:53:35.465Z"
+  },
+  "guinness draught|valletta": {
+   "beer": "Guinness Draught",
+   "city": "Valletta, Malta",
+   "summary": "No recent prices found online yet for Guinness Draught in or near Valletta, Malta, as all available search results are restricted to UK supermarkets. Evidence for local shops and pubs in Malta is completely absent.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Availability information for Valletta, Malta is not present in the results.",
+   "confidence": "low",
+   "cc": "MT",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T09:53:53.585Z"
   }
  }
 }

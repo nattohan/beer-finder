@@ -64,7 +64,9 @@ const ENGINES = [{ name: 'ddg', run: (q, kl) => ddg(q, kl), fails: 0, used: 0 },
 async function gather(beer, city) {
   const cc = countryOf(city), c = String(city).split(',')[0].trim(), ct = W.COUNTRIES[cc], w = W.LANGW[ct?.lang || 'en'] || W.LANGW.en;
   // Two searches per beer (English + local language), spread over the engines, gently, so we don't get blocked.
-  const qs = [[`${beer} price ${ct && ct.lang !== 'en' ? '' : c}`.trim(), 'en'], ct && ct.lang !== 'en' ? [`${beer} ${w.price} ${c}`, 'local'] : [`"${beer}" pint price ${c} pub`, 'en']];
+  const local = ct && ct.lang !== 'en';
+  const qs = [local ? [`${beer} ${w.beer} ${w.price} ${w.shop}`, 'local'] : [`${beer} beer price supermarket`, 'en'],
+              local ? [`${beer} ${c} ${w.bar} ${w.price}`, 'local'] : [`"${beer}" pint price ${c} pub`, 'en']];
   const seen = new Set(), res = [];
   // Keep only results that name the beer (search engines sometimes drift off-topic).
   const key = norm(beer).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter(x => x.length > 2 && !['the','beer','lager','original','premium'].includes(x));
@@ -94,7 +96,7 @@ Using ONLY these results, work out what people currently pay for "${beer}" in sh
 Shop prices from national supermarket or online shop listings in ${ct ? ct.n : 'the same country'} count (chains usually price the same nationwide); say which shop.
 Ignore results about other beers, other variants (e.g. alcohol-free, dark or radler versions unless that is the beer asked about) or other countries. If the results show nothing useful, say so and use null values; never guess numbers.
 Reply with ONLY one JSON object, no markdown fences:
-{"summary": "2-3 plain English sentences (translate anything in other languages): typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
+{"summary": "2-3 plain English sentences written for someone using a beer app (never mention \"search results\"; if nothing useful, say e.g. \"No recent prices found online yet.\"), translating anything in other languages: typical shop price, typical pub price, where it's commonly found, any current deals. Say clearly if evidence is thin.",
  "currency": "${ct?.cur || 'GBP'} (or the currency actually shown)",
  "shop": {"low": number|null, "high": number|null, "size": "e.g. 500 ml bottle, 4 x 330 ml"},
  "pub": {"low": number|null, "high": number|null, "size": "e.g. pint, 0.5 l"},
@@ -155,6 +157,8 @@ for (const { beer, city } of jobs.slice(0, LIMIT)) {
   const key = norm(beer) + '|' + cityKey(city);
   try {
     const d = await ask(beer, city);
+    const had = prev.items?.[key], hasPrice = x => x && [x.shop?.low, x.pub?.low].some(v => v != null);
+    if (hasPrice(had) && !hasPrice(d) && Date.now() - Date.parse(had.at) < 21 * 86400e3) { console.log(`keep ${beer} / ${city}: nothing new, keeping the earlier summary`); continue; }
     items[key] = { beer, city, ...d, at: new Date().toISOString() };
     for (const al of aliases[cityKey(city)] || []) items[norm(beer) + '|' + al] = items[key];
     ok++; noResults = 0; console.log(`ok   ${beer} / ${city}: ${String(d.summary).slice(0, 90)}`);

@@ -2,12 +2,12 @@ name: Daily price summaries
 
 on:
   schedule:
-    - cron: '30 5 * * *'   # every day, early morning UK time
+    - cron: '15 */3 * * *'   # every 3 hours, 25 at a time, so the search engines don't block us
   workflow_dispatch:
     inputs:
       max_items:
         description: 'How many beer/city summaries to refresh'
-        default: '90'
+        default: '25'
       only:
         description: 'Optional: only beers/cities containing this text'
         default: ''
@@ -39,7 +39,7 @@ jobs:
       - name: Ask Gemini for price summaries
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_ITEMS: ${{ inputs.max_items || '90' }}
+          MAX_ITEMS: ${{ inputs.max_items || '25' }}
           ONLY: ${{ inputs.only }}
           DEBUG: ${{ inputs.debug }}
         run: node scripts/summarise.mjs

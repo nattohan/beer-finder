@@ -145,7 +145,7 @@ for (const [city, v] of Object.entries(cfg.cities)) { const beers = Array.isArra
 for (const x of await fromSharedLog(cfg.extraFromSharedLog)) if (!jobs.some(j => norm(j.beer) === norm(x.beer) && cityKey(j.city) === cityKey(x.city))) jobs.push(x);
 
 const items = { ...prev.items };
-let ok = 0, failed = 0;
+let ok = 0, failed = 0, noResults = 0;
 // Refresh the oldest summaries first, so a long list is covered over a few days.
 const age = j => Date.parse(prev.items?.[norm(j.beer) + '|' + cityKey(j.city)]?.at || 0) || 0;
 jobs.sort((x, y) => age(x) - age(y));
@@ -157,12 +157,13 @@ for (const { beer, city } of jobs.slice(0, LIMIT)) {
     const d = await ask(beer, city);
     items[key] = { beer, city, ...d, at: new Date().toISOString() };
     for (const al of aliases[cityKey(city)] || []) items[norm(beer) + '|' + al] = items[key];
-    ok++; console.log(`ok   ${beer} / ${city}: ${String(d.summary).slice(0, 90)}`);
+    ok++; noResults = 0; console.log(`ok   ${beer} / ${city}: ${String(d.summary).slice(0, 90)}`);
     // Save as we go, so a timeout or cancel keeps what was done.
     await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), items }, null, 1));
-  } catch (e) { failed++; console.log(`fail ${beer} / ${city}: ${e.message}`); if (e.stop) break; }
+  } catch (e) { failed++; console.log(`fail ${beer} / ${city}: ${e.message}`); if (e.stop) break;
+    if (/no search results/.test(e.message) && ++noResults >= 3) { console.log('searches are being blocked; stopping until the next run'); break; } }
   await sleep(7000); // stay inside the free tier's per-minute limit
 }
 await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), model: MODEL, items }, null, 1));
 console.log(`done: ${ok} updated, ${failed} failed, ${Object.keys(items).length} stored`);
-if (!ok && jobs.length) process.exit(1);
+if (!ok && jobs.length && !noResults) process.exit(1);

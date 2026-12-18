@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:54:15.662Z",
+ "updated": "2026-12-18T00:18:08.230Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -196,6 +196,1620 @@
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T22:54:08.661Z"
+  },
+  "guinness draught|nottingham": {
+   "beer": "Guinness Draught",
+   "city": "Nottingham, UK",
+   "summary": "Guinness Draught in shops ranges from about £9.50 to £16.86 depending on pack size, with current supermarket deals such as £13.00 for a 12-pack at Tesco with a Clubcard. Pub and bar prices are not mentioned in the search results, so local on-trade pricing is unavailable. It is commonly found across major UK supermarkets like Tesco, Asda, Morrisons, and Waitrose.",
+   "currency": "GBP",
+   "shop": {
+    "low": 9.5,
+    "high": 16.86,
+    "size": "8 x 440 ml to 12 x 440 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 13,
+     "size": "12 x 440ml",
+     "when": "2027-01-01"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 16.86,
+     "size": "12 x 440ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely stocked in major UK supermarkets and online grocery stores.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Guinness Draught 12 X 440Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/313831995"
+    },
+    {
+     "title": "Guinness Price UK — Tesco, Morrisons & Asda | Beer Sniper",
+     "url": "https://beersniper.co.uk/guinness"
+    },
+    {
+     "title": "Guinness Draught Stout Beer 8 x Can 8x440 (8 x 440ml) - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/guinness-draught-stout/OPC100"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:04:39.075Z"
+  },
+  "peroni nastro azzurro|nottingham": {
+   "beer": "Peroni Nastro Azzurro",
+   "city": "Nottingham, UK",
+   "summary": "Peroni Nastro Azzurro is commonly found in major UK supermarkets like Tesco, Sainsbury's, Asda, Morrisons, and Waitrose. Shop multipack prices range from £13.00 for a 12-pack up to £27.50 for larger packs, with promotional clubcard offers bringing 12-packs down to £13.00 and 18-packs down to £19.00. No pub prices were provided in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 13,
+    "high": 27.5,
+    "size": "12 x 330ml or 18 x 330ml bottles"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 13,
+     "size": "12 x 330ml bottles",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 19,
+     "size": "18 x 330ml bottles",
+     "when": "listing"
+    },
+    {
+     "place": "Sainsbury's",
+     "kind": "shop",
+     "price": 13,
+     "size": "12 x 330ml bottles",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk supermarket comparison",
+     "kind": "shop",
+     "price": 18,
+     "size": "18 x 330ml bottles",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk supermarket comparison",
+     "kind": "shop",
+     "price": 20,
+     "size": "12 x 330ml bottles",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely available across major national supermarkets including Tesco, Sainsbury's, Asda, Morrisons, and Waitrose.",
+   "confidence": "high",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Peroni Nastro Azzurro Beer Lager Bottles 12x330ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/312340157"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Beer Lager Bottles 18x330ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/312227186"
+    },
+    {
+     "title": "Peroni Beer Price UK — Tesco & Morrisons | Beer Sniper",
+     "url": "https://beersniper.co.uk/peroni"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Lager Beer Bottle Pack (18 x 330ml ... - Trolley ...",
+     "url": "https://www.trolley.co.uk/product/peroni-nastro-azzurro-lager-beer-bottle/GXN914"
+    },
+    {
+     "title": "Peroni Nastro Azzurro Lager Multipack 12x33cl (12 x 330ml ... - Trolley ...",
+     "url": "https://www.trolley.co.uk/product/peroni-nastro-azzurro-lager-beer/QWR972"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:04:57.838Z"
+  },
+  "moretti|nottingham": {
+   "beer": "Moretti",
+   "city": "Nottingham, UK",
+   "summary": "In shops, Birra Moretti is commonly available in multi-packs, such as a 12x330ml bottle pack priced between £10.00 (with a Tesco Clubcard deal) and £18.00. The national average price for a pint of Moretti in pubs is £6.71, though specific pub prices in Nottingham were not detailed. It is widely stocked across major UK supermarkets like Tesco, Asda, Morrisons, and Sainsbury's.",
+   "currency": "GBP",
+   "shop": {
+    "low": 10,
+    "high": 18,
+    "size": "12 x 330 ml"
+   },
+   "pub": {
+    "low": 6.71,
+    "high": 6.71,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 10,
+     "size": "12x330ml",
+     "when": "2026-12-17"
+    },
+    {
+     "place": "UK Average (CheapestPint.uk)",
+     "kind": "bar",
+     "price": 6.71,
+     "size": "pint",
+     "when": "2026"
+    }
+   ],
+   "availability": "Widely available in major UK supermarkets like Tesco, Asda, Sainsbury's, and Morrisons, as well as in pubs nationwide.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Birra Moretti Premium Lager Beer Bottle 12x330ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/290773107"
+    },
+    {
+     "title": "Birra Moretti Prices UK — Supermarket Offers | Beer Sniper",
+     "url": "https://beersniper.co.uk/birra-moretti"
+    },
+    {
+     "title": "How Much Is a Pint of Moretti? UK Prices 2026 | CheapestPint.uk",
+     "url": "https://www.cheapestpint.uk/how-much-is-a-pint-of/moretti/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:05:15.916Z"
+  },
+  "stella artois|nottingham": {
+   "beer": "Stella Artois",
+   "city": "Nottingham, UK",
+   "summary": "Stella Artois is available in major supermarkets like Tesco, where multipacks such as an 18x440ml pack are priced around £12 to £17.85 with offers. Pub prices average £4.41 a pint nationally based on crowdsourced data, though specific pub prices in Nottingham were not detailed. Evidence for exact local pub prices is thin.",
+   "currency": "GBP",
+   "shop": {
+    "low": 12,
+    "high": 23.5,
+    "size": "18 x 440ml or 24 x 440ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 12,
+     "size": "18 x 440ml",
+     "when": "2027-01-01"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 16,
+     "size": "24 x 440ml",
+     "when": "2027-01-01"
+    },
+    {
+     "place": "Trolley.co.uk",
+     "kind": "shop",
+     "price": 13.5,
+     "size": "18 x 440ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets like Tesco, Asda, Morrisons, and Sainsbury's.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Stella Artois Lager 18X440ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/307345928"
+    },
+    {
+     "title": "Stella Artois Belgium Premium Lager Beer 24x440ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/390115143"
+    },
+    {
+     "title": "Stella Artois Premium Lager Beer Cans (18 x 440ml) | £13.50 Best Price ...",
+     "url": "https://www.trolley.co.uk/product/stella-artois-premium-lager-beer-cans/EPD526"
+    },
+    {
+     "title": "How Much Is a Pint of Stella Artois? UK Prices 2026 - cheapestpint.uk",
+     "url": "https://www.cheapestpint.uk/how-much-is-a-pint-of/stella-artois/"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:05:34.235Z"
+  },
+  "madri excepcional|nottingham": {
+   "beer": "Madri Excepcional",
+   "city": "Nottingham, UK",
+   "summary": "Madri Excepcional is widely available in major UK supermarkets like Asda, Morrisons, Tesco, Sainsbury's, and Waitrose. Shop prices generally range from £2.70 for a single 660ml bottle up to around £20.50 for larger multi-packs, with some promotional offers available. There is no pub or bar pricing data included in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.7,
+    "high": 20.5,
+    "size": "660ml bottle to 15 x 440ml cans"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Morrisons",
+     "kind": "shop",
+     "price": 10.02,
+     "size": "12 x 330ml bottles",
+     "when": "11 Dec"
+    },
+    {
+     "place": "Trolley.co.uk listing",
+     "kind": "shop",
+     "price": 2.7,
+     "size": "660ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk listing",
+     "kind": "shop",
+     "price": 12,
+     "size": "12 x 330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk listing",
+     "kind": "shop",
+     "price": 15,
+     "size": "15 x 440ml",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk listing",
+     "kind": "shop",
+     "price": 3.95,
+     "size": "660ml bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked across major UK supermarkets including Asda, Tesco, Sainsbury's, Morrisons, and Waitrose.",
+   "confidence": "high",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Madri Excepcional Premium Lager Beer (12 x 330ml) - Starting from £12. ...",
+     "url": "https://www.trolley.co.uk/product/madri-excepcional/CRT934"
+    },
+    {
+     "title": "Madri Excepcional (15 x 440ml) - Compare Prices & Where To Buy ...",
+     "url": "https://www.trolley.co.uk/product/madri-excepcional-can/NWZ887"
+    },
+    {
+     "title": "Madri Excepcional Price UK — Tesco & Morrisons | Beer Sniper",
+     "url": "https://beersniper.co.uk/madri-excepcional"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle (660ml) - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/madri-excepcional-lager/YEI061"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:05:53.742Z"
+  },
+  "camden hells lager|nottingham": {
+   "beer": "Camden Hells Lager",
+   "city": "Nottingham, UK",
+   "summary": "Camden Hells Lager is available in supermarkets and online shops in the UK such as Waitrose and Co-op, with single 330ml bottles priced around £2.25 and larger multi-packs available, though evidence for specific Nottingham pub prices is absent from the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.25,
+    "high": 14.95,
+    "size": "330ml bottle to 12 x 330ml pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Waitrose",
+     "kind": "shop",
+     "price": 2.25,
+     "size": "330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Co-op",
+     "kind": "shop",
+     "price": 14.95,
+     "size": "12 x 330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets and online grocers.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Camden Hells (12 x 330ml) - Compare Prices & Where To Buy - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/camden-hells-lager/DBG780"
+    },
+    {
+     "title": "Camden Hells Lager (330ml) - Compare Prices & Where To Buy - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/camden-hells-lager/UNH708"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:06:11.675Z"
+  },
+  "brewdog punk ipa|nottingham": {
+   "beer": "BrewDog Punk IPA",
+   "city": "Nottingham, UK",
+   "summary": "Evidence for specific local prices in Nottingham pubs or shops for BrewDog Punk IPA is thin, as the search results only provide national online supermarket listings without explicit prices shown except for a single 440ml Tesco listing at £3.00. Therefore, exact shop price ranges cannot be fully determined, and pub prices are entirely absent from the results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 3,
+    "high": 3,
+    "size": "440 ml can"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 3,
+     "size": "440 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "BrewDog Punk IPA is widely stocked across major UK supermarkets and national online grocers.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Brewdog Punk Ipa Beer 440Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/308107419"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:06:30.009Z"
+  },
+  "castle rock harvest pale|nottingham": {
+   "beer": "Castle Rock Harvest Pale",
+   "city": "Nottingham, UK",
+   "summary": "Evidence for current shop and pub prices for Castle Rock Harvest Pale in the provided search results is thin, as no specific numerical prices are listed. The beer is available via supermarkets like ASDA and Waitrose, as well as the Castle Rock Brewery shop and various online stockists. Due to the lack of price figures, price ranges and example listings are unavailable.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in supermarkets and online retailers, as well as directly from the brewery shop.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Harvest Pale - Castle Rock Brewery",
+     "url": "https://www.castlerockbrewery.co.uk/beers/harvest-pale/"
+    },
+    {
+     "title": "Harvest Pale - 3 Bottle Pack - Castle Rock Brewery Shop",
+     "url": "https://shop.castlerockbrewery.co.uk/products/harvest-pale-3-bottle-pack"
+    },
+    {
+     "title": "Castle Rock Brewery Harvest Pale Ale 500ml - ASDA Groceries",
+     "url": "https://www.asda.com/groceries/product/xx-ale/castle-rock-brewery-harvest-pale-ale-500ml/3002323"
+    },
+    {
+     "title": "Harvest Pale - Case of 8 - Castle Rock Brewery Shop",
+     "url": "https://shop.castlerockbrewery.co.uk/products/harvest-pale-pack-of-8"
+    },
+    {
+     "title": "3 Bottle Gift Pack - Harvest Pale - Castle Rock Brewery",
+     "url": "https://www.castlerockbrewery.co.uk/shop/beers/3-bottle-harvest-pale-gift-pack/"
+    },
+    {
+     "title": "Castle Rock Harvest Pale Ale England | Waitrose & Partners",
+     "url": "https://www.waitrose.com/ecom/products/castle-rock-harvest-pale-ale-england/669113-94965-94966"
+    },
+    {
+     "title": "Castle Rock - Harvest Pale 9G - The Liquorman",
+     "url": "https://www.theliquorman.com/products/harvest-pale-9g"
+    },
+    {
+     "title": "Castle Rock Harvest Pale 9G Cask - Inn Express",
+     "url": "https://www.inn-express.com/ale/castle-rock-harvest-pale-9g-cask"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:06:48.139Z"
+  },
+  "doom bar|nottingham": {
+   "beer": "Doom Bar",
+   "city": "Nottingham, UK",
+   "summary": "Evidence for specific local pub and shop prices in Nottingham is thin, but national supermarket listings show Doom Bar Amber Ale multi-packs available across major UK chains ranging from £9.50 to £13.75. No specific pub prices were found in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 9.5,
+    "high": 13.75,
+    "size": "10 x 440 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Trolley.co.uk price comparison",
+     "kind": "shop",
+     "price": 9.5,
+     "size": "10 x 440 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets and online retailers.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Doom Bar Amber Ale 10x10x440 (10 x 440ml) - Compare Prices & Where To ...",
+     "url": "https://www.trolley.co.uk/product/doom-bar-amber-ale/TNH935"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:07:06.279Z"
+  },
+  "pilsner urquell|nottingham": {
+   "beer": "Pilsner Urquell",
+   "city": "Nottingham, UK",
+   "summary": "Pilsner Urquell is available in UK supermarkets such as Tesco, Sainsbury's, Asda, and Waitrose, with 500ml bottles typically priced around £2.50 to £2.95, and multi-packs or cans ranging from £5.82 upwards. There is no specific pub price data available in the search results for Nottingham. Evidence for pub prices is absent, and shop prices rely on national supermarket listings.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.5,
+    "high": 2.95,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Asda",
+     "kind": "shop",
+     "price": 5.82,
+     "size": "cans",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 2.5,
+     "size": "500ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets including Tesco, Asda, Sainsbury's, and Waitrose.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Pilsner Urquell Price UK — Tesco, Morrisons & Asda | Beer Sniper",
+     "url": "https://beersniper.co.uk/pilsner-urquell"
+    },
+    {
+     "title": "Pilsner Urquell Lager (500ml) - Compare Prices & Where To Buy - Trolley ...",
+     "url": "https://www.trolley.co.uk/product/pilsner-urquell-beer/AVF673"
+    },
+    {
+     "title": "Pilsner Urquell 500Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/262019366"
+    },
+    {
+     "title": "Pilsner Urquell Czech Lager Cans The Original Pilsner - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/pilsner-urquell-the-original-pilsner/UTT228"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:07:24.488Z"
+  },
+  "paulaner hefe-weissbier|nottingham": {
+   "beer": "Paulaner Hefe-Weißbier",
+   "city": "Nottingham, UK",
+   "summary": "Evidence for local Nottingham pub or shop prices is extremely thin, with only national supermarket listings available showing Tesco priced Paulaner Hefe-Weissbier at £1.99 per 500ml bottle (currently out of stock) or £3.25 (£2.85 with Clubcard). No specific local Nottingham pub prices or availability are provided in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 1.99,
+    "high": 3.25,
+    "size": "500 ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco Groceries",
+     "kind": "shop",
+     "price": 1.99,
+     "size": "500ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available nationally via online retailers and supermarkets like Tesco, though local Nottingham availability is unconfirmed.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Paulaner Hefe-Weissbier 500Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/262866680"
+    },
+    {
+     "title": "Paulaner Hefe-Weissbier 500Ml - Tesco Groceries",
+     "url": "https://www.tesco.ie/shop/en-IE/products/262866680"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:07:42.796Z"
+  },
+  "leffe blonde|nottingham": {
+   "beer": "Leffe Blonde",
+   "city": "Nottingham, UK",
+   "summary": "Leffe Blonde is widely available in major UK supermarkets like Tesco, Sainsbury's, Morrisons, and Waitrose. Shop prices range from £2.85 for a 500ml bottle at Sainsbury's up to £19.00 for multi-packs, with various clubcard or multi-buy deals available. Pub and bar prices are not mentioned in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.85,
+    "high": 19,
+    "size": "500ml bottle to 12 x 330ml pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 3.4,
+     "size": "750ml",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 15,
+     "size": "12 x 330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Sainsbury's",
+     "kind": "shop",
+     "price": 2.85,
+     "size": "500ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major supermarkets across the UK including Tesco, Sainsbury's, Morrisons, and Waitrose.",
+   "confidence": "high",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Leffe Blonde Beer 750Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/313618160"
+    },
+    {
+     "title": "Leffe Blonde (12 x 330ml) - Compare Prices & Where To Buy - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/leffe-blonde/SBC241"
+    },
+    {
+     "title": "Leffe Blonde Beer 12 X 330 Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/313508707"
+    },
+    {
+     "title": "Leffe Blonde (500ml) - Compare Prices & Where To Buy - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/leffe-blonde/NBE916"
+    },
+    {
+     "title": "Leffe Blonde 500ml - Sainsbury's",
+     "url": "https://sainsburys.co.uk/groceries/product/leffe-blonde-500ml"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:08:00.953Z"
+  },
+  "duvel|nottingham": {
+   "beer": "Duvel",
+   "city": "Nottingham, UK",
+   "summary": "In UK supermarkets like Asda, Morrisons, and Sainsbury's, Duvel 330ml bottles are typically priced between £2.41 and £2.90, with multipack deals also available. Evidence for pub and bar pricing is absent from the search results, as are local Nottingham-specific venues. It is commonly stocked online and in major national supermarket chains.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.41,
+    "high": 2.9,
+    "size": "330ml bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "ASDA Groceries",
+     "kind": "shop",
+     "price": 10,
+     "size": "6 x 330ml",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk price comparison (Asda, Morrisons, Sainsbury's)",
+     "kind": "shop",
+     "price": 2.41,
+     "size": "330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely available across major UK supermarkets and online specialty beer retailers.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Duvel Beer (330ml) - Compare Prices & Where To Buy - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/duvel-beer/YXN379"
+    },
+    {
+     "title": "Duvel Belgian Blond £10 at ASDA Groceries | Hotukdeals",
+     "url": "https://www.hotukdeals.com/deals/duvel-original-belgian-blond-beer-2x-3-pack-6-bottles-total-330ml-84-abv-5063200"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:08:19.403Z"
+  },
+  "asahi super dry|nottingham": {
+   "beer": "Asahi Super Dry",
+   "city": "Nottingham, UK",
+   "summary": "Asahi Super Dry is widely available in major UK supermarkets such as Tesco, Morrisons, Asda, Sainsbury's, and Waitrose. Shop prices generally range from £14.00 to £20.00 for multipacks like 12x330ml bottles, with specific promotional deals like Tesco's £14.00 Clubcard price. Evidence for pub and bar prices is not present in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 14,
+    "high": 20,
+    "size": "12 x 330 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 14,
+     "size": "12 x 330ml",
+     "when": "2027-01-01"
+    },
+    {
+     "place": "Trolley.co.uk price comparison",
+     "kind": "shop",
+     "price": 14,
+     "size": "12 x 330ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets across the UK.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Asahi Super Dry Beer Lager Bottles 12x330ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/314695468"
+    },
+    {
+     "title": "Asahi Super Dry Lager Beer Bottles (12 x 330ml) - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/asahi-super-dry-lager-beer/WOH116"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:08:37.726Z"
+  },
+  "heineken|nottingham": {
+   "beer": "Heineken",
+   "city": "Nottingham, UK",
+   "summary": "Based on national supermarket listings, Heineken is commonly available in major UK supermarkets like Asda and Tesco, with 15x440ml can packs ranging from £12.00 to £16.00 (with Tesco offering a £12 Clubcard price). No specific pub or bar prices in or near Nottingham were provided in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 12,
+    "high": 16,
+    "size": "15 x 440ml cans"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Asda",
+     "kind": "shop",
+     "price": 15.95,
+     "size": "15x440ml cans",
+     "when": "listing"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 12,
+     "size": "15x440ml cans",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is widely stocked at major UK supermarkets such as Asda, Tesco, Morrisons, and Sainsbury's.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Heineken Price UK — Tesco, Morrisons & Asda | Beer Sniper",
+     "url": "https://beersniper.co.uk/heineken"
+    },
+    {
+     "title": "Heineken Lager Beer Can 15x440ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/300616239"
+    },
+    {
+     "title": "15 x 440ml Heineken Premium Lager Beer Cans - Trolley.co.uk",
+     "url": "https://www.trolley.co.uk/product/heineken-premium-lager-beer-cans/DPM585"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:08:56.382Z"
+  },
+  "thatchers gold|nottingham": {
+   "beer": "Thatchers Gold",
+   "city": "Nottingham, UK",
+   "summary": "Thatchers Gold is available at national supermarkets in the UK, such as Tesco, with a 10 x 440ml pack priced around £9 to £11.25. The search results do not contain any specific pub or bar prices for Nottingham, UK. Evidence for local pub prices is absent.",
+   "currency": "GBP",
+   "shop": {
+    "low": 8.07,
+    "high": 13.25,
+    "size": "10 x 440ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 9,
+     "size": "10 x 440ml",
+     "when": "listing"
+    },
+    {
+     "place": "Trolley.co.uk comparison",
+     "kind": "shop",
+     "price": 8.07,
+     "size": "10 x 440ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major UK supermarkets like Tesco, Asda, Morrisons, and Sainsbury's.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Thatchers Gold Somerset Cider 10x440 Can (10 x 440ml) - From £8.07 ...",
+     "url": "https://www.trolley.co.uk/product/thatchers-gold-cider/JNQ988"
+    },
+    {
+     "title": "Thatchers Gold Cider 10 x 440ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/277258576"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:09:14.777Z"
+  },
+  "kozel dark|nottingham": {
+   "beer": "Kozel Dark",
+   "city": "Nottingham, UK",
+   "summary": "The provided web search results do not contain specific pricing for Kozel Dark in shops or pubs in or near Nottingham, UK, as the results are mostly from international or online specialty stores without UK-specific pricing. Therefore, exact price ranges and specific local examples are unavailable.",
+   "currency": "GBP",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Evidence is too thin in the search results to determine where it is usually stocked or poured in Nottingham.",
+   "confidence": "low",
+   "cc": "GB",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:09:32.814Z"
+  },
+  "union lager|ljubljana": {
+   "beer": "Union Lager",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Union Lager is commonly found in major Slovenian supermarkets like Tuš, Spar, and Mercator, with single 0.5l bottles costing around 1.32 € and six-packs ranging from about 5.99 € to 7.89 € depending on store promotions. The search results do not provide specific pub or bar pricing for a pint or individual glass of Union Lager. Evidence for shop prices is strong, while pub pricing data is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.32,
+    "high": 7.89,
+    "size": "0.5 l bottle or 6 x 0.5 l pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0.5 l"
+   },
+   "examples": [
+    {
+     "place": "Tuš Cash & Carry",
+     "kind": "shop",
+     "price": 1.32,
+     "size": "0,5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tuš",
+     "kind": "shop",
+     "price": 5.99,
+     "size": "6 x 0,5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 6.69,
+     "size": "6 x 0,5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely stocked in major supermarkets and hypermarkets across Slovenia such as Tuš, Spar, and Mercator.",
+   "confidence": "medium",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Union, 4,9 % alkohola, 0,5 l - mercatoronline.si",
+     "url": "https://mercatoronline.si/izdelek/26163/pivo-union-4-9-alkohola-0-5-l"
+    },
+    {
+     "title": "Pivo Union Lager, alk. 4,9 vol %, 6 x 0,5 l",
+     "url": "https://polnakosarica.si/izdelek/297"
+    },
+    {
+     "title": "Union Lager 6 x 0,5 l: Akcija (Spar) 03.06. - NajCena.si",
+     "url": "https://najcena.si/akcija/union-lager-6-x-154991"
+    },
+    {
+     "title": "Union Lager pivo 6 x 0,5 l: Akcija (Tuš) 04.12. - NajCena.si",
+     "url": "https://najcena.si/akcija/union-lager-pivo-6-267266"
+    },
+    {
+     "title": "PIVA | Tuš Cash & Carry",
+     "url": "https://www.tuscc.si/katalog/alkoholne-pijace/piva"
+    },
+    {
+     "title": "Pivo Union Lager 6 x 0,5 l: Akcija (Tuš) 08.04. - najcena.si",
+     "url": "https://najcena.si/akcija/pivo-union-lager-6-122102"
+    },
+    {
+     "title": "SVETLO PIVO UNION, 6X0,5L - online.spar.si",
+     "url": "https://online.spar.si/p/svetlo-pivo-union-6x05l-171398"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:09:59.045Z"
+  },
+  "zlatorog (lasko)|ljubljana": {
+   "beer": "Zlatorog (Laško)",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Laško Zlatorog 0.5 l beer is commonly found in major Slovenian supermarkets like Spar, Mercator, and Tuš, with single-bottle prices starting around 1.32 EUR and multi-packs (such as 6 x 0.5 l) priced around 7.89 EUR regular or 6.69 EUR on promotion. There are no pub prices available in the search results, and evidence for bar pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.32,
+    "high": 7.89,
+    "size": "0.5 l bottle or 6 x 0.5 l pack"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 1.32,
+     "size": "0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Spar, Mercator in Tuš",
+     "kind": "shop",
+     "price": 7.89,
+     "size": "6 x 0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tuš",
+     "kind": "shop",
+     "price": 6.69,
+     "size": "6 x 0.5 l",
+     "when": "06.05. - 12.05.2026"
+    },
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 6.69,
+     "size": "6 x 0.5 l",
+     "when": "19.08. listing"
+    }
+   ],
+   "availability": "Commonly stocked in major national supermarkets such as Spar, Mercator, and Tuš.",
+   "confidence": "high",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Laško Zlatorog, 4,9 % alkohola, 0,5 l - polnakosarica.si",
+     "url": "https://polnakosarica.si/izdelek/34898"
+    },
+    {
+     "title": "Pivo Laško Zlatorog 6 x 0,5 l: Akcija (Tuš) 06.05. - najcena.si",
+     "url": "https://najcena.si/akcija/pivo-lasko-zlatorog-6-139983"
+    },
+    {
+     "title": "Pivo Zlatorog Laško, 0,5l — cena in primerjava | Polna Košarica",
+     "url": "https://polnakosarica.si/izdelek/18460"
+    },
+    {
+     "title": "Pivo zlatorog laško, 6x0,5l - Spar, Mercator, Tuš",
+     "url": "https://digitalna-kosarica.si/primerjava/3905"
+    },
+    {
+     "title": "Pivo Laško Zlatorog 6 x 0,5 l: Akcija (Spar) 19.08. - najcena.si",
+     "url": "https://najcena.si/akcija/pivo-lasko-zlatorog-6-196795"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:10:24.686Z"
+  },
+  "union temno|ljubljana": {
+   "beer": "Union Temno",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Union Nefiltrirano temno is available in 0.5 l bottles or cans in supermarkets such as Mercator Online, with typical shop prices ranging between 1.49 EUR and 1.55 EUR. Pub and bar pricing data in Ljubljana for this specific dark variant is not detailed in the search results. Evidence for shop pricing is solid, but pub pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.49,
+    "high": 1.55,
+    "size": "0.5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Mercator Online",
+     "kind": "shop",
+     "price": 1.49,
+     "size": "0.5 l",
+     "when": "30. 06. 2026"
+    }
+   ],
+   "availability": "Available online and in supermarkets like Mercator in Slovenia.",
+   "confidence": "medium",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Union Nefiltrirano temno, 0.5 l, Union | Odpiralni Časi",
+     "url": "https://odpiralnicasi.com/catalogue/pivo-union-nefiltrirano-temno-0-5-l-union-JcleBbdNM_HKMB3l"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:10:50.504Z"
+  },
+  "delirium tremens|ljubljana": {
+   "beer": "Delirium Tremens",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Delirium Tremens is available in shops like Mercator in Slovenia for around 4.19 EUR for a 0.33 l bottle. Pub prices in or near Ljubljana are not mentioned in the search results, so pub data is null. Evidence for shop pricing is based on local supermarket listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 4.19,
+    "high": 4.19,
+    "size": "0,33 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Mercator",
+     "kind": "shop",
+     "price": 4.19,
+     "size": "0,33 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available in select supermarkets and online shops in Slovenia such as Mercator.",
+   "confidence": "medium",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Delirium Tremens, 8,5 5 alkohola, 0,33 l",
+     "url": "https://mercatoronline.si/izdelek/17122820/pivo-delirium-tremens-8-5-5-alkohola-0-33-l"
+    },
+    {
+     "title": "Pivo delirium tremens, 8,5 5 alkohola, 0,33 l - Mercator",
+     "url": "https://digitalna-kosarica.si/primerjava/144906"
+    },
+    {
+     "title": "Pivo Delirium Tremens, 8,5 5 alkohola, 0,33 l | Odpiralni Časi",
+     "url": "https://odpiralnicasi.com/catalogue/pivo-delirium-tremens-85-5-alkohola-033-l-MIfsc4TIO3xarCUl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:11:16.388Z"
+  },
+  "guinness draught|ljubljana": {
+   "beer": "Guinness Draught",
+   "city": "Ljubljana, Slovenia",
+   "summary": "In Slovenia, Guinness Draught is typically sold in 0.44 l cans in supermarkets like Tuš, Mercator, and Spar, with prices ranging from around 2.24 € per single can to roughly 8.99 € to 9.19 € for a 4-pack. In pubs in or near Ljubljana, a pint averages about 5.93 €, with prices found between 4.79 € and 6.00 €.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.24,
+    "high": 9.19,
+    "size": "0.44 l can or 4 x 0.44 l pack"
+   },
+   "pub": {
+    "low": 4.79,
+    "high": 6,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Tuš",
+     "kind": "shop",
+     "price": 2.24,
+     "size": "0.44 l",
+     "when": "listing"
+    },
+    {
+     "place": "Mercator",
+     "kind": "shop",
+     "price": 8.99,
+     "size": "4 x 0.44 l",
+     "when": "listing"
+    },
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 9.19,
+     "size": "4 x 0.44 l",
+     "when": "listing"
+    },
+    {
+     "place": "Ulica Franca Smrduja 2",
+     "kind": "bar",
+     "price": 4.79,
+     "size": "pint",
+     "when": "2026"
+    },
+    {
+     "place": "Mitra, Podjetje Za Trgovino In Inženiring D.O.O",
+     "kind": "bar",
+     "price": 6,
+     "size": "pint",
+     "when": "2026"
+    }
+   ],
+   "availability": "Commonly stocked in major Slovenian supermarkets (Tuš, Mercator, Spar) and poured in local pubs.",
+   "confidence": "high",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Guinness 0,44 l: Akcija in Cena (Tuš) od 19.11. | NajCena.si",
+     "url": "https://najcena.si/akcija/pivo-guinness-044-l-40289"
+    },
+    {
+     "title": "Pivo Guinness 4 x 0,44 l: Akcija (Mercator) 12.03. - NajCena.si",
+     "url": "https://najcena.si/akcija/pivo-guinness-4-x-104694"
+    },
+    {
+     "title": "Pivo Guinness 4 x 0.44 l: Akcija (Spar) 29.10. - NajCena.si",
+     "url": "https://najcena.si/akcija/pivo-guinness-4-x-21205"
+    },
+    {
+     "title": "Cheapest Guinness in Slovenia: from €4.79, Avg €5.93 a Pint (2026)",
+     "url": "https://www.theguinnessmap.com/cheapest-guinness-in/country/slovenia"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:11:42.420Z"
+  },
+  "paulaner hefe-weissbier|ljubljana": {
+   "beer": "Paulaner Hefe-Weißbier",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Paulaner Hefe-Weißbier is available in Slovenia through online drinks suppliers and local supermarkets like Mercator and Spar, with 0.5 l bottles typically priced around 1.49 € to 1.99 €. There is no specific pricing data available for pubs and bars in Ljubljana. Evidence for local Slovenian shop prices is thin and based on limited online listings.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.49,
+    "high": 1.99,
+    "size": "0,5 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "0,5 l"
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 1.99,
+     "size": "0,5 l",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is stocked in select Slovenian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pšenično pivo Paulaner 0,5 l: Akcija (Spar) 08.07. - NajCena.si",
+     "url": "https://najcena.si/akcija/psenicno-pivo-paulaner-05-175351"
+    },
+    {
+     "title": "Pšenično pivo Münchener Bier, Paulaner, ZGO, 5,5 % alkohola, 0,5 l",
+     "url": "https://mercatoronline.si/izdelek/10943388/psenicno-pivo-muenchener-bier-paulaner-zgo-5-5-alkohola-0-5-l"
+    },
+    {
+     "title": "Pivo svetlo Paulaner 0,5 l - Drinx.si",
+     "url": "https://www.drinx.si/pivo-svetlo-paulaner-0-5-l"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:12:08.571Z"
+  },
+  "heineken|ljubljana": {
+   "beer": "Heineken",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Heineken is commonly found in major supermarkets and shops in Slovenia such as Spar, Tuš, and Mercator, with 0.5-l cans or bottles typically priced around 1.08 € to 1.49 € (and multipacks available). Pub/bar prices are not specified in the search results, and evidence for on-trade pricing is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": 1.08,
+    "high": 1.49,
+    "size": "0.5 l can or bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Spar",
+     "kind": "shop",
+     "price": 1.08,
+     "size": "0.5 l can",
+     "when": "listing"
+    },
+    {
+     "place": "Mercator",
+     "kind": "shop",
+     "price": 1.49,
+     "size": "0.5 l bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Tuš",
+     "kind": "shop",
+     "price": 4.99,
+     "size": "4 x 0.5 l",
+     "when": "listing"
+    },
+    {
+     "place": "Tuš Cash & Carry",
+     "kind": "shop",
+     "price": 1.39,
+     "size": "0.33 l bottle",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major Slovenian supermarkets and grocery stores like Spar, Tuš, and Mercator.",
+   "confidence": "high",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Pivo Heineken, 5,0 % alkohola, 0,5 l - mercatoronline.si",
+     "url": "https://mercatoronline.si/izdelek/512043/pivo-heineken-5-0-alkohola-0-5-l"
+    },
+    {
+     "title": "Pivo Heineken, alk. 5 vol. %, 4 x 0,5 l - Tuš trgovine | Cena 4,99 €",
+     "url": "https://www.tus.si/izdelki/pivo-heineken-alk-5-vol-4-x-05-l/"
+    },
+    {
+     "title": "Pivo Heineken 0,5 l: Akcija in Cena (Spar) od 29.10. | NajCena.si",
+     "url": "https://najcena.si/akcija/pivo-heineken-05-l-21197"
+    },
+    {
+     "title": "PIVA | Tuš Cash & Carry",
+     "url": "https://www.tuscc.si/katalog/alkoholne-pijace/piva"
+    },
+    {
+     "title": "Pivo Heineken, 5,0 % alkohola, 0,5 l — cena in primerjava | Polna Košarica",
+     "url": "https://polnakosarica.si/izdelek/34939"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:12:35.208Z"
+  },
+  "pilsner urquell|ljubljana": {
+   "beer": "Pilsner Urquell",
+   "city": "Ljubljana, Slovenia",
+   "summary": "Evidence for Pilsner Urquell in Ljubljana is very thin, with only a 4x0.5L multipack price of 5.99 € available from Spar Slovenia. There are no specific pub or bar prices provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 5.99,
+    "high": 5.99,
+    "size": "4 x 0.5L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Spar Online Slovenia",
+     "kind": "shop",
+     "price": 5.99,
+     "size": "4x0,5L",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available through major national supermarket online listings such as Spar in Slovenia.",
+   "confidence": "low",
+   "cc": "SI",
+   "sources": [
+    {
+     "title": "Spar - Si",
+     "url": "https://online.spar.si/search?name=Pilsner+Urquell&brands=Pilsner+Urquell"
+    },
+    {
+     "title": "PIVO PILSNER, URQUELL, 0,5L - online.spar.si",
+     "url": "https://online.spar.si/p/pivo-pilsner-urquell-05l-273016"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:13:00.854Z"
+  },
+  "guinness draught|london": {
+   "beer": "Guinness Draught",
+   "city": "London, UK",
+   "summary": "Guinness Draught is widely available in major UK supermarkets like Tesco, where a 12-pack of 440ml cans costs £13.00 with a Clubcard (regularly £16.86). The search results do not provide pricing data for pubs or bars. Evidence for shop prices is clear, while pub pricing is completely absent.",
+   "currency": "GBP",
+   "shop": {
+    "low": 13,
+    "high": 16.86,
+    "size": "12 x 440 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 13,
+     "size": "12 x 440 ml",
+     "when": "2027-01-01"
+    },
+    {
+     "place": "Tesco",
+     "kind": "shop",
+     "price": 16.86,
+     "size": "12 x 440 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "Commonly stocked in major UK supermarkets and grocers such as Tesco.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Guinness Draught 12 X 440Ml - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/products/313831995"
+    },
+    {
+     "title": "Guinness Draught - Guinness Draught - Tesco Groceries",
+     "url": "https://www.tesco.com/shop/en-GB/buylists/guinness/guinness"
+    },
+    {
+     "title": "Guinness Price UK — Tesco, Morrisons & Asda | Beer Sniper",
+     "url": "https://beersniper.co.uk/guinness"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:13:45.300Z"
+  },
+  "madri excepcional|london": {
+   "beer": "Madri Excepcional",
+   "city": "London, UK",
+   "summary": "Madri Excepcional is commonly found in major UK supermarkets and online shops like Asda, Morrisons, Tesco, Sainsbury's, and Ocado. Shop prices typically range from £2.70 to £3.95 for a 660ml bottle, and from £10.02 (on deal) up to £19.25 for multipacks. Pub and bar prices are not mentioned in the search results.",
+   "currency": "GBP",
+   "shop": {
+    "low": 2.7,
+    "high": 19.25,
+    "size": "660ml bottle or multipacks (e.g. 12 x 330ml)"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [
+    {
+     "place": "Trolley.co.uk comparison (Asda, Iceland, Morrisons, etc.)",
+     "kind": "shop",
+     "price": 2.7,
+     "size": "660ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "Morrisons",
+     "kind": "shop",
+     "price": 10.02,
+     "size": "12 x 330ml pack (with deal)",
+     "when": "listing"
+    }
+   ],
+   "availability": "Widely stocked in major UK supermarkets and online grocers.",
+   "confidence": "medium",
+   "cc": "GB",
+   "sources": [
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle (660ml) - Compare Prices ...",
+     "url": "https://www.trolley.co.uk/product/madri-excepcional-lager/YEI061"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer (12 x 330ml) - Starting from £12. ...",
+     "url": "https://www.trolley.co.uk/product/madri-excepcional/CRT934"
+    },
+    {
+     "title": "Madri Excepcional Price UK — Tesco & Morrisons | Beer Sniper",
+     "url": "https://beersniper.co.uk/madri-excepcional"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle 12 x 330ml",
+     "url": "https://www.tesco.com/shop/en-GB/products/311213797"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle 12 x 330ml",
+     "url": "https://www.asda.com/groceries/product/bottled-lager/madri-excepcional-premium-lager-beer-bottle-12-x-330ml/7297937"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle 660ml - Tesco",
+     "url": "https://www.tesco.com/shop/en-GB/products/311204059"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Can10 x 440ml",
+     "url": "https://www.sainsburys.co.uk/groceries/product/madri-excepcional-premium-lager-beer-can10-x-440ml"
+    },
+    {
+     "title": "Madri Excepcional Premium Lager Beer Bottle - Ocado",
+     "url": "https://www.ocado.com/products/madri-excepcional-premium-lager-beer-bottle/580163011"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:14:40.547Z"
+  },
+  "hop house 13|dublin": {
+   "beer": "Hop House 13",
+   "city": "Dublin, Ireland",
+   "summary": "The provided search results do not contain any information about the prices or availability of Hop House 13 in shops or pubs in or near Dublin, Ireland. Therefore, no pricing or location data can be determined from the sources provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No availability information found in the results.",
+   "confidence": "low",
+   "cc": "IE",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:15:16.968Z"
+  },
+  "quollfrisch hell|zurich": {
+   "beer": "Quöllfrisch Hell",
+   "city": "Zurich, Switzerland",
+   "summary": "The search results contain no useful information regarding the prices or availability of Quöllfrisch Hell in shops or pubs in or near Zurich. Therefore, all price data and specific examples are unavailable.",
+   "currency": null,
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "CH",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:27:54.821Z"
+  },
+  "estrella damm|barcelona": {
+   "beer": "Estrella Damm",
+   "city": "Barcelona, Spain",
+   "summary": "The provided search results contain no information about the prices or availability of Estrella Damm in shops or pubs in or near Barcelona.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-17T23:52:56.802Z"
+  },
+  "san miguel especial|malaga": {
+   "beer": "San Miguel Especial",
+   "city": "Malaga, Spain",
+   "summary": "The provided search results contain no information about the price or availability of San Miguel Especial in or near Malaga, Spain. Therefore, all price and availability values are null, and the confidence is low.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:05:28.489Z"
+  },
+  "san miguel especial|benidorm": {
+   "beer": "San Miguel Especial",
+   "city": "Benidorm, Spain",
+   "summary": "The provided search results contain no information about prices or availability for San Miguel Especial in or near Benidorm, Spain. Consequently, prices for both shops and pubs are unavailable and cannot be determined from the evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Evidence is thin and does not provide stocking information for San Miguel Especial.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:07:59.488Z"
+  },
+  "mahou cinco estrellas|benidorm": {
+   "beer": "Mahou Cinco Estrellas",
+   "city": "Benidorm, Spain",
+   "summary": "The provided search results contain no information regarding the prices, sizes, or availability of Mahou Cinco Estrellas in shops or pubs in or near Benidorm, Spain.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No information available in the search results.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:11:45.244Z"
+  },
+  "tropical (canarias)|tenerife": {
+   "beer": "Tropical (Canarias)",
+   "city": "Tenerife, Spain",
+   "summary": "The provided search results do not contain any information regarding the prices or availability of Tropical (Canarias) beer in shops or pubs in or near Tenerife. Therefore, no pricing data can be determined.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": null,
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T00:18:01.229Z"
   }
  }
 }

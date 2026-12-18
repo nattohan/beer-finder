@@ -60,18 +60,24 @@ async function bing(q, cc) {
   return out;
 }
 const DDG_REGION = { GB: 'uk-en', IE: 'ie-en', DE: 'de-de', AT: 'at-de', CH: 'ch-de', FR: 'fr-fr', BE: 'be-nl', NL: 'nl-nl', ES: 'es-es', PT: 'pt-pt', IT: 'it-it', GR: 'gr-el', HR: 'hr-hr', SI: 'sl-sl', CZ: 'cz-cs', SK: 'sk-sk', PL: 'pl-pl', HU: 'hu-hu', RO: 'ro-ro', BG: 'bg-bg', DK: 'dk-da', SE: 'se-sv', NO: 'no-no', FI: 'fi-fi', TR: 'tr-tr', US: 'us-en', CA: 'ca-en', MX: 'mx-es', AU: 'au-en', NZ: 'nz-en', TH: 'th-th', JP: 'jp-jp', SG: 'sg-en', ZA: 'za-en', IN: 'in-en', BR: 'br-pt', AR: 'ar-es' };
+const ENGINES = [{ name: 'ddg', run: (q, kl) => ddg(q, kl), fails: 0, used: 0 }, { name: 'bing', run: (q, kl, cc) => bing(q, cc), fails: 0, used: 0 }];
 async function gather(beer, city) {
   const cc = countryOf(city), c = String(city).split(',')[0].trim(), ct = W.COUNTRIES[cc], w = W.LANGW[ct?.lang || 'en'] || W.LANGW.en;
-  const qs = [[`${beer} price`, 'en'], [`"${beer}" pint price ${c}`, 'en'], [`"${beer}" ${c} pub OR bar OR menu`, 'en']];
-  if (ct && ct.lang !== 'en') qs.push([`${beer} ${w.price}`, 'local'], [`${beer} ${c} ${w.bar} ${w.price}`, 'local']);
+  // Two searches per beer (English + local language), spread over the engines, gently, so we don't get blocked.
+  const qs = [[`${beer} price ${ct && ct.lang !== 'en' ? '' : c}`.trim(), 'en'], ct && ct.lang !== 'en' ? [`${beer} ${w.price} ${c}`, 'local'] : [`"${beer}" pint price ${c} pub`, 'en']];
   const seen = new Set(), res = [];
   // Keep only results that name the beer (search engines sometimes drift off-topic).
   const key = norm(beer).replace(/[^a-z0-9 ]/g, ' ').split(' ').filter(x => x.length > 2 && !['the','beer','lager','original','premium'].includes(x));
   const about = x => { const h = norm(x.title + ' ' + x.text + ' ' + x.url); return key.slice(0, 2).some(k => h.includes(k)); };
   for (const [q, kind] of qs) {
-    for (const f of [() => ddg(q, kind === 'local' ? DDG_REGION[cc] : (DDG_REGION[cc] || 'uk-en')), () => bing(q, cc)]) {
-      try { for (const x of await f()) { const k = x.url.replace(/[?#].*$/, ''); if (seen.has(k) || !x.text || !about(x)) continue; seen.add(k); res.push(x); } } catch (e) { console.log('  search:', e.message); }
-      await sleep(1500);
+    const order = ENGINES.filter(e => e.fails < 3).sort((x, y) => x.used - y.used);
+    if (!order.length) throw Object.assign(new Error('search engines are blocking us for now'), { stop: true });
+    for (const e of order) {
+      e.used++;
+      try { const got = await e.run(q, kind === 'local' ? DDG_REGION[cc] : (DDG_REGION[cc] || 'uk-en'), cc); e.fails = 0;
+        for (const x of got) { const k = x.url.replace(/[?#].*$/, ''); if (seen.has(k) || !x.text || !about(x)) continue; seen.add(k); res.push(x); }
+        await sleep(4000); break;
+      } catch (err) { e.fails++; console.log(`  search ${e.name}: ${err.message}${err.cause ? ' ' + (err.cause.code || err.cause.message) : ''}`); await sleep(8000 * e.fails); }
     }
   }
   if (process.env.DEBUG) for (const r of res) console.log('   -', r.title, '|', r.url, '|', r.text.slice(0, 160));

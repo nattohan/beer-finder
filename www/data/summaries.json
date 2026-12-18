@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:03:23.165Z",
+ "updated": "2026-12-18T01:13:46.698Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "erdinger weissbier|nottingham": {
@@ -3919,6 +3919,1683 @@
    "sources": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T00:57:01.024Z"
+  },
+  "heineken|paris": {
+   "beer": "Heineken",
+   "city": "Paris, France",
+   "summary": "The provided search results only contain information regarding Heineken's stock price history and market listings, and do not provide any pricing details for shops or pubs in or near Paris, France. Consequently, no shop or pub prices are available.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Evidence is not available in the search results.",
+   "confidence": "high",
+   "cc": "FR",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:04:47.231Z"
+  },
+  "grimbergen blonde|paris": {
+   "beer": "Grimbergen Blonde",
+   "city": "Paris, France",
+   "summary": "The provided search results confirm that Grimbergen Blonde is available at major French supermarkets such as Auchan, Intermarché, Monoprix, and Carrefour in formats like cans, 33cl bottles, packs, and 75cl bottles. However, the results do not display explicit prices for shops, nor do they contain any information regarding pub or bar prices. Consequently, the price ranges must be reported as null due to insufficient data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "various sizes like 33cl, 50cl, 75cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major French supermarkets and online grocery delivery services.",
+   "confidence": "low",
+   "cc": "FR",
+   "sources": [
+    {
+     "title": "Bière blonde Grimbergen - Intermarché",
+     "url": "https://www.intermarche.com/produit/biere-blonde/3080216037424"
+    },
+    {
+     "title": "GRIMBERGEN Bière blonde d'Abbaye 6,7% pack bouteilles 24x25cl",
+     "url": "https://www.auchan.fr/grimbergen-biere-blonde-d-abbaye-6-7-pack-bouteilles/pr-C1208206"
+    },
+    {
+     "title": "GRIMBERGEN Bière blonde 6,7% boîte 50cl - Auchan.fr",
+     "url": "https://www.auchan.fr/grimbergen-biere-blonde-6-7-boite/pr-C1221934"
+    },
+    {
+     "title": "Grimbergen Blonde 6,7 degré 75cl - courses.monoprix.fr",
+     "url": "https://courses.monoprix.fr/products/grimbergen-blonde-6-7-degr%C3%A9-75cl/MPX_6865574"
+    },
+    {
+     "title": "Bière blonde d'abbaye 6,7° Grimbergen - Intermarché",
+     "url": "https://www.intermarche.com/produit/biere-blonde-d'abbaye-67%C2%B0/3080216050652"
+    },
+    {
+     "title": "Grimbergen Bière Blonde D'Abbaye 20x25cl - Monoprix",
+     "url": "https://courses.monoprix.fr/products/grimbergen-bi%C3%A8re-blonde-d-abbaye-20x25cl/MPX_3952229"
+    },
+    {
+     "title": "Bière blonde GRIMBERGEN - Carrefour.fr",
+     "url": "https://www.carrefour.fr/p/biere-blonde-grimbergen-3080216058993"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:04.150Z"
+  },
+  "delirium tremens|brussels": {
+   "beer": "Delirium Tremens",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Delirium Tremens in or near Brussels, Belgium, only listing availability at retailers like Colruyt, Prik&Tik, Carrefour, and the Delirium giftshop. Evidence for exact prices is therefore thin and null values are used.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl / 75 cl / 5L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in Belgian supermarkets, drink centers like Prik&Tik, and online shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Drinks - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/collections/drinks"
+    },
+    {
+     "title": "DELIRIUM TREMENS Blond bier 8,5% bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5324"
+    },
+    {
+     "title": "Delirium Tremens fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/delirium-tremens-fles-33cl"
+    },
+    {
+     "title": "Delirium - Tremens Krat 24 x 33 cl - #01440489 - Carrefour",
+     "url": "https://www.carrefour.be/nl/tremens-krat-24-x-33-cl/01440489.html"
+    },
+    {
+     "title": "Delirium Tremens 75cl Bottle - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/products/delirium-tremens-75cl-bottle"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:41.315Z"
+  },
+  "delirium tremens|bruxelles": {
+   "beer": "Delirium Tremens",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Delirium Tremens in or near Brussels, Belgium, only listing availability at retailers like Colruyt, Prik&Tik, Carrefour, and the Delirium giftshop. Evidence for exact prices is therefore thin and null values are used.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl / 75 cl / 5L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in Belgian supermarkets, drink centers like Prik&Tik, and online shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Drinks - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/collections/drinks"
+    },
+    {
+     "title": "DELIRIUM TREMENS Blond bier 8,5% bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5324"
+    },
+    {
+     "title": "Delirium Tremens fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/delirium-tremens-fles-33cl"
+    },
+    {
+     "title": "Delirium - Tremens Krat 24 x 33 cl - #01440489 - Carrefour",
+     "url": "https://www.carrefour.be/nl/tremens-krat-24-x-33-cl/01440489.html"
+    },
+    {
+     "title": "Delirium Tremens 75cl Bottle - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/products/delirium-tremens-75cl-bottle"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:41.315Z"
+  },
+  "delirium tremens|brussel": {
+   "beer": "Delirium Tremens",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Delirium Tremens in or near Brussels, Belgium, only listing availability at retailers like Colruyt, Prik&Tik, Carrefour, and the Delirium giftshop. Evidence for exact prices is therefore thin and null values are used.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl / 75 cl / 5L"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "pint"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in Belgian supermarkets, drink centers like Prik&Tik, and online shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Drinks - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/collections/drinks"
+    },
+    {
+     "title": "DELIRIUM TREMENS Blond bier 8,5% bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5324"
+    },
+    {
+     "title": "Delirium Tremens fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/delirium-tremens-fles-33cl"
+    },
+    {
+     "title": "Delirium - Tremens Krat 24 x 33 cl - #01440489 - Carrefour",
+     "url": "https://www.carrefour.be/nl/tremens-krat-24-x-33-cl/01440489.html"
+    },
+    {
+     "title": "Delirium Tremens 75cl Bottle - Brouwerij L.Huyghe - Delirium giftshop",
+     "url": "https://www.deliriumgiftshop.com/products/delirium-tremens-75cl-bottle"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:41.315Z"
+  },
+  "duvel|brussels": {
+   "beer": "Duvel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the search results, specific prices for Duvel in shops or pubs near Brussels were not provided, though the beer is widely available at major Belgian supermarkets like Carrefour, Delhaize, Colruyt, and specialty drink shops like Prik&Tik. The evidence for exact pricing is thin as no specific numerical prices were returned.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Duvel fles 75cl - Prik&Tik",
+     "url": "https://www.prikentik.be/duvel-fles-75cl"
+    },
+    {
+     "title": "Duvel carrefour | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/duvel-carrefour"
+    },
+    {
+     "title": "Duvel kopen & bestellen | Jumbo",
+     "url": "https://www.jumbo.com/producten/duvel/"
+    },
+    {
+     "title": "Duvel - Prik&Tik",
+     "url": "https://www.prikentik.be/merken/duvel"
+    },
+    {
+     "title": "Bieren Duvel - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel"
+    },
+    {
+     "title": "Duvel | Carrefour België",
+     "url": "https://www.carrefour.be/nl/d/duvel"
+    },
+    {
+     "title": "Duvel | Blond bier | 8,5% alc 24 x 33 cl - Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Degustatie-Bieren/Blond-Bieren/Blond-bier-8-5-alc/p/S2020110200469610000"
+    },
+    {
+     "title": "Duvel - 1 x 75cl - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel/361nstk"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:57.958Z"
+  },
+  "duvel|bruxelles": {
+   "beer": "Duvel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the search results, specific prices for Duvel in shops or pubs near Brussels were not provided, though the beer is widely available at major Belgian supermarkets like Carrefour, Delhaize, Colruyt, and specialty drink shops like Prik&Tik. The evidence for exact pricing is thin as no specific numerical prices were returned.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Duvel fles 75cl - Prik&Tik",
+     "url": "https://www.prikentik.be/duvel-fles-75cl"
+    },
+    {
+     "title": "Duvel carrefour | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/duvel-carrefour"
+    },
+    {
+     "title": "Duvel kopen & bestellen | Jumbo",
+     "url": "https://www.jumbo.com/producten/duvel/"
+    },
+    {
+     "title": "Duvel - Prik&Tik",
+     "url": "https://www.prikentik.be/merken/duvel"
+    },
+    {
+     "title": "Bieren Duvel - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel"
+    },
+    {
+     "title": "Duvel | Carrefour België",
+     "url": "https://www.carrefour.be/nl/d/duvel"
+    },
+    {
+     "title": "Duvel | Blond bier | 8,5% alc 24 x 33 cl - Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Degustatie-Bieren/Blond-Bieren/Blond-bier-8-5-alc/p/S2020110200469610000"
+    },
+    {
+     "title": "Duvel - 1 x 75cl - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel/361nstk"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:57.958Z"
+  },
+  "duvel|brussel": {
+   "beer": "Duvel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the search results, specific prices for Duvel in shops or pubs near Brussels were not provided, though the beer is widely available at major Belgian supermarkets like Carrefour, Delhaize, Colruyt, and specialty drink shops like Prik&Tik. The evidence for exact pricing is thin as no specific numerical prices were returned.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and online beverage shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Duvel fles 75cl - Prik&Tik",
+     "url": "https://www.prikentik.be/duvel-fles-75cl"
+    },
+    {
+     "title": "Duvel carrefour | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/duvel-carrefour"
+    },
+    {
+     "title": "Duvel kopen & bestellen | Jumbo",
+     "url": "https://www.jumbo.com/producten/duvel/"
+    },
+    {
+     "title": "Duvel - Prik&Tik",
+     "url": "https://www.prikentik.be/merken/duvel"
+    },
+    {
+     "title": "Bieren Duvel - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel"
+    },
+    {
+     "title": "Duvel | Carrefour België",
+     "url": "https://www.carrefour.be/nl/d/duvel"
+    },
+    {
+     "title": "Duvel | Blond bier | 8,5% alc 24 x 33 cl - Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Degustatie-Bieren/Blond-Bieren/Blond-bier-8-5-alc/p/S2020110200469610000"
+    },
+    {
+     "title": "Duvel - 1 x 75cl - Duvel webshop",
+     "url": "https://shop.duvel.com/nl/bieren-duvel/361nstk"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:05:57.958Z"
+  },
+  "jupiler|brussels": {
+   "beer": "Jupiler",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Jupiler, only listing pages from supermarkets like Carrefour, Colruyt, Delhaize, and Prik&Tik. Therefore, shop and pub prices cannot be determined from this data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available in major Belgian supermarkets and beverage stores.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Jupiler 50 | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/jupiler-50"
+    },
+    {
+     "title": "Jupiler | Carrefour België",
+     "url": "https://www.carrefour.be/nl/j/jupiler"
+    },
+    {
+     "title": "Jupiler | Prik&Tik",
+     "url": "https://www.prikentik.be/merken/jupiler"
+    },
+    {
+     "title": "JUPILER pils 5,2% bak bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5030"
+    },
+    {
+     "title": "Alle Jupiler promoties van deze week | PromoPromo",
+     "url": "https://www.promopromo.be/merken/jupiler"
+    },
+    {
+     "title": "Jupiler | Blond Bier | Pils | 5,2% alc. | Bak | 24 x 25 cl | Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Pils-and-Tafelbieren/Blond-Bier-Pils-5-2-alc-Bak/p/S1995053000195820000"
+    },
+    {
+     "title": "Jupiler, mannen weten waarom | Prik&Tik",
+     "url": "https://www.prikentik.be/jupiler-fles-25cl"
+    },
+    {
+     "title": "Alle Jupiler promoties gevonden in december 2026 - Promojagers",
+     "url": "https://www.promojagers.be/brand/jupiler"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:14.395Z"
+  },
+  "jupiler|bruxelles": {
+   "beer": "Jupiler",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Jupiler, only listing pages from supermarkets like Carrefour, Colruyt, Delhaize, and Prik&Tik. Therefore, shop and pub prices cannot be determined from this data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available in major Belgian supermarkets and beverage stores.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Jupiler 50 | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/jupiler-50"
+    },
+    {
+     "title": "Jupiler | Carrefour België",
+     "url": "https://www.carrefour.be/nl/j/jupiler"
+    },
+    {
+     "title": "Jupiler | Prik&Tik",
+     "url": "https://www.prikentik.be/merken/jupiler"
+    },
+    {
+     "title": "JUPILER pils 5,2% bak bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5030"
+    },
+    {
+     "title": "Alle Jupiler promoties van deze week | PromoPromo",
+     "url": "https://www.promopromo.be/merken/jupiler"
+    },
+    {
+     "title": "Jupiler | Blond Bier | Pils | 5,2% alc. | Bak | 24 x 25 cl | Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Pils-and-Tafelbieren/Blond-Bier-Pils-5-2-alc-Bak/p/S1995053000195820000"
+    },
+    {
+     "title": "Jupiler, mannen weten waarom | Prik&Tik",
+     "url": "https://www.prikentik.be/jupiler-fles-25cl"
+    },
+    {
+     "title": "Alle Jupiler promoties gevonden in december 2026 - Promojagers",
+     "url": "https://www.promojagers.be/brand/jupiler"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:14.395Z"
+  },
+  "jupiler|brussel": {
+   "beer": "Jupiler",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers or pub prices for Jupiler, only listing pages from supermarkets like Carrefour, Colruyt, Delhaize, and Prik&Tik. Therefore, shop and pub prices cannot be determined from this data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available in major Belgian supermarkets and beverage stores.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Jupiler 50 | Carrefour België",
+     "url": "https://www.carrefour.be/nl/vb/jupiler-50"
+    },
+    {
+     "title": "Jupiler | Carrefour België",
+     "url": "https://www.carrefour.be/nl/j/jupiler"
+    },
+    {
+     "title": "Jupiler | Prik&Tik",
+     "url": "https://www.prikentik.be/merken/jupiler"
+    },
+    {
+     "title": "JUPILER pils 5,2% bak bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5030"
+    },
+    {
+     "title": "Alle Jupiler promoties van deze week | PromoPromo",
+     "url": "https://www.promopromo.be/merken/jupiler"
+    },
+    {
+     "title": "Jupiler | Blond Bier | Pils | 5,2% alc. | Bak | 24 x 25 cl | Delhaize",
+     "url": "https://www.delhaize.be/nl/shop/Bieren-Alcohol-and-Alcoholvrij/Bieren/Pils-and-Tafelbieren/Blond-Bier-Pils-5-2-alc-Bak/p/S1995053000195820000"
+    },
+    {
+     "title": "Jupiler, mannen weten waarom | Prik&Tik",
+     "url": "https://www.prikentik.be/jupiler-fles-25cl"
+    },
+    {
+     "title": "Alle Jupiler promoties gevonden in december 2026 - Promojagers",
+     "url": "https://www.promojagers.be/brand/jupiler"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:14.395Z"
+  },
+  "westmalle tripel|brussels": {
+   "beer": "Westmalle Tripel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the provided search results, specific shop and pub prices in or near Brussels for Westmalle Tripel are not detailed with exact numeric values, although the beer is commonly available through major Belgian supermarkets and beverage stores such as Colruyt, Carrefour, and Prik & Tik. Evidence for exact pricing is thin as no specific price figures were returned in the local results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "bottle"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and drink centers like Colruyt, Carrefour, and Prik & Tik.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Thysshop Prik & Tik Duffel - Westmalle Tripel 33 cl Bak 24 st",
+     "url": "https://thysshop.be/product/westmalle-tripel-33-cl-bak-24-st-1"
+    },
+    {
+     "title": "WESTMALLE trappist tripel9,5%vol bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5072"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Flessen 4 x 33 cl - #06007086 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-flessen-4-x-33-cl/06007086.html"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Fles 75 cl - #05864217 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-fles-75-cl/05864217.html"
+    },
+    {
+     "title": "Westmalle Tripel fles 33cl - Prik&Tik",
+     "url": "https://www.prikentik.be/westmalle-tripel-fles-33cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:31.670Z"
+  },
+  "westmalle tripel|bruxelles": {
+   "beer": "Westmalle Tripel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the provided search results, specific shop and pub prices in or near Brussels for Westmalle Tripel are not detailed with exact numeric values, although the beer is commonly available through major Belgian supermarkets and beverage stores such as Colruyt, Carrefour, and Prik & Tik. Evidence for exact pricing is thin as no specific price figures were returned in the local results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "bottle"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and drink centers like Colruyt, Carrefour, and Prik & Tik.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Thysshop Prik & Tik Duffel - Westmalle Tripel 33 cl Bak 24 st",
+     "url": "https://thysshop.be/product/westmalle-tripel-33-cl-bak-24-st-1"
+    },
+    {
+     "title": "WESTMALLE trappist tripel9,5%vol bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5072"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Flessen 4 x 33 cl - #06007086 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-flessen-4-x-33-cl/06007086.html"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Fles 75 cl - #05864217 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-fles-75-cl/05864217.html"
+    },
+    {
+     "title": "Westmalle Tripel fles 33cl - Prik&Tik",
+     "url": "https://www.prikentik.be/westmalle-tripel-fles-33cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:31.670Z"
+  },
+  "westmalle tripel|brussel": {
+   "beer": "Westmalle Tripel",
+   "city": "Brussels, Belgium",
+   "summary": "Based on the provided search results, specific shop and pub prices in or near Brussels for Westmalle Tripel are not detailed with exact numeric values, although the beer is commonly available through major Belgian supermarkets and beverage stores such as Colruyt, Carrefour, and Prik & Tik. Evidence for exact pricing is thin as no specific price figures were returned in the local results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "bottle"
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Belgian supermarkets and drink centers like Colruyt, Carrefour, and Prik & Tik.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Thysshop Prik & Tik Duffel - Westmalle Tripel 33 cl Bak 24 st",
+     "url": "https://thysshop.be/product/westmalle-tripel-33-cl-bak-24-st-1"
+    },
+    {
+     "title": "WESTMALLE trappist tripel9,5%vol bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5072"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Flessen 4 x 33 cl - #06007086 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-flessen-4-x-33-cl/06007086.html"
+    },
+    {
+     "title": "Westmalle - Trappist Tripel Fles 75 cl - #05864217 - Carrefour",
+     "url": "https://www.carrefour.be/nl/trappist-tripel-fles-75-cl/05864217.html"
+    },
+    {
+     "title": "Westmalle Tripel fles 33cl - Prik&Tik",
+     "url": "https://www.prikentik.be/westmalle-tripel-fles-33cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:06:31.670Z"
+  },
+  "chimay blue (grande reserve)|brussels": {
+   "beer": "Chimay Blue (Grande Réserve)",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing or availability data for Chimay Blue (Grande Réserve) in pubs, bars, or shops in or near Brussels, Belgium, as most results are for online shops or stores in other countries. Therefore, pricing and availability cannot be determined from this evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not available from the given results.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:09.046Z"
+  },
+  "chimay blue (grande reserve)|bruxelles": {
+   "beer": "Chimay Blue (Grande Réserve)",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing or availability data for Chimay Blue (Grande Réserve) in pubs, bars, or shops in or near Brussels, Belgium, as most results are for online shops or stores in other countries. Therefore, pricing and availability cannot be determined from this evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not available from the given results.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:09.046Z"
+  },
+  "chimay blue (grande reserve)|brussel": {
+   "beer": "Chimay Blue (Grande Réserve)",
+   "city": "Brussels, Belgium",
+   "summary": "The provided search results do not contain specific pricing or availability data for Chimay Blue (Grande Réserve) in pubs, bars, or shops in or near Brussels, Belgium, as most results are for online shops or stores in other countries. Therefore, pricing and availability cannot be determined from this evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not available from the given results.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:09.046Z"
+  },
+  "brugse zot blond|bruges": {
+   "beer": "Brugse Zot Blond",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results mention that Brugse Zot Blond is available in various shops and online stores in Belgium and the Netherlands, but they do not list any specific prices for shops or pubs. Evidence regarding exact pricing is therefore non-existent in the provided results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major supermarkets and beverage stores in Belgium such as Albert Heijn and Prik&Tik, as well as online shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Prijs van Brugse Zot Blond - biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/brugse-zot-blond"
+    },
+    {
+     "title": "Brugse Zot Blond - 33CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/brugse-zot-blond-33cl-906042.html"
+    },
+    {
+     "title": "Brugse Zot kopen & bestellen | Jumbo",
+     "url": "https://www.jumbo.com/producten/brugse-zot/"
+    },
+    {
+     "title": "Brugse Zot Blond bestellen | Albert Heijn",
+     "url": "https://www.ah.nl/producten/product/wi548567/brugse-zot-blond"
+    },
+    {
+     "title": "Brugse Zot Blonde 75cl ☆ shop online at Belgian Beer Traders™",
+     "url": "https://belgianbeertraders.com/beer/brugse-zot-blonde-75cl/"
+    },
+    {
+     "title": "Brugse Zot Blond 75CL kopen | Blond bier | DrankDozijn.nl",
+     "url": "https://drankdozijn.nl/artikel/fles-brugse-zot-blond-75cl"
+    },
+    {
+     "title": "Brugse Zot Blond - 75cl - Koop bier online - Belgian Beer Factory",
+     "url": "https://www.belgianbeerfactory.com/nl/brugse-zot-blond-75cl.html"
+    },
+    {
+     "title": "Brugse Zot Blond fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/brugse-zot-blond-fles-33cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:25.699Z"
+  },
+  "brugse zot blond|brugge": {
+   "beer": "Brugse Zot Blond",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results mention that Brugse Zot Blond is available in various shops and online stores in Belgium and the Netherlands, but they do not list any specific prices for shops or pubs. Evidence regarding exact pricing is therefore non-existent in the provided results.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major supermarkets and beverage stores in Belgium such as Albert Heijn and Prik&Tik, as well as online shops.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Prijs van Brugse Zot Blond - biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/brugse-zot-blond"
+    },
+    {
+     "title": "Brugse Zot Blond - 33CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/brugse-zot-blond-33cl-906042.html"
+    },
+    {
+     "title": "Brugse Zot kopen & bestellen | Jumbo",
+     "url": "https://www.jumbo.com/producten/brugse-zot/"
+    },
+    {
+     "title": "Brugse Zot Blond bestellen | Albert Heijn",
+     "url": "https://www.ah.nl/producten/product/wi548567/brugse-zot-blond"
+    },
+    {
+     "title": "Brugse Zot Blonde 75cl ☆ shop online at Belgian Beer Traders™",
+     "url": "https://belgianbeertraders.com/beer/brugse-zot-blonde-75cl/"
+    },
+    {
+     "title": "Brugse Zot Blond 75CL kopen | Blond bier | DrankDozijn.nl",
+     "url": "https://drankdozijn.nl/artikel/fles-brugse-zot-blond-75cl"
+    },
+    {
+     "title": "Brugse Zot Blond - 75cl - Koop bier online - Belgian Beer Factory",
+     "url": "https://www.belgianbeerfactory.com/nl/brugse-zot-blond-75cl.html"
+    },
+    {
+     "title": "Brugse Zot Blond fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/brugse-zot-blond-fles-33cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:25.699Z"
+  },
+  "straffe hendrik quadrupel|bruges": {
+   "beer": "Straffe Hendrik Quadrupel",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers for Straffe Hendrik Quadrupel in shops or pubs, though they show it is available online and in stores like Albert Heijn, Jumbo, Prik&Tik, and the De Halve Maan brewery shop. Evidence of exact prices is thin based on the text provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl or 75 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is available in online beer shops, Belgian supermarkets like Albert Heijn and Jumbo, and the official brewery shop of De Halve Maan.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Prijs van Straffe Hendrik Quadrupel - Biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/straffe-hendrik-quadrupel"
+    },
+    {
+     "title": "Prijs fles á 0,75 liter Straffe Hendrik Quadrupel | biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/straffe-hendrik-quadrupel/fles-a-075-liter"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 11 - 33cl - Koop bier online",
+     "url": "https://www.belgianbeerfactory.com/nl/straffe-hendrik-quadrupel-11-33cl.html"
+    },
+    {
+     "title": "Straffe Hendrik - Huisbrouwerij De Halve Maan bv",
+     "url": "https://shop.halvemaan.be/nl/bieren/straffe-hendrik/"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 12 x 75 cl - Huisbrouwerij De Halve Maan bv",
+     "url": "https://shop.halvemaan.be/nl/straffe-hendrik-quadrupel-12-x-75-cl.html"
+    },
+    {
+     "title": "Straffe Hendrik Halve maan quadrupel - Albert Heijn",
+     "url": "https://www.ah.nl/producten/product/wi215423/straffe-hendrik-halve-maan-quadrupel"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 4 x 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/straffe-hendrik-quadrupel-4-x-33cl"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 75CL kopen | Bier | DrankDozijn.nl",
+     "url": "https://drankdozijn.nl/artikel/fles-straffe-hendrik-quadrupel-75cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:42.280Z"
+  },
+  "straffe hendrik quadrupel|brugge": {
+   "beer": "Straffe Hendrik Quadrupel",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results do not contain specific pricing numbers for Straffe Hendrik Quadrupel in shops or pubs, though they show it is available online and in stores like Albert Heijn, Jumbo, Prik&Tik, and the De Halve Maan brewery shop. Evidence of exact prices is thin based on the text provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl or 75 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is available in online beer shops, Belgian supermarkets like Albert Heijn and Jumbo, and the official brewery shop of De Halve Maan.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Prijs van Straffe Hendrik Quadrupel - Biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/straffe-hendrik-quadrupel"
+    },
+    {
+     "title": "Prijs fles á 0,75 liter Straffe Hendrik Quadrupel | biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/straffe-hendrik-quadrupel/fles-a-075-liter"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 11 - 33cl - Koop bier online",
+     "url": "https://www.belgianbeerfactory.com/nl/straffe-hendrik-quadrupel-11-33cl.html"
+    },
+    {
+     "title": "Straffe Hendrik - Huisbrouwerij De Halve Maan bv",
+     "url": "https://shop.halvemaan.be/nl/bieren/straffe-hendrik/"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 12 x 75 cl - Huisbrouwerij De Halve Maan bv",
+     "url": "https://shop.halvemaan.be/nl/straffe-hendrik-quadrupel-12-x-75-cl.html"
+    },
+    {
+     "title": "Straffe Hendrik Halve maan quadrupel - Albert Heijn",
+     "url": "https://www.ah.nl/producten/product/wi215423/straffe-hendrik-halve-maan-quadrupel"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 4 x 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/straffe-hendrik-quadrupel-4-x-33cl"
+    },
+    {
+     "title": "Straffe Hendrik Quadrupel 75CL kopen | Bier | DrankDozijn.nl",
+     "url": "https://drankdozijn.nl/artikel/fles-straffe-hendrik-quadrupel-75cl"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:42.280Z"
+  },
+  "delirium tremens|bruges": {
+   "beer": "Delirium Tremens",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results do not contain specific pricing for Delirium Tremens in shops or pubs in or near Bruges, Belgium, nor do they list numeric prices for Belgian supermarkets or online stores. Therefore, exact price ranges and pub prices cannot be determined from this data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Available through Belgian retailers like Carrefour and Colruyt, and specialty beverage stores such as Prik&Tik.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Delirium - Tremens Krat 24 x 33 cl - #01440489 - Carrefour",
+     "url": "https://www.carrefour.be/nl/tremens-krat-24-x-33-cl/01440489.html"
+    },
+    {
+     "title": "Delirium Tremens fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/delirium-tremens-fles-33cl"
+    },
+    {
+     "title": "Delirium tremens | Carrefour Belgique",
+     "url": "https://www.carrefour.be/fr/vb/delirium-tremens"
+    },
+    {
+     "title": "DELIRIUM TREMENS Blond bier 8,5% bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5324"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:58.979Z"
+  },
+  "delirium tremens|brugge": {
+   "beer": "Delirium Tremens",
+   "city": "Bruges, Belgium",
+   "summary": "The provided search results do not contain specific pricing for Delirium Tremens in shops or pubs in or near Bruges, Belgium, nor do they list numeric prices for Belgian supermarkets or online stores. Therefore, exact price ranges and pub prices cannot be determined from this data.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Available through Belgian retailers like Carrefour and Colruyt, and specialty beverage stores such as Prik&Tik.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Delirium - Tremens Krat 24 x 33 cl - #01440489 - Carrefour",
+     "url": "https://www.carrefour.be/nl/tremens-krat-24-x-33-cl/01440489.html"
+    },
+    {
+     "title": "Delirium Tremens fles 33cl | Prik&Tik",
+     "url": "https://www.prikentik.be/delirium-tremens-fles-33cl"
+    },
+    {
+     "title": "Delirium tremens | Carrefour Belgique",
+     "url": "https://www.carrefour.be/fr/vb/delirium-tremens"
+    },
+    {
+     "title": "DELIRIUM TREMENS Blond bier 8,5% bestellen | Colruyt",
+     "url": "https://www.colruyt.be/nl/producten/5324"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:07:58.979Z"
+  },
+  "westvleteren 12|bruges": {
+   "beer": "Westvleteren 12",
+   "city": "Bruges, Belgium",
+   "summary": "Based on the provided search results, there is no specific pricing data available for shops or pubs in or near Bruges, Belgium, as the results only show Dutch online shops and general brewery links. Therefore, specific local shop and pub prices cannot be determined from the evidence provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "33 cl"
+   },
+   "examples": [
+    {
+     "place": "Gall & Gall",
+     "kind": "shop",
+     "price": 4.99,
+     "size": "33CL",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available through specialized online shops and directly via the official Sint Sixtus brewery sales channels.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Trappist Westvleteren 12 - 33CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/trappist-westvleteren-12-33cl-447145.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:08:15.864Z"
+  },
+  "westvleteren 12|brugge": {
+   "beer": "Westvleteren 12",
+   "city": "Bruges, Belgium",
+   "summary": "Based on the provided search results, there is no specific pricing data available for shops or pubs in or near Bruges, Belgium, as the results only show Dutch online shops and general brewery links. Therefore, specific local shop and pub prices cannot be determined from the evidence provided.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": "33 cl"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": "33 cl"
+   },
+   "examples": [
+    {
+     "place": "Gall & Gall",
+     "kind": "shop",
+     "price": 4.99,
+     "size": "33CL",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is available through specialized online shops and directly via the official Sint Sixtus brewery sales channels.",
+   "confidence": "low",
+   "cc": "BE",
+   "sources": [
+    {
+     "title": "Trappist Westvleteren 12 - 33CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/trappist-westvleteren-12-33cl-447145.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:08:15.864Z"
+  },
+  "la trappe quadrupel|amsterdam": {
+   "beer": "La Trappe Quadrupel",
+   "city": "Amsterdam, Netherlands",
+   "summary": "La Trappe Quadrupel is commonly available in Dutch shops like Gall & Gall and Jumbo, with a standard 75cl bottle priced around 6.49 EUR as seen on Gall & Gall. Evidence for specific pub prices in Amsterdam is not present in the search results, and pub price data is therefore null. The average liter price in shops is listed around 7.25 EUR by Biernet.",
+   "currency": "EUR",
+   "shop": {
+    "low": 6.49,
+    "high": 9.99,
+    "size": "75CL"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Gall & Gall",
+     "kind": "shop",
+     "price": 6.49,
+     "size": "75CL",
+     "when": "listing"
+    },
+    {
+     "place": "Gall & Gall",
+     "kind": "shop",
+     "price": 9.99,
+     "size": "75CL Special Edition",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in Dutch supermarkets and online liquor shops such as Albert Heijn, Jumbo, and Gall & Gall.",
+   "confidence": "medium",
+   "cc": "NL",
+   "sources": [
+    {
+     "title": "Prijs van La Trappe Quadrupel - Biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/la-trappe-quadrupel"
+    },
+    {
+     "title": "La Trappe Quadrupel - 75CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/la-trappe-quadrupel-75cl-990957.html"
+    },
+    {
+     "title": "La Trappe Quadrupel Special Edition - 75CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/la-trappe-quadrupel-special-edition-75cl-483877.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:08:32.998Z"
+  },
+  "brouwerij 't ij natte|amsterdam": {
+   "beer": "Brouwerij 't IJ Natte",
+   "city": "Amsterdam, Netherlands",
+   "summary": "Brouwerij 't IJ Natte is available in Dutch supermarkets like Jumbo for around €3.09 per 330 ml bottle. In pubs or bars, it is listed starting from around €4.55 per 25 cl, with specific locations like De Neef van Fred in Amsterdam charging €6.00 for 33 cl. It is commonly stocked in major supermarkets, liquor stores, and local beer venues.",
+   "currency": "EUR",
+   "shop": {
+    "low": 3.09,
+    "high": 3.09,
+    "size": "330 ml bottle"
+   },
+   "pub": {
+    "low": 4.55,
+    "high": 6,
+    "size": "25 cl to 33 cl"
+   },
+   "examples": [
+    {
+     "place": "Jumbo",
+     "kind": "shop",
+     "price": 3.09,
+     "size": "330 ml bottle",
+     "when": "listing"
+    },
+    {
+     "place": "De Neef van Fred",
+     "kind": "bar",
+     "price": 6,
+     "size": "33 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major Dutch supermarkets like Jumbo and Albert Heijn, specialized liquor stores, and local bar beer menus.",
+   "confidence": "high",
+   "cc": "NL",
+   "sources": [
+    {
+     "title": "Brouwerij 't IJ - Natte Dubbel - Fles - 330ML",
+     "url": "https://www.supermarktscanner.nl/product/465317/brouwerij-t-ij-natte-dubbel-fles-330ml"
+    },
+    {
+     "title": "Wat kost Natte? Vanaf € 4,55 per 25 cl · BierChecker",
+     "url": "https://bierchecker.nl/bier/natte"
+    },
+    {
+     "title": "Brouwerij 't IJ Natte fl bestellen | Albert Heijn",
+     "url": "https://www.ah.nl/producten/product/wi386831/brouwerij-t-ij-natte-fl"
+    },
+    {
+     "title": "Brouwerij 't IJ - Natte Dubbel - Fles - 330ML bestellen? | Jumbo",
+     "url": "https://www.jumbo.com/producten/brouwerij-t-ij-natte-dubbel-fles-330ml-677633BLK"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:08:50.085Z"
+  },
+  "delirium tremens|amsterdam": {
+   "beer": "Delirium Tremens",
+   "city": "Amsterdam, Netherlands",
+   "summary": "Delirium Tremens is available in Dutch shops such as Gall & Gall, where a 33cl bottle costs €2.79. Pub prices in or near Amsterdam are not mentioned in the search results, and evidence for bar pricing is thin. It can be found online and in major Dutch supermarkets and liquor stores.",
+   "currency": "EUR",
+   "shop": {
+    "low": 2.79,
+    "high": 2.79,
+    "size": "33 cl bottle"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Gall & Gall",
+     "kind": "shop",
+     "price": 2.79,
+     "size": "33 cl",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available online and in Dutch supermarkets and specialized liquor shops like Gall & Gall.",
+   "confidence": "medium",
+   "cc": "NL",
+   "sources": [
+    {
+     "title": "Prijs van Delirium Tremens - Biernet.nl",
+     "url": "https://www.biernet.nl/bier/prijzen/delirium-tremens"
+    },
+    {
+     "title": "Delirium Tremens - 33CL kopen? | Gall & Gall",
+     "url": "https://www.gall.nl/delirium-tremens-33cl-951153.html"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:10:08.238Z"
+  },
+  "moritz|barcelona": {
+   "beer": "Moritz",
+   "city": "Barcelona, Spain",
+   "summary": "The provided search results contain no useful pricing information for Moritz beer in shops or pubs in or near Barcelona, as the results relate to a cryptocurrency, watches, ski lift tickets, and a legal service. Consequently, all price values are null and the evidence is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not mentioned in the search results.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:10:26.047Z"
+  },
+  "voll-damm doble malta|barcelona": {
+   "beer": "Voll-Damm Doble Malta",
+   "city": "Barcelona, Spain",
+   "summary": "The provided search results confirm that Voll-Damm Doble Malta is available online and in Spanish supermarkets like Carrefour and Alcampo, but none of the results list specific prices or pub options. Therefore, price data cannot be determined from the available evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Available online and in national supermarkets such as Carrefour and Alcampo.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Voll Damm doble malta pack 12 latas 33 cl. - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/cerveza-voll-damm-doble-malta-pack-12-latas-33-cl/R-521028212/p"
+    },
+    {
+     "title": "Cerveza Voll Damm doble malta botella 33 cl. - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/cerveza-voll-damm-doble-malta-botella-33-cl/R-805066362/p"
+    },
+    {
+     "title": "VOLL-DAMM Cerveza doble malta pack 6 x 25 cl. - Alcampo",
+     "url": "https://www.compraonline.alcampo.es/products/voll-damm-cerveza-doble-malta-pack-6-x-25-cl/36343"
+    },
+    {
+     "title": "VOLL-DAMM Cerveza doble malta lata 50 cl.",
+     "url": "https://www.compraonline.alcampo.es/products/voll-damm-cerveza-doble-malta-lata-50-cl/186052"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:10:42.799Z"
+  },
+  "erdinger weissbier|barcelona": {
+   "beer": "Erdinger Weißbier",
+   "city": "Barcelona, Spain",
+   "summary": "The provided search results contain no specific pricing or availability information for Erdinger Weißbier in or near Barcelona, Spain, as all listings are from Germany, the UK, or online stores without local pricing. Therefore, local shop and pub prices cannot be determined.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "No local availability information for Barcelona in the provided results.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:11:01.740Z"
+  },
+  "mahou cinco estrellas|madrid": {
+   "beer": "Mahou Cinco Estrellas",
+   "city": "Madrid, Spain",
+   "summary": "The provided search results mention Mahou Cinco Estrellas availability in Spanish supermarkets like Carrefour, El Corte Inglés, Alcampo, and Makro, but do not state specific numerical shop or pub prices. Therefore, price ranges cannot be determined from the given text.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is commonly stocked in major Spanish supermarkets and online grocery stores.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Mahou 5 Estrellas especial lata 50 cl. - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/cerveza-mahou-5-estrellas-especial-lata-50-cl/R-521014198/p"
+    },
+    {
+     "title": "Mahou 5 Estrellas · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/mahou-5-estrellas/"
+    },
+    {
+     "title": "Cervezas · Mahou 5 Estrellas · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/mahou-5-estrellas/supermercado/bebidas/cervezas/"
+    },
+    {
+     "title": "MAHOU 5 ESTRELLAS Cervezas pack 28 latas x 33 cl. - Alcampo",
+     "url": "https://www.compraonline.alcampo.es/products/MAHOU-5-ESTRELLAS-Cervezas-pack-28-latas-x-33-cl/58644"
+    },
+    {
+     "title": "Mahou cerveza Cinco Estrellas 33cl contiene 24 botellas",
+     "url": "https://tienda.makro.es/shop/pv/BTY-X99905/0032/0021/Mahou-cerveza-Cinco-Estrellas-33cl-contiene-24-botellas"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:11:18.469Z"
+  },
+  "mahou clasica|madrid": {
+   "beer": "Mahou Clásica",
+   "city": "Madrid, Spain",
+   "summary": "Evidence for Mahou Clásica shop prices is available from major supermarkets like Carrefour and Mercadona, where a 1-liter bottle pack (8 units) is listed at 7,20 €. There is no price data provided in the search results for pubs or bars. Availability is common across national supermarket chains in Spain.",
+   "currency": "EUR",
+   "shop": {
+    "low": 7.2,
+    "high": 7.2,
+    "size": "8 x 1 l"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Carrefour",
+     "kind": "shop",
+     "price": 7.2,
+     "size": "8 uds. x 1 l",
+     "when": "listing"
+    },
+    {
+     "place": "Mercadona",
+     "kind": "shop",
+     "price": 7.2,
+     "size": "1 l pack",
+     "when": "listing"
+    }
+   ],
+   "availability": "Available online and in stores at major national supermarkets such as Carrefour, Mercadona, El Corte Inglés, Alcampo, and Lidl.",
+   "confidence": "medium",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Mahou Online | Precios Bajos y Ofertas - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza/todas-las-cervezas-mahou/F-10pgZ114o/c"
+    },
+    {
+     "title": "Cerveza clásica Mahou - 7,2€ | MERCADONA",
+     "url": "https://www.preciosdelsuper.es/producto/cerveza-clasica-mahou-1"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:11:35.505Z"
+  },
+  "estrella galicia|madrid": {
+   "beer": "Estrella Galicia",
+   "city": "Madrid, Spain",
+   "summary": "The provided search results confirm that Estrella Galicia is widely stocked in major supermarkets across Spain such as Carrefour, Ahorramas, El Corte Inglés, Alcampo, and DIA. However, the search results do not contain any specific pricing figures for shops or pubs, nor do they mention pub availability near Madrid. Therefore, evidence for exact prices is absent.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available across major Spanish supermarket chains like Carrefour, Alcampo, Ahorramas, DIA, and El Corte Inglés.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza - Estrella Galicia - Carrefour.es",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza-estrella-galicia/F-13riwZ1bb4/c"
+    },
+    {
+     "title": "Cerveza Estrella Galicia Online | Ofertas Hoy - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza/todas-las-cervezas-estrella-galicia/F-10pgZ1bb4/c"
+    },
+    {
+     "title": "Estrella Galicia al mejor precio | Ahorramas Supermercado online",
+     "url": "https://www.ahorramas.com/marcas/estrella-galicia/"
+    },
+    {
+     "title": "Cervezas · Estrella Galicia · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/estrella-galicia/supermercado/bebidas/cervezas/"
+    },
+    {
+     "title": "ESTRELLA GALICIA Especial cerveza lata de 50 cl.",
+     "url": "https://www.compraonline.alcampo.es/products/ESTRELLA-GALICIA-Especial-cerveza-lata-de-50-cl/59040"
+    },
+    {
+     "title": "ESTRELLA GALICIA Especial cervezas pack 12 uds. x 25 cl",
+     "url": "https://www.compraonline.alcampo.es/products/estrella-galicia-especial-cervezas-pack-12-uds-x-25-cl/439032"
+    },
+    {
+     "title": "Comprar Cervezas estrella galicia - Supermercados DIA",
+     "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/estrella-galicia/c/13xuF1dd6"
+    },
+    {
+     "title": "Estrella Galicia · Supermercado El Corte Inglés - Hipercor.es",
+     "url": "https://www.hipercor.es/supermercado/marcas/estrella-galicia/?sorting=priceDesc"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:12:13.752Z"
+  },
+  "victoria (malaga)|malaga": {
+   "beer": "Victoria (Málaga)",
+   "city": "Malaga, Spain",
+   "summary": "The search results provide no pricing information for Cerveza Victoria in shops or pubs, only listings for real estate, hotels, and general supermarket landing pages without specific prices. Therefore, price data is null and the evidence is thin.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is available at national supermarkets like Carrefour online, though specific stock details are not listed.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Todas las Cervezas - Victoria - Carrefour.es",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza/todas-las-cervezas-victoria/F-10pgZ13iq/c"
+    },
+    {
+     "title": "Cerveza Victoria de Málaga pack 12 latas 33 cl. - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/cerveza-victoria-de-malaga-pack-12-latas-33-cl/R-793945611/p"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:12:30.402Z"
+  },
+  "cruzcampo|malaga": {
+   "beer": "Cruzcampo",
+   "city": "Malaga, Spain",
+   "summary": "The provided search results confirm that Cruzcampo is available in Spanish supermarkets such as Carrefour, El Corte Inglés, and Alcampo, but they contain no specific pricing numbers or pub/bar prices. Therefore, price ranges and examples cannot be determined from the available evidence.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Cruzcampo is stocked in major Spanish supermarkets like Carrefour, El Corte Inglés, and Alcampo.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza - Cruzcampo - Carrefour.es",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza-cruzcampo/F-13riwZ12jr/c"
+    },
+    {
+     "title": "Cerveza Cruzcampo Online | Precios y Ofertas - Carrefour",
+     "url": "https://www.carrefour.es/supermercado/bebidas/cerveza/todas-las-cervezas-cruzcampo/F-10pgZ12jr/c"
+    },
+    {
+     "title": "Cervezas · Cruzcampo · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/cruzcampo/supermercado/bebidas/cervezas/"
+    },
+    {
+     "title": "Cruzcampo · Supermercado El Corte Inglés",
+     "url": "https://www.elcorteingles.es/supermercado/marcas/cruzcampo/"
+    },
+    {
+     "title": "CRUZCAMPO Cervezas pack 12 uds x 33 cl. - compraonline.alcampo.es",
+     "url": "https://www.compraonline.alcampo.es/products/cruzcampo-cervezas-pack-12-uds-x-33-cl/34909"
+    },
+    {
+     "title": "CRUZCAMPO Cerveza tipo Pilsen pack 24 uds de 25 cl.",
+     "url": "https://www.compraonline.alcampo.es/products/CRUZCAMPO-Cerveza-tipo-Pilsen-pack-24-uds-de-25-cl/33006"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:12:47.082Z"
+  },
+  "estrella galicia|malaga": {
+   "beer": "Estrella Galicia",
+   "city": "Malaga, Spain",
+   "summary": "The provided search results list online supermarkets and stores where Estrella Galicia is available (such as Carrefour, Ahorramas, Amazon, El Corte Inglés, Alcampo, Makro, and Mercadona), but none of the results include specific prices for shops or pubs. Therefore, price data is unavailable based on these sources.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "It is widely available across major online supermarkets and stores in Spain.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:13:04.285Z"
+  },
+  "estrella de levante|benidorm": {
+   "beer": "Estrella de Levante",
+   "city": "Benidorm, Spain",
+   "summary": "Evidence on specific prices for Estrella de Levante in local Benidorm shops and pubs is thin, as national search results only list general supermarket availability without explicit prices for most items, except for a Mercadona pack listing of 6,84 €. No pub or bar prices were provided in the search results.",
+   "currency": "EUR",
+   "shop": {
+    "low": 6.84,
+    "high": 6.84,
+    "size": "pack 12 x 660 ml"
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [
+    {
+     "place": "Mercadona",
+     "kind": "shop",
+     "price": 6.84,
+     "size": "pack 12 x 660 ml",
+     "when": "listing"
+    }
+   ],
+   "availability": "It is commonly stocked in major Spanish supermarkets like Mercadona, Lidl, Alcampo, and El Corte Inglés.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [
+    {
+     "title": "Cerveza Estrella de Levante. Precio en Mercadona",
+     "url": "https://preciocesta.com/mercadona/cerveza-estrella-levante-pack-12-66035"
+    },
+    {
+     "title": "ESTRELLA LEVANTE Cerveza | Lidl",
+     "url": "https://www.lidl.es/p/estrella-levante-cerveza/p11032757"
+    },
+    {
+     "title": "ESTRELLA DE LEVANTE Cerveza lata 50 cl. - compraonline.alcampo.es",
+     "url": "https://www.compraonline.alcampo.es/products/ESTRELLA-DE-LEVANTE-Cerveza-lata-50-cl/675574"
+    },
+    {
+     "title": "Estrella de Levante prices: price history and price drops",
+     "url": "https://cestabaja.es/en/brand/estrella-de-levante-en/"
+    },
+    {
+     "title": "ESTRELLA Cerveza levante pack 12 latas de 33 cl.",
+     "url": "https://www.compraonline.alcampo.es/products/estrella-cerveza-levante-pack-12-latas-de-33-cl/220470"
+    }
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:13:21.269Z"
+  },
+  "guinness draught|benidorm": {
+   "beer": "Guinness Draught",
+   "city": "Benidorm, Spain",
+   "summary": "The provided search results contain no pricing or availability information for Guinness Draught in or near Benidorm, Spain, nor do they list prices for Spanish shops or pubs. Consequently, evidence is too thin to determine current shop or pub prices locally.",
+   "currency": "EUR",
+   "shop": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "pub": {
+    "low": null,
+    "high": null,
+    "size": null
+   },
+   "examples": [],
+   "availability": "Not specified in the search results for Benidorm, Spain.",
+   "confidence": "low",
+   "cc": "ES",
+   "sources": [],
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-18T01:13:39.693Z"
   }
  }
 }
